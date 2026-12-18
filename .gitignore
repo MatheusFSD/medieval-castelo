@@ -1,0 +1,17 @@
+# Godot
+.godot/
+build/
+*.tmp
+
+# Blender backups / Python
+*.blend1
+__pycache__/
+
+# Caches regeneráveis
+tools/armadura/_cache/
+
+# FBX brutos do Mixamo (licença não permite redistribuir; baixar de novo do mixamo.com)
+tools/mixamo_espada_escudo/*.fbx
+
+# Logs
+*.log

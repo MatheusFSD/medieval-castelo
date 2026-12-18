@@ -1,0 +1,46 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Cinza e Aço"
+run/main_scene="res://scenes/castelo.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[autoload]
+
+Jogo="*res://scripts/game.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[internationalization]
+
+locale/fallback="pt"
+
+[physics]
+
+; Jolt: com a física padrão do Godot as juntas do corpo mole (Ragdoll) tremem e se soltam. Os limites
+; estão abaixo dos de fábrica para caber na memória do navegador.
+3d/physics_engine="Jolt Physics"
+jolt_physics_3d/limits/temporary_memory_buffer_size=8
+jolt_physics_3d/limits/max_bodies=2048
+jolt_physics_3d/limits/max_body_pairs=8192
+jolt_physics_3d/limits/max_contact_constraints=8192
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+lights_and_shadows/directional_shadow/size=2048
+environment/defaults/default_clear_color=Color(0.05, 0.045, 0.04, 1)

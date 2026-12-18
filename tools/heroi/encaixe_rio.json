@@ -1,0 +1,286 @@
+{
+ "mixamo_para_ual": {
+  "mixamorig:Hips": "pelvis",
+  "mixamorig:Spine": "spine_01",
+  "mixamorig:Spine1": "spine_02",
+  "mixamorig:Spine2": "spine_03",
+  "mixamorig:Neck": "neck_01",
+  "mixamorig:Head": "Head",
+  "mixamorig:LeftShoulder": "clavicle_l",
+  "mixamorig:LeftArm": "upperarm_l",
+  "mixamorig:LeftForeArm": "lowerarm_l",
+  "mixamorig:LeftHand": "hand_l",
+  "mixamorig:LeftHandIndex1": "index_01_l",
+  "mixamorig:LeftHandIndex2": "index_02_l",
+  "mixamorig:LeftHandIndex3": "index_03_l",
+  "mixamorig:RightShoulder": "clavicle_r",
+  "mixamorig:RightArm": "upperarm_r",
+  "mixamorig:RightForeArm": "lowerarm_r",
+  "mixamorig:RightHand": "hand_r",
+  "mixamorig:RightHandIndex1": "index_01_r",
+  "mixamorig:RightHandIndex2": "index_02_r",
+  "mixamorig:RightHandIndex3": "index_03_r",
+  "mixamorig:LeftUpLeg": "thigh_l",
+  "mixamorig:LeftLeg": "calf_l",
+  "mixamorig:LeftFoot": "foot_l",
+  "mixamorig:LeftToeBase": "ball_l",
+  "mixamorig:RightUpLeg": "thigh_r",
+  "mixamorig:RightLeg": "calf_r",
+  "mixamorig:RightFoot": "foot_r",
+  "mixamorig:RightToeBase": "ball_r"
+ },
+ "ossos": {
+  "pelvis": {
+   "mixamo": "mixamorig:Hips",
+   "giro": [
+    0.1258409470319748,
+    2.1202777134021744e-05,
+    -0.0001671492645982653,
+    0.9920504093170166
+   ]
+  },
+  "spine_01": {
+   "mixamo": "mixamorig:Spine",
+   "giro": [
+    0.12903368473052979,
+    1.0145411266648807e-07,
+    -7.796877525834134e-07,
+    0.9916402101516724
+   ]
+  },
+  "spine_02": {
+   "mixamo": "mixamorig:Spine1",
+   "giro": [
+    0.05201408639550209,
+    4.089762484227322e-08,
+    -7.852153771636949e-07,
+    0.9986463785171509
+   ]
+  },
+  "spine_03": {
+   "mixamo": "mixamorig:Spine2",
+   "giro": [
+    0.051745809614658356,
+    4.068670378387651e-08,
+    -7.852265753172105e-07,
+    0.9986602663993835
+   ]
+  },
+  "neck_01": {
+   "mixamo": "mixamorig:Neck",
+   "giro": [
+    0.09487392008304596,
+    7.462457318752058e-08,
+    -7.830177537471172e-07,
+    0.9954892992973328
+   ]
+  },
+  "Head": {
+   "mixamo": "mixamorig:Head",
+   "giro": [
+    0.016260463744401932,
+    1.279033945422725e-08,
+    -7.864870781304489e-07,
+    0.9998677968978882
+   ]
+  },
+  "clavicle_l": {
+   "mixamo": "mixamorig:LeftShoulder",
+   "giro": [
+    0.02185511775314808,
+    0.26152724027633667,
+    0.07967812567949295,
+    0.9616534113883972
+   ]
+  },
+  "upperarm_l": {
+   "mixamo": "mixamorig:LeftArm",
+   "giro": [
+    -1.1207581529504296e-08,
+    0.008563471026718616,
+    -1.3087184242976946e-06,
+    0.9999633431434631
+   ]
+  },
+  "lowerarm_l": {
+   "mixamo": "mixamorig:LeftForeArm",
+   "giro": [
+    1.1359905904839707e-08,
+    -0.008619171567261219,
+    -8.806438245301251e-07,
+    0.9999628663063049
+   ]
+  },
+  "hand_l": {
+   "mixamo": "mixamorig:LeftHand",
+   "giro": [
+    -1.3229586696972273e-12,
+    6.373697374328913e-07,
+    -2.0756533558596857e-06,
+    1.0
+   ]
+  },
+  "index_01_l": {
+   "mixamo": "mixamorig:LeftHandIndex1",
+   "giro": [
+    1.0967650398985285e-12,
+    4.898136012343457e-07,
+    2.2391477614291944e-06,
+    1.0
+   ]
+  },
+  "index_02_l": {
+   "mixamo": "mixamorig:LeftHandIndex2",
+   "giro": [
+    0.0077926041558384895,
+    -0.12504541873931885,
+    -0.06170744448900223,
+    0.9901995658874512
+   ]
+  },
+  "index_03_l": {
+   "mixamo": "mixamorig:LeftHandIndex3",
+   "giro": [
+    0.02113177254796028,
+    -0.20010828971862793,
+    -0.10286973416805267,
+    0.9741293787956238
+   ]
+  },
+  "clavicle_r": {
+   "mixamo": "mixamorig:RightShoulder",
+   "giro": [
+    0.02193318121135235,
+    -0.2624562084674835,
+    -0.07965872436761856,
+    0.9614000916481018
+   ]
+  },
+  "upperarm_r": {
+   "mixamo": "mixamorig:RightArm",
+   "giro": [
+    8.004344742573721e-09,
+    -0.008562247268855572,
+    -9.348075877824158e-07,
+    0.9999633431434631
+   ]
+  },
+  "lowerarm_r": {
+   "mixamo": "mixamorig:RightForeArm",
+   "giro": [
+    -9.482603147148438e-09,
+    0.008621163666248322,
+    -1.0998808193107834e-06,
+    0.9999628663063049
+   ]
+  },
+  "hand_r": {
+   "mixamo": "mixamorig:RightHand",
+   "giro": [
+    -7.950475672778567e-13,
+    8.193671305889438e-07,
+    -9.703189789433964e-07,
+    1.0
+   ]
+  },
+  "index_01_r": {
+   "mixamo": "mixamorig:RightHandIndex1",
+   "giro": [
+    -1.9882381331604027e-12,
+    1.7733218555804342e-06,
+    -1.121194372899481e-06,
+    1.0
+   ]
+  },
+  "index_02_r": {
+   "mixamo": "mixamorig:RightHandIndex2",
+   "giro": [
+    0.012203515507280827,
+    0.11028464883565903,
+    0.1093042865395546,
+    0.9877960085868835
+   ]
+  },
+  "index_03_r": {
+   "mixamo": "mixamorig:RightHandIndex3",
+   "giro": [
+    0.016842510551214218,
+    0.16639874875545502,
+    0.09928478300571442,
+    0.9809027910232544
+   ]
+  },
+  "thigh_l": {
+   "mixamo": "mixamorig:LeftUpLeg",
+   "giro": [
+    0.0014132930664345622,
+    7.949738574097864e-06,
+    -0.005624882876873016,
+    0.9999831914901733
+   ]
+  },
+  "calf_l": {
+   "mixamo": "mixamorig:LeftLeg",
+   "giro": [
+    0.012136105448007584,
+    -6.68246575514786e-05,
+    0.005505776032805443,
+    0.9999111890792847
+   ]
+  },
+  "foot_l": {
+   "mixamo": "mixamorig:LeftFoot",
+   "giro": [
+    -0.04766824468970299,
+    -0.007856128737330437,
+    -0.16242513060569763,
+    0.9855374693870544
+   ]
+  },
+  "ball_l": {
+   "mixamo": "mixamorig:LeftToeBase",
+   "giro": [
+    -0.002516266657039523,
+    -0.11956724524497986,
+    0.00030303801759146154,
+    0.9928228855133057
+   ]
+  },
+  "thigh_r": {
+   "mixamo": "mixamorig:RightUpLeg",
+   "giro": [
+    0.00040922596235759556,
+    -2.302315124325105e-06,
+    0.00562593899667263,
+    0.999984085559845
+   ]
+  },
+  "calf_r": {
+   "mixamo": "mixamorig:RightLeg",
+   "giro": [
+    0.013414996676146984,
+    7.389200618490577e-05,
+    -0.005507583264261484,
+    0.9998948574066162
+   ]
+  },
+  "foot_r": {
+   "mixamo": "mixamorig:RightFoot",
+   "giro": [
+    -0.04092429578304291,
+    0.006744623649865389,
+    0.1624738872051239,
+    0.9858407378196716
+   ]
+  },
+  "ball_r": {
+   "mixamo": "mixamorig:RightToeBase",
+   "giro": [
+    -0.0023094716016203165,
+    0.10948044806718826,
+    -0.0002543716982472688,
+    0.9939862489700317
+   ]
+  }
+ }
+}
