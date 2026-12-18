@@ -11,6 +11,7 @@ const DEGRAU_MAX := 0.18      # m de salto entre dois pontos a 50 cm um do outro
 var _frames := 0
 var _cena: Node
 var _falhas := 0
+var _tetos: Array[RID] = []
 
 
 func _initialize() -> void:
@@ -29,6 +30,8 @@ func _process(_delta: float) -> bool:
 	if _frames < 4:
 		return false
 	var espaco := root.get_world_3d().direct_space_state
+	for t in get_nodes_in_group(ArquiteturaCastelo.GRUPO_TETO):
+		_tetos.append((t as CollisionObject3D).get_rid())
 	var fora_do_lugar := []
 	var degraus := []
 	var buracos := []
@@ -49,6 +52,7 @@ func _process(_delta: float) -> bool:
 			var alvo: float = s.altura_em(x, z)
 			# O raio começa ACIMA de tudo: se nascer dentro de uma parede, não acerta nada
 			var q := PhysicsRayQueryParameters3D.create(Vector3(x, faixa.y + 8.0, z), Vector3(x, faixa.x - 3.0, z), 1)
+			q.exclude = _tetos   # a abóbada da arquitetura nova não é chão
 			var r := espaco.intersect_ray(q)
 			if r.is_empty():
 				buracos.append("%s em %.0f%%" % [s.nome, t * 100.0])

@@ -4,6 +4,10 @@ Documento de passagem. Quem ler isto deve conseguir continuar o castelo sem ter 
 conversa em que ele foi feito: o que cada peça faz, por que está do jeito que está, o que já foi
 tentado e não deu certo, e o que está quebrado agora.
 
+> **Desde 12/2026 o castelo tem arquitetura de verdade por cima deste blockout** (abóbadas, portais,
+> telhados, materiais PBR) e câmera em terceira pessoa: ver [arquitetura.md](arquitetura.md). Tudo
+> o que este arquivo descreve continua valendo, e é exatamente o que volta com `ARQUITETURA = false`.
+
 O resto do jogo (praça de Vaelmoor, combate, armadura) está no [README](../README.md). Este
 arquivo é só do castelo, e das três coisas que nasceram com ele: **texturas geradas por fórmula**,
 **terreno de fora** e **ambientação com assets**.

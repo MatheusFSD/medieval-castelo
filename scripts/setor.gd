@@ -48,6 +48,10 @@ var energia := 0.75
 var vaos: Array = []            # [{"lado": "norte"|"sul"|"leste"|"oeste", "pos": float, "larg": float}]
 var nota := ""
 var raiz: Node3D
+## ARQUITETURA (ver ArquiteturaMapa): pé-direito da sala fechada, do piso até o teto. 0 = o castelo
+## antigo, de paredes de 5 m sem teto. Quem preenche é ArquiteturaMapa.aplicar(), nunca o mapa.
+var pe_direito := 0.0
+const LAJE_TETO := 0.8          # espessura da cobertura por cima do teto (abóbada + enchimento)
 
 
 static func de(d: Dictionary) -> Setor:

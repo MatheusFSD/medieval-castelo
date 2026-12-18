@@ -25,7 +25,14 @@ func _process(delta: float) -> void:
 
 
 ## Quantos metros o ponto está além da borda da tela (negativo: está dentro).
+## Em terceira pessoa (perspectiva) não há "retângulo da tela" que valha: quem está atrás da câmera
+## a 4 m pode atacar. Vale a distância: dentro de RAIO_PERSPECTIVA conta como na tela.
+const RAIO_PERSPECTIVA := 30.0
+
+
 static func fora_da_tela(camera: Camera3D, ponto: Vector3) -> float:
+	if camera.projection == Camera3D.PROJECTION_PERSPECTIVE:
+		return camera.global_position.distance_to(ponto) - RAIO_PERSPECTIVA
 	var local := camera.global_transform.affine_inverse() * ponto
 	var tela := camera.get_viewport().get_visible_rect().size
 	var meia := maxf(camera.size, Jogador.CAMERA_TAMANHO) * 0.5

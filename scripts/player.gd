@@ -95,6 +95,8 @@ func _ready() -> void:
 	_montar_colisao()
 	_montar_camera()
 	direcao_olhar = PI
+	if terceira_pessoa:
+		alinhar_camera_ao_corpo()
 	floor_snap_length = 0.5       # cola no chão ao descer as encostas do relevo
 	_montar_modelo()
 	_carregar_sons()
@@ -132,7 +134,73 @@ var _oclusores: Dictionary = {}        # raiz do objeto -> transparência atual 
 var _oclusores_alvo: Dictionary = {}   # raízes que estão na frente do personagem agora
 
 
+## TERCEIRA PESSOA (o castelo liga; a arena e os testes continuam isométricos). Câmera atrás do
+## ombro direito num braço com mola (SpringArm3D): encosta na parede em vez de atravessá-la. O mouse
+## gira a câmera e o corpo encara para onde ela olha — a mesma regra de "o mouse diz para onde ele
+## olha" da isométrica, então as pernas direcionais, o bloqueio e os golpes funcionam igual.
+var terceira_pessoa := false
+const TP_DISTANCIA := 4.0          # m do ombro à câmera
+const TP_DIST_MIN := 1.4
+const TP_DIST_MAX := 7.5
+const TP_OMBRO := 0.6              # m para a direita: o personagem não tapa o centro da tela
+const TP_ALTURA := 1.6             # altura do pivô (ombro)
+const TP_FOV := 64.0
+const TP_SENSIBILIDADE := 0.0024   # radianos por pixel de mouse
+const TP_INCLINA_MIN := -65.0      # graus (olhando para baixo)
+const TP_INCLINA_MAX := 38.0       # graus (olhando para cima: abóbadas e torres)
+const TP_ALCANCE_MIRA := 14.0      # m: o ponto "sob o cursor" passa a ser este tanto à frente da câmera
+var _tp_giro := 0.0
+var _tp_inclina := deg_to_rad(-12.0)
+var _tp_dist := TP_DISTANCIA
+var _tp_no_inclina: Node3D
+var braco: SpringArm3D
+
+
+func _montar_camera_tp() -> void:
+	pivo = Node3D.new()
+	pivo.name = "PivoCamera"
+	pivo.position = Vector3(0, TP_ALTURA, 0)
+	add_child(pivo)
+	_tp_no_inclina = Node3D.new()
+	pivo.add_child(_tp_no_inclina)
+	braco = SpringArm3D.new()
+	braco.name = "Braco"
+	braco.spring_length = TP_DISTANCIA
+	braco.collision_mask = 1          # só o mundo: faminto na frente não empurra a câmera
+	braco.margin = 0.15
+	var esfera := SphereShape3D.new()
+	esfera.radius = 0.22
+	braco.shape = esfera
+	braco.position = Vector3(TP_OMBRO, 0, 0)
+	braco.add_excluded_object(get_rid())
+	_tp_no_inclina.add_child(braco)
+	camera = Camera3D.new()
+	camera.fov = TP_FOV
+	camera.near = 0.05
+	camera.far = 420.0
+	camera.current = true
+	braco.add_child(camera)
+
+
+## Giro da câmera que olha na mesma direção do corpo (direcao_olhar).
+func alinhar_camera_ao_corpo() -> void:
+	_tp_giro = direcao_olhar + PI
+
+
+func _atualizar_camera_tp(delta: float) -> void:
+	pivo.rotation.y = _tp_giro
+	_tp_no_inclina.rotation.x = _tp_inclina
+	braco.spring_length = lerpf(braco.spring_length, _tp_dist, clampf(delta * 8.0, 0.0, 1.0))
+	camera.fov = TP_FOV * (1.0 - Jogo.zoom_impacto * 0.6)
+	var tremor := Jogo.tremor * Jogo.TREMOR_ESCALA * 0.5
+	camera.h_offset = randf_range(-1.0, 1.0) * tremor
+	camera.v_offset = randf_range(-1.0, 1.0) * tremor
+
+
 func _montar_camera() -> void:
+	if terceira_pessoa:
+		_montar_camera_tp()
+		return
 	# O pivô guarda só o giro da câmera: o movimento em WASD é relativo à tela.
 	pivo = Node3D.new()
 	pivo.name = "PivoCamera"
@@ -151,6 +219,8 @@ func _montar_camera() -> void:
 
 
 func _alvo_camera() -> Vector3:
+	if terceira_pessoa:
+		return camera.global_position   # a câmera do ombro já anda presa ao corpo
 	var ponto := global_position + Vector3(0, 1.0, 0)
 	return ponto + camera.global_transform.basis.z * CAMERA_DISTANCIA
 
@@ -168,7 +238,9 @@ func _adianto_camera() -> Vector3:
 func _process(delta: float) -> void:
 	Jogo.vida_jogador = vida              # espelhos que o HUD lê, em qualquer cena
 	Jogo.resistencia_jogador = resistencia
-	if camera:
+	if camera and terceira_pessoa:
+		_atualizar_camera_tp(delta)
+	elif camera:
 		camera.global_position = camera.global_position.lerp(_alvo_camera() + _adianto_camera(), clamp(delta * 6.0, 0.0, 1.0))
 		_zoom_atual = lerpf(_zoom_atual, zoom, clamp(delta * 8.0, 0.0, 1.0))
 		# O soco de zoom dos golpes (Jogo.zoom_impacto) entra por cima do zoom da roda do mouse.
@@ -191,8 +263,8 @@ func _process(delta: float) -> void:
 ## do personagem até a câmera. O que for atingido fica translúcido, para ele nunca sumir atrás.
 func _detectar_oclusores() -> void:
 	_oclusores_alvo.clear()
-	if camera == null:
-		return
+	if camera == null or terceira_pessoa:
+		return       # em terceira pessoa o braço com mola já não deixa parede entre câmera e corpo
 	var espaco := get_world_3d().direct_space_state
 	var base := camera.global_transform.basis
 	var centro := global_position + Vector3(0, 1.0, 0)
@@ -288,6 +360,13 @@ var mira_roteirizada = null
 func ponto_do_cursor() -> Variant:
 	if mira_roteirizada != null:
 		return mira_roteirizada
+	if terceira_pessoa and camera != null:
+		# a "mira" é para onde a câmera olha, no plano: o corpo vira para lá
+		var frente := -camera.global_transform.basis.z
+		frente.y = 0.0
+		if frente.length() < 0.01:
+			return null
+		return global_position + frente.normalized() * TP_ALCANCE_MIRA + Vector3(0, 1.0, 0)
 	var viewport := get_viewport()
 	if viewport == null or camera == null:
 		return null
@@ -464,6 +543,20 @@ func tocar_som(nome: String, volume_db := 0.0) -> void:
 
 
 func _unhandled_input(evento: InputEvent) -> void:
+	if terceira_pessoa:
+		if evento is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
+			var r := (evento as InputEventMouseMotion).relative
+			_tp_giro -= r.x * TP_SENSIBILIDADE
+			_tp_inclina = clampf(_tp_inclina - r.y * TP_SENSIBILIDADE,
+				deg_to_rad(TP_INCLINA_MIN), deg_to_rad(TP_INCLINA_MAX))
+		elif evento is InputEventMouseButton and evento.pressed:
+			if Input.mouse_mode != Input.MOUSE_MODE_CAPTURED and not get_tree().paused:
+				Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+			elif evento.button_index == MOUSE_BUTTON_WHEEL_UP:
+				_tp_dist = clampf(_tp_dist / ZOOM_PASSO, TP_DIST_MIN, TP_DIST_MAX)
+			elif evento.button_index == MOUSE_BUTTON_WHEEL_DOWN:
+				_tp_dist = clampf(_tp_dist * ZOOM_PASSO, TP_DIST_MIN, TP_DIST_MAX)
+		return
 	# Roda do mouse aproxima/afasta a câmera de cima.
 	if evento is InputEventMouseButton and evento.pressed:
 		if evento.button_index == MOUSE_BUTTON_WHEEL_UP:

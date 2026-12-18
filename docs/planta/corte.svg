@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="946" height="694" viewBox="0 0 946 694">
+<rect width="100%" height="100%" fill="#f4f1ea"/>
+<text x="20.0" y="28.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#111" text-anchor="start" font-weight="bold">CORTE ATUAL (sul → norte)</text>
+<line x1="50" y1="312.0" x2="926" y2="312.0" stroke="#ccc" stroke-width="0.6"/>
+<text x="44.0" y="316.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#777" text-anchor="end" font-weight="normal">-8</text>
+<line x1="50" y1="280.0" x2="926" y2="280.0" stroke="#ccc" stroke-width="0.6"/>
+<text x="44.0" y="284.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#777" text-anchor="end" font-weight="normal">+0</text>
+<line x1="50" y1="248.0" x2="926" y2="248.0" stroke="#ccc" stroke-width="0.6"/>
+<text x="44.0" y="252.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#777" text-anchor="end" font-weight="normal">+8</text>
+<line x1="50" y1="216.0" x2="926" y2="216.0" stroke="#ccc" stroke-width="0.6"/>
+<text x="44.0" y="220.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#777" text-anchor="end" font-weight="normal">+16</text>
+<line x1="50" y1="184.0" x2="926" y2="184.0" stroke="#ccc" stroke-width="0.6"/>
+<text x="44.0" y="188.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#777" text-anchor="end" font-weight="normal">+24</text>
+<line x1="50" y1="152.0" x2="926" y2="152.0" stroke="#ccc" stroke-width="0.6"/>
+<text x="44.0" y="156.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#777" text-anchor="end" font-weight="normal">+32</text>
+<line x1="50" y1="120.0" x2="926" y2="120.0" stroke="#ccc" stroke-width="0.6"/>
+<text x="44.0" y="124.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#777" text-anchor="end" font-weight="normal">+40</text>
+<line x1="50" y1="88.0" x2="926" y2="88.0" stroke="#ccc" stroke-width="0.6"/>
+<text x="44.0" y="92.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#777" text-anchor="end" font-weight="normal">+48</text>
+<line x1="50" y1="56.0" x2="926" y2="56.0" stroke="#ccc" stroke-width="0.6"/>
+<text x="44.0" y="60.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#777" text-anchor="end" font-weight="normal">+56</text>
+<polyline points="60.0,288.0 125.2,288.0 131.1,296.0 183.2,296.0 183.2,280.0 699.4,280.0 699.4,320.0 60.0,320.0" fill="#cfc6b6" stroke="#8b8378" stroke-width="1"/>
+<line x1="131.1" y1="280.0" x2="183.2" y2="280.0" stroke="rgb(112,116,112)" stroke-width="3"/>
+<text x="157.2" y="275.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">Ponte</text>
+<line x1="183.2" y1="280.0" x2="206.4" y2="280.0" stroke="rgb(112,116,112)" stroke-width="3"/>
+<polygon points="183.2,280.0 206.4,280.0 206.4,242.0 183.2,242.0" fill="rgb(112,116,112)" fill-opacity="0.55" stroke="#333" stroke-width="0.8"/>
+<line x1="206.4" y1="280.0" x2="252.8" y2="280.0" stroke="rgb(112,116,112)" stroke-width="3"/>
+<text x="229.6" y="275.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">Pátio de Entrada</text>
+<line x1="252.8" y1="280.0" x2="270.2" y2="280.0" stroke="rgb(112,116,112)" stroke-width="3"/>
+<line x1="270.2" y1="280.0" x2="339.8" y2="280.0" stroke="rgb(112,116,112)" stroke-width="3"/>
+<text x="305.0" y="275.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">Mercado</text>
+<line x1="339.8" y1="280.0" x2="363.1" y2="280.0" stroke="rgb(112,116,112)" stroke-width="3"/>
+<polygon points="339.8,280.0 363.1,280.0 363.1,244.0 339.8,244.0" fill="rgb(112,116,112)" fill-opacity="0.55" stroke="#333" stroke-width="0.8"/>
+<line x1="363.1" y1="280.0" x2="421.1" y2="280.0" stroke="rgb(112,116,112)" stroke-width="3"/>
+<text x="392.1" y="275.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">Pátio de Armas</text>
+<line x1="421.1" y1="280.0" x2="479.1" y2="280.0" stroke="rgb(112,116,112)" stroke-width="3"/>
+<polygon points="421.1,280.0 479.1,280.0 479.1,259.4 421.1,259.4" fill="rgb(112,116,112)" fill-opacity="0.55" stroke="#333" stroke-width="0.8"/>
+<text x="450.1" y="254.4" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">Grande Salão</text>
+<line x1="467.4" y1="252.0" x2="490.6" y2="252.0" stroke="rgb(154,139,102)" stroke-width="3"/>
+<line x1="467.4" y1="252.0" x2="490.6" y2="252.0" stroke="rgb(154,139,102)" stroke-width="3"/>
+<polygon points="467.4,252.0 490.6,252.0 490.6,229.6 467.4,229.6" fill="rgb(154,139,102)" fill-opacity="0.55" stroke="#333" stroke-width="0.8"/>
+<line x1="490.6" y1="252.0" x2="525.5" y2="224.0" stroke="rgb(178,148,91)" stroke-width="3"/>
+<polygon points="490.6,252.0 525.5,224.0 525.5,204.8 490.6,232.8" fill="rgb(178,148,91)" fill-opacity="0.55" stroke="#333" stroke-width="0.8"/>
+<text x="508.1" y="199.8" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">Esc.</text>
+<line x1="525.5" y1="224.0" x2="548.6" y2="224.0" stroke="rgb(178,148,91)" stroke-width="3"/>
+<polygon points="525.5,224.0 548.6,224.0 548.6,200.0 525.5,200.0" fill="rgb(178,148,91)" fill-opacity="0.55" stroke="#333" stroke-width="0.8"/>
+<line x1="548.6" y1="224.0" x2="583.4" y2="196.0" stroke="rgb(196,155,79)" stroke-width="3"/>
+<polygon points="548.6,224.0 583.4,196.0 583.4,176.8 548.6,204.8" fill="rgb(196,155,79)" fill-opacity="0.55" stroke="#333" stroke-width="0.8"/>
+<text x="566.0" y="171.8" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">Esc.</text>
+<line x1="583.4" y1="196.0" x2="629.9" y2="196.0" stroke="rgb(196,155,79)" stroke-width="3"/>
+<polygon points="583.4,196.0 629.9,196.0 629.9,160.0 583.4,160.0" fill="rgb(196,155,79)" fill-opacity="0.55" stroke="#333" stroke-width="0.8"/>
+<text x="606.6" y="155.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">Antecâmara</text>
+<line x1="629.9" y1="196.0" x2="699.4" y2="196.0" stroke="rgb(196,155,79)" stroke-width="3"/>
+<polygon points="629.9,196.0 699.4,196.0 699.4,140.0 629.9,140.0" fill="rgb(196,155,79)" fill-opacity="0.55" stroke="#333" stroke-width="0.8"/>
+<text x="664.6" y="135.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">TRONO</text>
+<text x="20.0" y="382.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#111" text-anchor="start" font-weight="bold">CORTE PROPOSTO (sul → norte)</text>
+<line x1="50" y1="666.0" x2="926" y2="666.0" stroke="#ccc" stroke-width="0.6"/>
+<text x="44.0" y="670.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#777" text-anchor="end" font-weight="normal">-8</text>
+<line x1="50" y1="634.0" x2="926" y2="634.0" stroke="#ccc" stroke-width="0.6"/>
+<text x="44.0" y="638.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#777" text-anchor="end" font-weight="normal">+0</text>
+<line x1="50" y1="602.0" x2="926" y2="602.0" stroke="#ccc" stroke-width="0.6"/>
+<text x="44.0" y="606.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#777" text-anchor="end" font-weight="normal">+8</text>
+<line x1="50" y1="570.0" x2="926" y2="570.0" stroke="#ccc" stroke-width="0.6"/>
+<text x="44.0" y="574.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#777" text-anchor="end" font-weight="normal">+16</text>
+<line x1="50" y1="538.0" x2="926" y2="538.0" stroke="#ccc" stroke-width="0.6"/>
+<text x="44.0" y="542.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#777" text-anchor="end" font-weight="normal">+24</text>
+<line x1="50" y1="506.0" x2="926" y2="506.0" stroke="#ccc" stroke-width="0.6"/>
+<text x="44.0" y="510.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#777" text-anchor="end" font-weight="normal">+32</text>
+<line x1="50" y1="474.0" x2="926" y2="474.0" stroke="#ccc" stroke-width="0.6"/>
+<text x="44.0" y="478.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#777" text-anchor="end" font-weight="normal">+40</text>
+<line x1="50" y1="442.0" x2="926" y2="442.0" stroke="#ccc" stroke-width="0.6"/>
+<text x="44.0" y="446.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#777" text-anchor="end" font-weight="normal">+48</text>
+<line x1="50" y1="410.0" x2="926" y2="410.0" stroke="#ccc" stroke-width="0.6"/>
+<text x="44.0" y="414.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#777" text-anchor="end" font-weight="normal">+56</text>
+<polyline points="60.0,642.0 110.8,642.0 113.7,658.0 128.1,658.0 131.1,634.0 252.8,634.0 252.8,618.0 345.6,618.0 386.2,602.0 467.4,602.0 502.2,570.0 618.2,570.0 670.4,538.0 740.0,530.0 740.0,506.0 879.2,506.0 886.5,666.0 886.5,674.0 60.0,674.0" fill="#cfc6b6" stroke="#8b8378" stroke-width="1"/>
+<line x1="67.2" y1="634.0" x2="119.4" y2="634.0" stroke="rgb(112,116,112)" stroke-width="3"/>
+<text x="93.3" y="629.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">Ponte</text>
+<line x1="119.4" y1="634.0" x2="154.2" y2="634.0" stroke="rgb(112,116,112)" stroke-width="3"/>
+<polygon points="119.4,634.0 154.2,634.0 154.2,586.0 119.4,586.0" fill="rgb(112,116,112)" fill-opacity="0.55" stroke="#333" stroke-width="0.8"/>
+<text x="136.8" y="581.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">Barbacã</text>
+<line x1="154.2" y1="634.0" x2="218.0" y2="634.0" stroke="rgb(112,116,112)" stroke-width="3"/>
+<text x="186.1" y="629.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">Pátio de Entrada</text>
+<line x1="218.0" y1="634.0" x2="252.8" y2="618.0" stroke="rgb(138,132,108)" stroke-width="3"/>
+<line x1="252.8" y1="618.0" x2="345.6" y2="618.0" stroke="rgb(138,132,108)" stroke-width="3"/>
+<text x="299.2" y="613.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">Mercado</text>
+<line x1="345.6" y1="618.0" x2="386.2" y2="602.0" stroke="rgb(160,142,100)" stroke-width="3"/>
+<polygon points="345.6,618.0 386.2,602.0 386.2,554.0 345.6,570.0" fill="rgb(160,142,100)" fill-opacity="0.55" stroke="#333" stroke-width="0.8"/>
+<text x="365.9" y="549.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">Portão</text>
+<line x1="386.2" y1="602.0" x2="467.4" y2="602.0" stroke="rgb(160,142,100)" stroke-width="3"/>
+<text x="426.9" y="597.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">Pátio de Armas</text>
+<line x1="467.4" y1="602.0" x2="502.2" y2="570.0" stroke="rgb(184,150,88)" stroke-width="3"/>
+<text x="484.9" y="565.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">Escadaria</text>
+<line x1="502.2" y1="570.0" x2="600.9" y2="570.0" stroke="rgb(184,150,88)" stroke-width="3"/>
+<polygon points="502.2,570.0 600.9,570.0 600.9,506.0 502.2,506.0" fill="rgb(184,150,88)" fill-opacity="0.55" stroke="#333" stroke-width="0.8"/>
+<text x="551.5" y="501.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">Grande Salão</text>
+<line x1="600.9" y1="570.0" x2="629.9" y2="570.0" stroke="rgb(184,150,88)" stroke-width="3"/>
+<polygon points="600.9,570.0 629.9,570.0 629.9,538.0 600.9,538.0" fill="rgb(184,150,88)" fill-opacity="0.55" stroke="#333" stroke-width="0.8"/>
+<text x="615.4" y="533.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">Torre</text>
+<line x1="629.9" y1="570.0" x2="670.4" y2="538.0" stroke="rgb(204,158,74)" stroke-width="3"/>
+<polygon points="629.9,570.0 670.4,538.0 670.4,506.0 629.9,538.0" fill="rgb(204,158,74)" fill-opacity="0.55" stroke="#333" stroke-width="0.8"/>
+<text x="650.1" y="501.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">Esc.</text>
+<line x1="670.4" y1="538.0" x2="699.4" y2="538.0" stroke="rgb(204,158,74)" stroke-width="3"/>
+<polygon points="670.4,538.0 699.4,538.0 699.4,506.0 670.4,506.0" fill="rgb(204,158,74)" fill-opacity="0.55" stroke="#333" stroke-width="0.8"/>
+<text x="684.9" y="501.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">Patamar</text>
+<line x1="699.4" y1="538.0" x2="740.0" y2="506.0" stroke="rgb(222,170,64)" stroke-width="3"/>
+<polygon points="699.4,538.0 740.0,506.0 740.0,474.0 699.4,506.0" fill="rgb(222,170,64)" fill-opacity="0.55" stroke="#333" stroke-width="0.8"/>
+<text x="719.8" y="469.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">Esc.</text>
+<line x1="740.0" y1="506.0" x2="786.4" y2="506.0" stroke="rgb(222,170,64)" stroke-width="3"/>
+<polygon points="740.0,506.0 786.4,506.0 786.4,458.0 740.0,458.0" fill="rgb(222,170,64)" fill-opacity="0.55" stroke="#333" stroke-width="0.8"/>
+<text x="763.2" y="453.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">Antecâmara</text>
+<line x1="786.4" y1="506.0" x2="873.4" y2="506.0" stroke="rgb(222,170,64)" stroke-width="3"/>
+<polygon points="786.4,506.0 873.4,506.0 873.4,418.0 786.4,418.0" fill="rgb(222,170,64)" fill-opacity="0.55" stroke="#333" stroke-width="0.8"/>
+<text x="829.9" y="413.0" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#222" text-anchor="middle" font-weight="normal">TRONO</text>
+<circle cx="73.0" cy="620.0" r="10" fill="#1f5fae" stroke="#fff" stroke-width="2"/>
+<text x="73.0" y="624.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="139.8" cy="572.0" r="10" fill="#1f5fae" stroke="#fff" stroke-width="2"/>
+<text x="139.8" y="576.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="499.3" cy="556.0" r="10" fill="#1f5fae" stroke="#fff" stroke-width="2"/>
+<text x="499.3" y="560.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="821.2" cy="492.0" r="10" fill="#1f5fae" stroke="#fff" stroke-width="2"/>
+<text x="821.2" y="496.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold">7</text>
+</svg>

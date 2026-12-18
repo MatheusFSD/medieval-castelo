@@ -4,6 +4,8 @@ Jogo medieval com câmera isométrica, feito no **Godot 4.7** com combate de esp
 
 > **O castelo** (texturas geradas por fórmula, terreno de fora, ambientação com assets e o que está
 > quebrado nele) tem documento próprio: [docs/castelo.md](docs/castelo.md).
+> **A arquitetura nova do castelo** (abóbadas, portais, torres e materiais PBR gerados no Blender,
+> e como refazê-la ou desligá-la) está em [docs/arquitetura.md](docs/arquitetura.md).
 
 ## Executar
 
@@ -25,6 +27,8 @@ Abra **Jogar.cmd**, ou importe **project.godot** no Godot 4.7 e pressione **F5**
 | F | Comer uma ração (só com `FOME_ATIVA`) |
 | Enter | Avançar textos / começar / recomeçar |
 | Esc | Pausa |
+
+**No castelo, em terceira pessoa** (`TERCEIRA_PESSOA` em `scripts/castelo.gd`): o mouse gira a câmera atrás do ombro (clique para prendê-lo na janela; Esc solta), WASD anda relativo à câmera, Aldric encara para onde a câmera olha e a roda aproxima ou afasta (`TP_*` no topo de `scripts/player.gd`). Com `TERCEIRA_PESSOA = false` volta a câmera isométrica e a tabela acima vale como sempre.
 
 ## Mecânicas
 

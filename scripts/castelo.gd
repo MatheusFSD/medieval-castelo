@@ -42,8 +42,18 @@ const NEVOA_FORA := 0.0015
 const NEVOA_DENTRO := 0.006
 
 
-## Raio (m) da janela que se abre nas paredes em volta de Aldric.
+## Raio (m) da janela que se abre nas paredes em volta de Aldric (só na câmera isométrica).
 const REVELAR_RAIO := 3.6
+
+## ARQUITETURA NOVA (scripts/arquitetura/, tools/arquitetura/): salas com teto, abóbadas, portais,
+## telhados e materiais PBR. false = o castelo antigo exatamente como era (blockout de 5 m).
+const ARQUITETURA := true
+## Câmera atrás do ombro, com o mouse. false = a isométrica de sempre.
+const TERCEIRA_PESSOA := true
+## Céu encoberto em terceira pessoa: tons do horizonte e do alto.
+const CEU_ALTO := Color(0.24, 0.27, 0.32)
+const CEU_HORIZONTE := Color(0.47, 0.49, 0.52)
+const NEVOA_COR_3P := Color(0.33, 0.35, 0.38)
 
 ## TESTE do sistema de armadura: a armadura completa espalhada na ponte, na frente de onde o jogador
 ## nasce, de baixo para cima (grevas primeiro, elmo por último). Desligue quando as peças tiverem
@@ -60,8 +70,14 @@ func _ready() -> void:
 	Jogo.reiniciar()
 	_registrar_globais()
 	setores = CasteloMapa.setores()
+	if ARQUITETURA:
+		ArquiteturaCastelo.ativar(setores)
+	else:
+		ArquiteturaCastelo.desativar()
 	_criar_ambiente()
 	var por_nome := CasteloBlockout.construir(self, setores)
+	if ARQUITETURA:
+		ArquiteturaCastelo.construir(self, setores)
 	# A terra vem ANTES do cenário: é ela que diz em que altura a árvore de fora pousa.
 	TerrenoCastelo.construir(self, setores)
 	CenarioCastelo.construir(self, por_nome)
@@ -114,7 +130,7 @@ func _registrar_globais() -> void:
 			RenderingServer.global_shader_parameter_add(nome,
 				RenderingServer.GLOBAL_VAR_TYPE_VEC3 if nome == "jogador_mundo" else RenderingServer.GLOBAL_VAR_TYPE_FLOAT,
 				Vector3.ZERO if nome == "jogador_mundo" else 0.0)
-	RenderingServer.global_shader_parameter_set("revelar_raio", REVELAR_RAIO)
+	RenderingServer.global_shader_parameter_set("revelar_raio", 0.0 if TERCEIRA_PESSOA else REVELAR_RAIO)
 
 
 func _criar_ambiente() -> void:
@@ -128,6 +144,21 @@ func _criar_ambiente() -> void:
 	_env.fog_light_color = Color(0.20, 0.21, 0.22)
 	_env.fog_density = NEVOA_FORA
 	_env.tonemap_mode = Environment.TONE_MAPPER_FILMIC
+	if TERCEIRA_PESSOA:
+		# Em terceira pessoa se olha para cima: precisa haver céu. Encoberto, baixo e frio.
+		var ceu_mat := ProceduralSkyMaterial.new()
+		ceu_mat.sky_top_color = CEU_ALTO
+		ceu_mat.sky_horizon_color = CEU_HORIZONTE
+		ceu_mat.ground_horizon_color = CEU_HORIZONTE
+		ceu_mat.ground_bottom_color = Color(0.10, 0.10, 0.11)
+		ceu_mat.sky_curve = 0.12
+		ceu_mat.sun_angle_max = 40.0
+		var ceu := Sky.new()
+		ceu.sky_material = ceu_mat
+		_env.sky = ceu
+		_env.background_mode = Environment.BG_SKY
+		_env.fog_light_color = NEVOA_COR_3P
+		_env.fog_sky_affect = 0.25
 	var mundo := WorldEnvironment.new()
 	mundo.environment = _env
 	add_child(mundo)
@@ -144,6 +175,7 @@ func _criar_ambiente() -> void:
 func _criar_jogador() -> void:
 	jogador = Jogador.new()
 	jogador.name = "Aldric"
+	jogador.terceira_pessoa = TERCEIRA_PESSOA
 	jogador.position = CasteloMapa.INICIO + Vector3(0, 0.2, 0)
 	add_child(jogador)
 	jogador.morreu.connect(_ao_morrer)
@@ -188,12 +220,15 @@ func _criar_interface() -> void:
 
 func _ao_morrer() -> void:
 	_hud.modo = "morte"
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 
 
 func _alternar_pausa() -> void:
 	if _hud.modo == "jogo" or _hud.modo == "pausa":
 		get_tree().paused = not get_tree().paused
 		_hud.modo = "pausa" if get_tree().paused else "jogo"
+		if TERCEIRA_PESSOA:
+			Input.mouse_mode = Input.MOUSE_MODE_VISIBLE if get_tree().paused else Input.MOUSE_MODE_CAPTURED
 
 
 ## Câmera ortográfica bem alta: o castelo inteiro de uma vez, para ler a planta.

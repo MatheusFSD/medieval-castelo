@@ -56,6 +56,22 @@ const RECUO_LAJE := 0.02     # a laje do piso para 2 cm ANTES da linha da divisa
                              # esse o z-fighting das escadas da torre e do adarve.
 const ORLA := 1.2              # faixa do chão rente à parede que junta sujeira
 
+## GANCHOS DA ARQUITETURA (ArquiteturaCastelo). Desligados, o blockout é exatamente o de antes.
+##  material_de  Callable(estilo, parte, lugar) -> Material: troca a fórmula antiga pelos materiais PBR
+##  sem_corte    o topo da parede deixa de ser pintado de preto (em terceira pessoa ele é visto)
+##  rampa_oculta a laje inclinada da rampa vira só colisão: quem se vê são os degraus de pedra
+##  registro     cada caixa de parede/piso/perna, com o setor e o lado, para o exportador do Blender
+static var material_de := Callable()
+static var sem_corte := false
+static var rampa_oculta := false
+static var registro: Array = []
+
+
+static func _material(estilo: String, parte: String, lugar: String) -> Material:
+	if material_de.is_valid():
+		return material_de.call(estilo, parte, lugar)
+	return EstiloCastelo.material(estilo, parte, lugar)
+
 
 ## Junta caixas de um mesmo material numa malha só. Guarda também as caixas para a colisão.
 class Lote extends RefCounted:
@@ -71,7 +87,10 @@ class Lote extends RefCounted:
 	# parecer cômodo em vez de caixas encostadas. Sem a grade não há onde pôr essa informação: uma
 	# face de quatro cantos só sabe interpolar de parede a parede.
 	func caixa(pos: Vector3, tam: Vector3, mat: Material, cor: Color, chao: float, solido := true,
-			giro := Basis.IDENTITY, corte_topo := false, orla := 0.0) -> void:
+			giro := Basis.IDENTITY, corte_topo := false, orla := 0.0, visivel := true) -> void:
+		if not visivel:
+			_colisoes.append({"pos": pos, "tam": tam, "giro": giro})
+			return
 		if not _por_material.has(mat):
 			_por_material[mat] = {"v": PackedVector3Array(), "n": PackedVector3Array(),
 				"c": PackedColorArray(), "i": PackedInt32Array()}
@@ -88,6 +107,12 @@ class Lote extends RefCounted:
 				w[(eixo + 2) % 3] = h[(eixo + 2) % 3]
 				# u e w já são meio-tamanho; os cortes abaixo vêm em fração de -1 a 1
 				var centro := n * h[eixo]
+				# Arquitetura nova: o FUNDO de uma caixa assentada no próprio chão está enterrado na laje
+				# — ninguém o vê e ele empata com o fundo da caixa vizinha. (No castelo antigo o corte de
+				# planta pintava essas faces de preto, e quem as ignorava era o pixel igual.)
+				if CasteloBlockout.sem_corte and eixo == 1 and lado < 0.0 and giro == Basis.IDENTITY \
+						and absf(pos.y - h.y - chao) < 0.05:
+					continue
 				var corte: bool = corte_topo and eixo == 1 and lado > 0.0
 				var face_de_cima: bool = eixo == 1 and lado > 0.0
 				# Cortes ao longo de cada eixo da face: um só quadrado, ou o anel da orla no chão
@@ -153,7 +178,8 @@ class Lote extends RefCounted:
 
 ## Monta a cor de vértice de um ponto. Ver o quadro de canais lá em cima.
 static func tingir(corte: bool, aberto: float, altura_acima_do_chao: float) -> Color:
-	return Color(0.0 if corte else 1.0, aberto, 1.0,
+	# Com a arquitetura ligada o canal B passa a ser DESGASTE (shaders/arquitetura.gdshader): zero aqui.
+	return Color(0.0 if corte and not sem_corte else 1.0, aberto, 0.0 if sem_corte else 1.0,
 		clampf(maxf(altura_acima_do_chao, 0.0) / ALTURA_REF, 0.0, 1.0))
 
 
@@ -278,7 +304,7 @@ static func _manchas(s: Setor) -> void:
 
 
 static func _piso(s: Setor, lote: Lote) -> void:
-	var mat := EstiloCastelo.material(s.estilo, "piso", s.nome)
+	var mat := _material(s.estilo, "piso", s.nome)
 	var a := s.alturas()
 	var dy := a.y - a.x
 	var chao := minf(a.x, a.y)
@@ -302,13 +328,13 @@ static func _piso(s: Setor, lote: Lote) -> void:
 	var rc := RECUO_LAJE * 2.0
 	var tam := Vector3(comp, Setor.LAJE, s.profundidade - rc) if eixo_x else Vector3(s.largura - rc, Setor.LAJE, comp)
 	lote.caixa(Vector3(s.x, (a.x + a.y) * 0.5 - Setor.LAJE * 0.5 / cos(ang), s.z), tam, mat,
-		Color.WHITE, chao - Setor.LAJE, true, giro)
+		Color.WHITE, chao - Setor.LAJE, true, giro, false, 0.0, not rampa_oculta)
 
 
 static func _parede(s: Setor, lado: String, lote: Lote, setores: Array) -> void:
 	if s.beirada.has(lado):
 		return        # beirada: o piso acaba e nada sobe. Quem contém o jogador é o cenário.
-	var mat := EstiloCastelo.material(s.estilo, "parede", s.nome)
+	var mat := _material(s.estilo, "parede", s.nome)
 	var ao_longo_de_x := lado == "norte" or lado == "sul"
 	var comprimento: float = s.largura if ao_longo_de_x else s.profundidade
 	# Quem abre a vista de uma parede inteira é a janela do shader em volta do jogador. A exceção é
@@ -415,6 +441,8 @@ static func _parede(s: Setor, lado: String, lote: Lote, setores: Array) -> void:
 				# O preto de corte de planta vale para o que a câmera corta acima da vista. O topo de um
 				# parapeito está ABAIXO dela: ali o que se vê é a pedra da coberta, não o corte.
 				lote.caixa(pos, tam, mat, Color.WHITE, base, true, Basis.IDENTITY, not eh_parapeito)
+				registro.append({"setor": s.nome, "tipo": "parede", "lado": lado, "pos": pos, "tam": tam,
+					"encostado": encostado, "parapeito": eh_parapeito})
 
 
 ## Alguma OUTRA sala levanta parede nesta mesma linha, passando por este ponto? Se levanta, esta
@@ -445,6 +473,8 @@ static func _vertical(s: Setor, lado: String) -> Vector2:
 		altura = Setor.ALTURA_MURETA
 	elif s.aberto:
 		altura = Setor.ALTURA_MURALHA if s.muros.has(lado) else Setor.ALTURA_PAREDE
+	elif s.pe_direito > 0.0:
+		altura = s.pe_direito + Setor.LAJE_TETO    # a sala fechada sobe até a cobertura
 	var faixa := s.faixa_y()
 	return Vector2(faixa.x, altura + faixa.y - faixa.x)   # numa rampa a parede acompanha o desnível
 
@@ -620,7 +650,7 @@ static func _saia(s: Setor, lote: Lote, setores: Array) -> void:
 	# assim que as quinas do castelo já se cruzavam sem ninguém notar. Com material diferente dos
 	# dois lados, a mesma briga vira flicker. E é verdade também na pedra: a base de um castelo é
 	# uma massa só de alvenaria, não a receita de cada sala que ela sustenta.
-	var mat := EstiloCastelo.material("muralha", "parede", "perna")
+	var mat := _material("muralha", "parede", "perna")
 	for i in cz.size() - 1:
 		var za: float = cz[i]
 		var zb: float = cz[i + 1]
@@ -642,6 +672,8 @@ static func _saia(s: Setor, lote: Lote, setores: Array) -> void:
 				var fim: float = xb if livre else xa
 				lote.caixa(Vector3((ini + fim) * 0.5, (SAIA_BASE + topo) * 0.5, zm),
 					Vector3(fim - ini, topo - SAIA_BASE, zb - za), mat, Color.WHITE, SAIA_BASE)
+				registro.append({"setor": s.nome, "tipo": "perna", "pos": Vector3((ini + fim) * 0.5, (SAIA_BASE + topo) * 0.5, zm),
+					"tam": Vector3(fim - ini, topo - SAIA_BASE, zb - za)})
 				tem = false
 
 
