@@ -15,3 +15,6 @@ tools/mixamo_espada_escudo/*.fbx
 
 # Logs
 *.log
+
+# Cidadela: malha do terreno intermediária (regenerável: python3 tools/cidadela/malha_terreno.py)
+tools/cidadela/_terreno_malha.npz

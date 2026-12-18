@@ -21,12 +21,12 @@ extends SceneTree
 ## rota, amarelo = fresta ambígua.
 
 const TETO_TRIS := 9000                      # orçamento da vila inteira (casas + objetos)
-const LIMITE := Rect2(-78.5, 45.5, 53.0, 45.0)   # x -78,5..-25,5  z 45,5..90,5
-const AREA := Rect2(-81.0, 39.0, 61.0, 55.0)     # o que se amostra: a vila e um pouco além dos vãos
+const LIMITE_LEGADO := Rect2(-78.5, 45.5, 53.0, 45.0)   # x -78,5..-25,5  z 45,5..90,5
+const AREA_LEGADO := Rect2(-81.0, 39.0, 61.0, 55.0)     # o que se amostra: a vila e um pouco além dos vãos
 const PASSO := 0.1                           # metros por célula
 const ALTURAS := [0.4, 1.0]                  # pega barril (0,9 m) e cerca (1,1 m), passa sob o beiral
-const ENTRADA := Vector2(-21.0, 68.0)        # no Pátio de Entrada, diante do vão leste
-const SAIDA := Vector2(-52.0, 41.0)          # nos Becos, depois do vão norte
+const ENTRADA_LEGADO := Vector2(-21.0, 68.0)        # no Pátio de Entrada, diante do vão leste
+const SAIDA_LEGADO := Vector2(-52.0, 41.0)          # nos Becos, depois do vão norte
 const CAPSULA := 0.70                        # diâmetro da cápsula de Aldric (raio 0,35 em player.gd)
 const BECO_MIN := 2.0                        # a rota principal não estreita abaixo disto
 const FRESTA_MAX := 1.6                      # acima disto um vão já lê como passagem
@@ -43,7 +43,25 @@ var _dist := PackedFloat32Array()            # metros até o colisor mais próxi
 var _falhas := 0
 
 
+# Na cidadela a vila mudou de lugar e virou rampa (0 -> 6 m): os mesmos recortes saem do setor
+var _limite := LIMITE_LEGADO
+var _area := AREA_LEGADO
+var _entrada := ENTRADA_LEGADO
+var _saida := SAIDA_LEGADO
+
+
 func _initialize() -> void:
+	if CasteloMapa.CIDADELA:
+		for s in CasteloMapa.setores():
+			if s.nome != "vila":
+				continue
+			_limite = Rect2(s.x0() + 1.5, s.z0() + 1.5, s.largura - 3.0, s.profundidade - 3.0)
+			_area = Rect2(s.x0() - 1.0, s.z0() - 5.0, s.largura + 5.0, s.profundidade + 7.0)
+			for v in s.vaos:
+				if v.lado == "leste":
+					_entrada = Vector2(s.x1() + 3.0, s.z + float(v.pos))
+				elif v.lado == "norte":
+					_saida = Vector2(s.x + float(v.pos), s.z0() - 3.0)
 	_cena = load("res://scenes/castelo.tscn").instantiate()
 	root.add_child(_cena)
 
@@ -104,8 +122,8 @@ func _conferir_limites_e_orcamento(pecas: Array) -> void:
 			var nome := String(mi.name)    # BibliotecaProc.instanciar dá à malha o nome do asset
 			por_asset[nome] = por_asset.get(nome, 0) + t
 			var caixa: AABB = (mi as MeshInstance3D).global_transform * (mi as MeshInstance3D).get_aabb()
-			if caixa.position.x < LIMITE.position.x - 0.01 or caixa.end.x > LIMITE.end.x + 0.01 \
-					or caixa.position.z < LIMITE.position.y - 0.01 or caixa.end.z > LIMITE.end.y + 0.01:
+			if caixa.position.x < _limite.position.x - 0.01 or caixa.end.x > _limite.end.x + 0.01 \
+					or caixa.position.z < _limite.position.y - 0.01 or caixa.end.z > _limite.end.y + 0.01:
 				fora.append("%s x %.2f..%.2f z %.2f..%.2f" % [c.name, caixa.position.x, caixa.end.x,
 					caixa.position.z, caixa.end.z])
 	var chaves := por_asset.keys()
@@ -120,8 +138,8 @@ func _conferir_limites_e_orcamento(pecas: Array) -> void:
 
 
 func _amostrar() -> void:
-	_nx = int(AREA.size.x / PASSO)
-	_nz = int(AREA.size.y / PASSO)
+	_nx = int(_area.size.x / PASSO)
+	_nz = int(_area.size.y / PASSO)
 	_bloq.resize(_nx * _nz)
 	_dono.resize(_nx * _nz)
 	var espaco: PhysicsDirectSpaceState3D = (_cena as Node3D).get_world_3d().direct_space_state
@@ -135,7 +153,7 @@ func _amostrar() -> void:
 			_dono[i] = -1
 			var p := _mundo(ix, iz)
 			for h in ALTURAS:
-				q.position = Vector3(p.x, h, p.y)
+				q.position = Vector3(p.x, _chao(p) + h, p.y)
 				var r: Array[Dictionary] = espaco.intersect_point(q, 1)
 				if not r.is_empty():
 					var n := _nome_de(r[0].collider)
@@ -154,11 +172,11 @@ func _nome_de(o: Object) -> String:
 
 
 func _mundo(ix: int, iz: int) -> Vector2:
-	return Vector2(AREA.position.x + (ix + 0.5) * PASSO, AREA.position.y + (iz + 0.5) * PASSO)
+	return Vector2(_area.position.x + (ix + 0.5) * PASSO, _area.position.y + (iz + 0.5) * PASSO)
 
 
 func _celula(p: Vector2) -> int:
-	return int((p.y - AREA.position.y) / PASSO) * _nx + int((p.x - AREA.position.x) / PASSO)
+	return int((p.y - _area.position.y) / PASSO) * _nx + int((p.x - _area.position.x) / PASSO)
 
 
 ## Distância euclidiana EXATA até a célula bloqueada mais próxima (Felzenszwalb, duas passadas).
@@ -225,8 +243,8 @@ func _largura(i: int) -> float:
 ## A rota de gargalo mais largo e o percurso mais curto que a cápsula consegue fazer. Imprime ONDE
 ## fica o ponto mais estreito: é lá que se mexe se reprovar.
 func _rota() -> PackedInt32Array:
-	var a := _celula(ENTRADA)
-	var b := _celula(SAIDA)
+	var a := _celula(_entrada)
+	var b := _celula(_saida)
 	var curta := _bfs(a, b, CAPSULA * 0.5 + PASSO * 0.5)
 	if curta.is_empty():
 		_checar("a vila se atravessa do vão leste ao vão norte", false, "nem a cápsula passa")
@@ -234,7 +252,7 @@ func _rota() -> PackedInt32Array:
 	_pior = _mais_larga(a, b)
 	var pior := _pior
 	var p := _mundo(pior % _nx, pior / _nx)
-	var reta := ENTRADA.distance_to(SAIDA)
+	var reta := _entrada.distance_to(_saida)
 	print("rota: gargalo de %.2f m em x %.1f z %.1f   ·   percurso mais curto %.0f m (linha reta %.0f m, %.1fx)"
 		% [_largura(pior), p.x, p.y, _comprimento(curta), reta, _comprimento(curta) / reta])
 	_checar("a rota principal não estreita abaixo de %.1f m" % BECO_MIN, _largura(pior) >= BECO_MIN - 0.001,
@@ -385,7 +403,7 @@ func _alcance(a: int, folga: float) -> PackedByteArray:
 ## vão entre a casa e a muralha tampado por barris não é problema de ninguém.
 func _frestas() -> Array:
 	var achadas := {}
-	var chega := _alcance(_celula(ENTRADA), CAPSULA * 0.5 + PASSO * 0.5)
+	var chega := _alcance(_celula(_entrada), CAPSULA * 0.5 + PASSO * 0.5)
 	var dirs := [Vector2i(1, 0), Vector2i(0, 1), Vector2i(1, 1), Vector2i(1, -1)]
 	for iz in range(1, _nz - 1):
 		for ix in range(1, _nx - 1):
@@ -395,7 +413,7 @@ func _frestas() -> Array:
 			if _dist[i] >= FRESTA_MAX * 0.5 + PASSO:
 				continue
 			var p := _mundo(ix, iz)
-			if not LIMITE.has_point(p):
+			if not _limite.has_point(p):
 				continue
 			var melhor := {}
 			for d in dirs:
@@ -464,7 +482,7 @@ func _grande(nome: String) -> bool:
 
 func _gravar(caminho: String, rota: PackedInt32Array, frestas: Array) -> void:
 	var img := Image.create(_nx, _nz, false, Image.FORMAT_RGB8)
-	var chega := _alcance(_celula(ENTRADA), CAPSULA * 0.5 + PASSO * 0.5)
+	var chega := _alcance(_celula(_entrada), CAPSULA * 0.5 + PASSO * 0.5)
 	for iz in _nz:
 		for ix in _nx:
 			var i := iz * _nx + ix
@@ -498,3 +516,9 @@ func _gravar(caminho: String, rota: PackedInt32Array, frestas: Array) -> void:
 					img.set_pixel(x, z, Color(1.0, 0.85, 0.1))
 	img.save_png(caminho)
 	print("planta medida gravada em ", caminho)
+
+
+## O piso sob o ponto: o do setor (a vila da cidadela é rampa) ou o da terra lá fora.
+func _chao(p: Vector2) -> float:
+	var s: Setor = Setor.em(_cena.setores, p.x, p.y)
+	return s.altura_em(p.x, p.y) if s != null else 0.0

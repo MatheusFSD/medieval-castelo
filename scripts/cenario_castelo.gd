@@ -244,7 +244,10 @@ static func construir(pai: Node3D, por_nome: Dictionary) -> void:
 	raiz.name = "Cenario"
 	pai.add_child(raiz)
 	for b in BRASEIROS:
-		Braseiro.por(raiz, b.p, {"asset": b.get("asset", "braseiro_01"),
+		var bp: Vector3 = b.p
+		if CasteloMapa.CIDADELA:
+			bp = CasteloMapa.remapear3(bp.x, bp.z, bp.y)
+		Braseiro.por(raiz, bp, {"asset": b.get("asset", "braseiro_01"),
 			"alcance": b.get("alcance", Braseiro.ALCANCE), "energia": b.get("energia", Braseiro.ENERGIA)})
 	var faltando := {}
 	for i in PECAS.size():
@@ -277,6 +280,13 @@ static func _por(raiz: Node3D, c: Dictionary, i: int, por_nome: Dictionary) -> b
 	var s: Setor = Setor.em(por_nome.values(), float(c.x), float(c.z))
 	var y: float = (s.altura_em(float(c.x), float(c.z)) if s != null
 		else TerrenoCastelo.altura_em(float(c.x), float(c.z))) + float(c.get("y", 0.0))
+	if CasteloMapa.CIDADELA:
+		# a peça foi posta na planta antiga: vai para o mesmo lugar do setor de mesmo nome
+		var novo := CasteloMapa.remapear3(float(c.x), float(c.z))
+		c = c.duplicate()
+		c.x = novo.x
+		c.z = novo.z
+		y = novo.y + float(c.get("y", 0.0))
 	# Com janela: casa do lado +X/+Z de Aldric abre em pontilhado, como a parede.
 	var visual := BibliotecaProc.instanciar(asset, true)
 	# O nome começa por "Pedra" porque é o que a detecção de parede à frente do personagem procura.

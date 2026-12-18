@@ -2,6 +2,8 @@
 
 Jogo medieval com câmera isométrica, feito no **Godot 4.7** com combate de espada e escudo e um shader de tilt-shift. A história está em [docs/historia.md](docs/historia.md).
 
+> **A cidadela** (a planta nova: três cinturões de muralha e um subterrâneo, 140 m de subida, 8 atalhos e 8
+> mirantes; como refazê-la e como voltar ao castelo antigo) está em [docs/cidadela.md](docs/cidadela.md).
 > **O castelo** (texturas geradas por fórmula, terreno de fora, ambientação com assets e o que está
 > quebrado nele) tem documento próprio: [docs/castelo.md](docs/castelo.md).
 > **A arquitetura nova do castelo** (abóbadas, portais, torres e materiais PBR gerados no Blender,

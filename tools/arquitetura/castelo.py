@@ -128,6 +128,9 @@ def linha_do_lado(s, lado):
 
 
 # ------------------------------------------------------------------ acumuladores
+# para onde vão os GLB e a colisão: o castelo antigo em assets/arquitetura; a cidadela passa
+# PASTA_SAIDA = assets/cidadela/arquitetura (ver tools/cidadela/massas.py)
+PASTA_SAIDA = globals().get("PASTA_SAIDA") or os.path.join(PROJETO, "assets", "arquitetura")
 MALHAS = {}
 COLISOES = []
 LADO_ATUAL = [""]
@@ -951,7 +954,7 @@ def criar_objetos():
 
 def exportar(cols):
     import bpy
-    pasta = os.path.join(PROJETO, "assets", "arquitetura", "setores")
+    pasta = os.path.join(PASTA_SAIDA, "setores")
     os.makedirs(pasta, exist_ok=True)
     for f in os.listdir(pasta):
         if f.endswith(".glb"):
@@ -969,7 +972,7 @@ def exportar(cols):
                                   export_apply=False, export_animations=False, export_skins=False,
                                   export_morph=False, export_cameras=False, export_lights=False)
     logging.disable(logging.NOTSET)
-    with open(os.path.join(PROJETO, "assets", "arquitetura", "colisoes.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join(PASTA_SAIDA, "colisoes.json"), "w", encoding="utf-8") as f:
         json.dump(COLISOES, f)
 
 
@@ -978,13 +981,14 @@ def montar():
     COLISOES.clear()
     PLANO.clear()
     t0 = time.time()
-    fechadas = [s for s in D["setores"] if not s["aberto"] and s["pe"] > 0]
+    # o poço helicoidal (logico) vem pronto de tools/cidadela/massas.py
+    fechadas = [s for s in D["setores"] if not s["aberto"] and s["pe"] > 0 and not s.get("logico")]
     for s in fechadas:
         planejar(s)
     for s in fechadas:
         construir_sala(s)
     for s in D["setores"]:
-        if s["aberto"]:
+        if s["aberto"] and not s.get("logico"):
             construir_aberto(s)
     vestir_paredes()
     construir_portais()

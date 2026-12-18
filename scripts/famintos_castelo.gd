@@ -34,7 +34,8 @@ const MARGEM_PAREDE := 2.5       # m: a patrulha não encosta nas paredes do set
 static func construir(pai: Node3D, setores: Array) -> void:
 	var semente := 1
 	for s: Setor in setores:
-		for p: Vector2 in POR_SETOR.get(s.nome, []):
+		for p0: Vector2 in POR_SETOR.get(s.nome, []):
+			var p := CasteloMapa.remapear(p0.x, p0.y)
 			var f := Faminto.new()
 			var area := Rect2(s.x0(), s.z0(), s.largura, s.profundidade).grow(-MARGEM_PAREDE)
 			f.position = Vector3(p.x, s.altura_em(p.x, p.y) + 0.05, p.y)

@@ -246,14 +246,138 @@ const SETORES := [
 		"vaos": [{"lado": "sul", "pos": 0, "larg": 8}]},
 ]
 
-## Onde o jogador começa (a ponte sobre o fosso).
+## Onde o jogador começa na planta ANTIGA (a ponte sobre o fosso). Use `inicio()`.
 const INICIO := Vector3(0, 0, 131)
+
+## CIDADELA: a planta nova (tools/cidadela/cidadela.py gera assets/cidadela/cidadela.json). Os 41
+## compartimentos de SETORES continuam sendo o INVENTÁRIO: nome, rótulo, luz, cor, nota e estilo vêm
+## daqui; posição, altura e portas vêm do JSON. false = volta o castelo antigo, inteiro.
+const CIDADELA := true
+const ARQUIVO_CIDADELA := "res://assets/cidadela/cidadela.json"
+
+static var _doc := {}
+static var _legado: Array = []
+static var _novos := {}
 
 
 static func setores() -> Array:
+	if CIDADELA:
+		return _setores_cidadela()
+	return setores_legado()
+
+
+## A planta antiga, intacta (também é a referência para reposicionar cenário e inimigos).
+static func setores_legado() -> Array:
 	var r := []
 	for d in SETORES:
 		var q: Dictionary = d.duplicate()
 		q["estilo"] = ESTILO.get(d.nome, "masmorra")
 		r.append(Setor.de(q))
 	return r
+
+
+static func inicio() -> Vector3:
+	if not CIDADELA:
+		return INICIO
+	var i: Array = documento().inicio
+	return Vector3(i[0], i[1], i[2])
+
+
+## O JSON inteiro da cidadela (atalhos, mirantes, muralhas, marcos, terreno), lido uma vez.
+static func documento() -> Dictionary:
+	if _doc.is_empty():
+		var txt := FileAccess.get_file_as_string(ARQUIVO_CIDADELA)
+		var d = JSON.parse_string(txt)
+		assert(d is Dictionary, "CasteloMapa: %s não abriu" % ARQUIVO_CIDADELA)
+		_doc = d
+	return _doc
+
+
+static func _setores_cidadela() -> Array:
+	var antigos := {}
+	for d in SETORES:
+		antigos[d.nome] = d
+	var r := []
+	_novos.clear()
+	for e: Dictionary in documento().setores:
+		var base: Dictionary = antigos.get(e.get("modelo", e.nome), antigos.get(e.nome, {}))
+		var q := {}
+		# do inventário: o clima de cada lugar (luz, cor, rótulo, nota)
+		for k in ["rotulo", "ambiente", "energia", "cor", "nota"]:
+			if base.has(k):
+				q[k] = base[k]
+		if antigos.has(e.nome):
+			q["rotulo"] = antigos[e.nome].get("rotulo", e.nome)
+		elif e.has("rotulo"):
+			q["rotulo"] = e.rotulo
+		else:
+			q["rotulo"] = String(e.nome).capitalize()
+		if e.has("nota"):
+			q["nota"] = e.nota
+		elif not antigos.has(e.nome):
+			q["nota"] = ""
+		# da planta nova: onde, a que altura, por onde se passa
+		for k in ["nome", "x", "z", "w", "d", "piso", "aberto", "muros", "parapeito", "beirada", "vaos",
+				"logico", "helice", "cinturao", "tipo", "sub", "sem_saia", "modelo"]:
+			if e.has(k):
+				q[k] = e[k]
+		if e.has("rampa"):
+			q["rampa"] = e.rampa
+		q["estilo"] = e.get("estilo", ESTILO.get(e.nome, ESTILO.get(e.get("modelo", ""), "masmorra")))
+		var s := Setor.de(q)
+		r.append(s)
+		_novos[s.nome] = s
+	return r
+
+
+static func atalhos() -> Array:
+	return documento().get("atalhos", []) if CIDADELA else []
+
+
+static func mirantes() -> Array:
+	return documento().get("mirantes", []) if CIDADELA else []
+
+
+static func muralhas() -> Array:
+	return documento().get("muralhas", []) if CIDADELA else []
+
+
+## REPOSICIONAMENTO do que foi posto à mão na planta antiga (cenário, braseiros, famintos, armadura):
+## acha o setor antigo em que o ponto estava e leva o ponto para o MESMO lugar relativo no setor de
+## mesmo nome da cidadela (o deslocamento até o centro, na escala da sala nova). Fora de todo setor
+## antigo, o ponto estava no campo da chegada; vai para a esplanada ao sul da ponte.
+static func remapear(x: float, z: float) -> Vector2:
+	if not CIDADELA:
+		return Vector2(x, z)
+	if _legado.is_empty():
+		_legado = setores_legado()
+	if _novos.is_empty():
+		_setores_cidadela()
+	var velho := Setor.em(_legado, x, z)
+	if velho == null or not _novos.has(velho.nome):
+		var campo: Array = documento().terreno.campo
+		var cx := (float(campo[0]) + float(campo[2])) * 0.5
+		return Vector2(cx + x, float(campo[1]) + 6.0 + (z - 136.0))
+	var novo: Setor = _novos[velho.nome]
+	var sx := novo.largura / velho.largura
+	var sz := novo.profundidade / velho.profundidade
+	return Vector2(novo.x + (x - velho.x) * sx, novo.z + (z - velho.z) * sz)
+
+
+## Como `remapear`, já com a altura: o piso do setor novo naquele ponto (ou a terra, no campo).
+## `y_velho` é a altura absoluta na planta antiga: o que ela tinha ACIMA do piso antigo é mantido.
+static func remapear3(x: float, z: float, y_velho := NAN) -> Vector3:
+	if not CIDADELA:   # castelo antigo: identidade (sem altura dada, o piso do setor ali)
+		if not is_nan(y_velho):
+			return Vector3(x, y_velho, z)
+		var s := Setor.em(setores(), x, z)
+		return Vector3(x, s.altura_em(x, z) if s != null else TerrenoCastelo.altura_em(x, z), z)
+	var p := remapear(x, z)
+	var velho := Setor.em(_legado, x, z)
+	var piso_novo := TerrenoCastelo.altura_em(p.x, p.y)
+	if velho != null and _novos.has(velho.nome):
+		piso_novo = (_novos[velho.nome] as Setor).altura_em(p.x, p.y)
+	var acima := 0.0
+	if not is_nan(y_velho):
+		acima = y_velho - (velho.altura_em(x, z) if velho != null else 0.0)
+	return Vector3(p.x, piso_novo + acima, p.y)

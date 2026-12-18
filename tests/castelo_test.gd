@@ -18,7 +18,9 @@ func _initialize() -> void:
 				"sul": p = Vector2(s.x + float(v.pos), s.z1())
 				"oeste": p = Vector2(s.x0(), s.z + float(v.pos))
 				_: p = Vector2(s.x1(), s.z + float(v.pos))
-			portas.append({"s": s, "v": v, "p": p, "y": s.altura_em(p.x, p.y)})
+			# a escada helicoidal (logico) não tem piso plano: a altura do vão vem no próprio vão
+			var y: float = float(v.y) if s.logico and v.has("y") else s.altura_em(p.x, p.y)
+			portas.append({"s": s, "v": v, "p": p, "y": y})
 
 	# 1. Todo vão tem par
 	var viz := {}

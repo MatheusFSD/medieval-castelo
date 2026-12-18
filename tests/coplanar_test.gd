@@ -23,6 +23,8 @@ extends SceneTree
 const LIMITE_M2 := 300.0     # área total tolerada. Hoje são ~185 m², quase tudo fundo de parede
                              # enterrado sob o piso; o pior item isolado tem 3,5 m². (Até 13/12 a
                              # conta era pela CAIXA de cada triângulo e dava 740 para a mesma cena.)
+const LIMITE_M2_CIDADELA := 400.0   # a cidadela: 60 setores, ~960 mil triângulos (1,7x o castelo antigo);
+                                    # em 18/12/2026 eram 341 m², pior par 5,5 m² (faces dentro de parede)
 const PIOR_M2 := 8.0         # nenhum par isolado pode passar disto
 const GRUPO_MAX := 400       # plano com mais faces que isto é malha de terreno, não briga
 
@@ -80,7 +82,8 @@ func _process(_d: float) -> bool:
 		print("  %6.2f m2  %s" % [achados[n][0], achados[n][1]])
 	print("%d triângulos · %d pares invisíveis · %d que se veem · %.1f m2 em briga (pior %.2f m2)"
 		% [tris.size(), invisiveis, achados.size(), soma, pior])
-	var ok: bool = soma <= LIMITE_M2 and pior <= PIOR_M2
+	var limite := LIMITE_M2_CIDADELA if CasteloMapa.CIDADELA else LIMITE_M2
+	var ok: bool = soma <= limite and pior <= PIOR_M2
 	print("RESULTADO: ", "APROVADO" if ok else "REPROVADO")
 	quit(0 if ok else 1)
 	return true

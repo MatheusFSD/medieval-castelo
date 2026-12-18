@@ -29,6 +29,12 @@ var _passos := 0
 
 
 func _initialize() -> void:
+	# O fosso, a ponte e o campo deste teste são os do castelo antigo (coordenadas fixas). Na cidadela
+	# a terra é outra (tools/cidadela) e quem a confere é o cidadela_test.
+	if CasteloMapa.CIDADELA:
+		print("RESULTADO: PULADO (CasteloMapa.CIDADELA: a terra da cidadela é conferida em cidadela_test)")
+		quit(0)
+		return
 	_cena = load("res://scenes/castelo.tscn").instantiate()
 	root.add_child(_cena)
 

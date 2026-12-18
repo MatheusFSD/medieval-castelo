@@ -40,6 +40,8 @@ extends RefCounted
 ## inteira. De brinde, uma parede que atravessa dois níveis ganha limo nos dois pés.
 
 const MARGEM_VAO := 0.1        # folga para o vão não encostar na quina
+const RAMPA_DEGRAUS_MIN := 3.0  # (cidadela) rampa ao ar livre que sobe mais que isto: lados em degraus
+const PASSO_DEGRAU_PAREDE := 4.0 # comprimento de cada degrau da parede ao longo da rampa
 const FOLGA_QUINA := 0.04      # o quanto a ponta da parede para ANTES do plano da perpendicular
 ## A cor de vértice é um pacote de dados, não uma tinta. O shader lê assim:
 ##   R  0 = este é o topo cortado da parede (preenchimento de planta);  1 = superfície normal
@@ -65,6 +67,9 @@ static var material_de := Callable()
 static var sem_corte := false
 static var rampa_oculta := false
 static var registro: Array = []
+## Onde a fundação de um setor (a "saia") encontra a terra. Sem nada, é SAIA_BASE (o castelo antigo,
+## todo plantado em y = 0). Na cidadela, o chão varia 140 m e quem responde é o terreno.
+static var base_saia := Callable()
 
 
 static func _material(estilo: String, parte: String, lugar: String) -> Material:
@@ -207,6 +212,8 @@ static func construir(pai: Node3D, setores: Array) -> Dictionary:
 
 
 static func _montar(s: Setor, setores: Array) -> void:
+	if s.logico:
+		return      # a geometria do poço helicoidal vem pronta da arquitetura
 	var lote := Lote.new()
 	_piso(s, lote)
 	_saia(s, lote, setores)
@@ -387,6 +394,13 @@ static func _parede(s: Setor, lado: String, lote: Lote, setores: Array) -> void:
 			var m2 := _meia_espessura(s, lado_fim)
 			sobra_fim = (m2 + FOLGA_QUINA) if ao_longo_de_x else -m2
 	var centro_lado: float = s.x if ao_longo_de_x else s.z
+	# RAMPA LONGA: o lado que corre junto com a subida não pode ser uma caixa só da cota de baixo até
+	# a de cima mais a altura — num adarve de 180 m que sobe 22 m, a mureta de 1,3 m virava um muro de
+	# 23 m dos dois lados e o caminho de ronda, uma vala. Ali a parede vai em degraus que acompanham o
+	# piso (o escalonado das muralhas em encosta). Rampas curtas do castelo antigo não mudam.
+	var faixa_r := s.faixa_y()
+	var em_rampa: bool = CasteloMapa.CIDADELA and s.aberto and not s.rampa.is_empty() and (s.rampa.eixo == "x") == ao_longo_de_x \
+		and faixa_r.y - faixa_r.x > RAMPA_DEGRAUS_MIN
 	for seg in _segmentos(comprimento, _vaos_do_lado(s, lado)):
 		for p in _cortar(seg[0], seg[1], vizinhos):
 			var a0: float = p[0]
@@ -398,6 +412,15 @@ static func _parede(s: Setor, lado: String, lote: Lote, setores: Array) -> void:
 					centro_lado + p[1] + sobra_fim * 0.5, setores):
 				a1 += sobra_fim
 			if a1 - a0 < 0.05:
+				continue
+			if em_rampa:
+				# com a parede do vizinho na mesma linha, cada um fica com a METADE do seu lado (como as
+				# faixas "encostadas" abaixo): as duas inteiras na mesma linha dividiriam o mesmo plano
+				var viz_faixa: Vector2 = p[2]
+				var encosta: bool = viz_faixa.y - viz_faixa.x > 0.05
+				_parede_em_degraus(s, lado, lote, mat, a0, a1,
+					linha + para_dentro * e * 0.5 if encosta else linha, centro_lado, ao_longo_de_x,
+					e if eh_parapeito or encosta else e * 2.0, eh_parapeito, altura - (faixa_r.y - faixa_r.x))
 				continue
 			var meio: float = (a0 + a1) * 0.5
 			var comp: float = a1 - a0
@@ -463,6 +486,42 @@ static func _linha_segue(s: Setor, ao_longo_de_x: bool, linha: float, ponto: flo
 	return false
 
 
+## Um trecho [a0, a1] do lado de uma rampa longa, em degraus de PASSO_DEGRAU_PAREDE: cada peça vai
+## da cota mais baixa do piso no trecho até a mais alta mais a altura do lado.
+static func _parede_em_degraus(s: Setor, lado: String, lote: Lote, mat: Material, a0: float, a1: float,
+		linha: float, centro_lado: float, ao_longo_de_x: bool, esp: float, eh_parapeito: bool,
+		altura_lado: float) -> void:
+	var n := maxi(1, ceili((a1 - a0) / PASSO_DEGRAU_PAREDE))
+	var passo := (a1 - a0) / n
+	for i in n:
+		var u0 := a0 + passo * i
+		var u1 := u0 + passo
+		var y0: float
+		var y1: float
+		if ao_longo_de_x:
+			y0 = s.altura_em(centro_lado + u0, s.z)
+			y1 = s.altura_em(centro_lado + u1, s.z)
+		else:
+			y0 = s.altura_em(s.x, centro_lado + u0)
+			y1 = s.altura_em(s.x, centro_lado + u1)
+		var lo := minf(y0, y1) - Setor.LAJE
+		var topo := maxf(y0, y1) + altura_lado
+		# os degraus se sobrepõem 4 cm no sentido do comprimento: nenhuma fenda entre eles
+		var comp := passo + (FOLGA_QUINA if i < n - 1 else 0.0)
+		var meio := u0 + comp * 0.5
+		var pos: Vector3
+		var tam: Vector3
+		if ao_longo_de_x:
+			pos = Vector3(centro_lado + meio, (lo + topo) * 0.5, linha)
+			tam = Vector3(comp, topo - lo, esp)
+		else:
+			pos = Vector3(linha, (lo + topo) * 0.5, centro_lado + meio)
+			tam = Vector3(esp, topo - lo, comp)
+		lote.caixa(pos, tam, mat, Color.WHITE, lo, true, Basis.IDENTITY, not eh_parapeito)
+		registro.append({"setor": s.nome, "tipo": "parede", "lado": lado, "pos": pos, "tam": tam,
+			"encostado": false, "parapeito": eh_parapeito})
+
+
 ## Da base e da altura da parede de um lado. Fica à parte porque a vizinhança precisa da mesma
 ## conta para saber se a parede da sala ao lado encosta nesta em altura.
 static func _vertical(s: Setor, lado: String) -> Vector2:
@@ -493,8 +552,8 @@ static func _vizinhanca(s: Setor, lado: String, setores: Array) -> Array:
 	var centro: float = s.x if ao_longo_de_x else s.z
 	var r := []
 	for o: Setor in setores:
-		if o == s:
-			continue
+		if o == s or o.logico:
+			continue     # o poço helicoidal não levanta parede de blockout: não divide meia-parede
 		# A divisa tem que ser a MESMA linha: encostada de raspão não vira meia-parede
 		var dela: float = (o.z0() if contra == "norte" else o.z1()) if ao_longo_de_x 			else (o.x0() if contra == "oeste" else o.x1())
 		if absf(dela - linha) > 0.05:
@@ -595,13 +654,20 @@ const SAIA_MIN := 1.2            # desnível a partir do qual vale a pena dar pe
 const SAIA_FOLGA := 1.5          # apoio menor que isto é esquina de raspão, não é apoio
 
 static func _saia(s: Setor, lote: Lote, setores: Array) -> void:
+	if s.sem_saia or s.logico:
+		return
 	var a := s.alturas()
 	var topo: float = minf(a.x, a.y)
+	var base := SAIA_BASE
+	if base_saia.is_valid():
+		base = float(base_saia.call(s))
+		if topo - base < SAIA_MIN + 1.6:
+			return
 	# SÓ O QUE ESTÁ NO ALTO. A comparação tem que ser com o CHÃO (0), não com a base enterrada da
 	# perna: comparando com SAIA_BASE, um setor de piso 0 passava no teste e ganhava uma caixa cujo
 	# topo caía exatamente em y=0 — o mesmo plano da laje, no castelo inteiro. Era z-fighting em
 	# todo piso do jogo.
-	if topo < SAIA_MIN:
+	if not base_saia.is_valid() and topo < SAIA_MIN:
 		return
 	# A planta da perna é a do setor mais a espessura da parede, para a pedra descer no mesmo plano
 	# da muralha que está em cima; recuada, apareceria um ressalto em toda a volta.
@@ -670,10 +736,10 @@ static func _saia(s: Setor, lote: Lote, setores: Array) -> void:
 				ini = xa
 			if tem and (not livre or j == cx.size() - 2):
 				var fim: float = xb if livre else xa
-				lote.caixa(Vector3((ini + fim) * 0.5, (SAIA_BASE + topo) * 0.5, zm),
-					Vector3(fim - ini, topo - SAIA_BASE, zb - za), mat, Color.WHITE, SAIA_BASE)
-				registro.append({"setor": s.nome, "tipo": "perna", "pos": Vector3((ini + fim) * 0.5, (SAIA_BASE + topo) * 0.5, zm),
-					"tam": Vector3(fim - ini, topo - SAIA_BASE, zb - za)})
+				lote.caixa(Vector3((ini + fim) * 0.5, (base + topo) * 0.5, zm),
+					Vector3(fim - ini, topo - base, zb - za), mat, Color.WHITE, base)
+				registro.append({"setor": s.nome, "tipo": "perna", "pos": Vector3((ini + fim) * 0.5, (base + topo) * 0.5, zm),
+					"tam": Vector3(fim - ini, topo - base, zb - za)})
 				tem = false
 
 

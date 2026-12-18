@@ -1,0 +1,23 @@
+ponte                 completo    5.23 ms  ( 191 fps)   373859 tris   626 chamadas
+ponte              sem terreno    5.10 ms  ( 196 fps)   241570 tris   583 chamadas
+patio_entrada         completo    5.82 ms  ( 172 fps)   369416 tris   524 chamadas
+patio_entrada      sem terreno    5.81 ms  ( 172 fps)   261657 tris   487 chamadas
+vila                  completo    4.52 ms  ( 221 fps)   265691 tris   261 chamadas
+vila               sem terreno    4.86 ms  ( 206 fps)   170398 tris   231 chamadas
+mercado               completo    4.26 ms  ( 235 fps)   326880 tris   334 chamadas
+mercado            sem terreno    4.28 ms  ( 234 fps)   226012 tris   300 chamadas
+patio_armas           completo    4.20 ms  ( 238 fps)   376822 tris   314 chamadas
+patio_armas        sem terreno    4.24 ms  ( 236 fps)   271357 tris   281 chamadas
+salao                 completo    4.36 ms  ( 229 fps)   431631 tris   321 chamadas
+salao              sem terreno    4.18 ms  ( 239 fps)   322274 tris   288 chamadas
+celas                 completo    4.06 ms  ( 246 fps)   326554 tris   138 chamadas
+celas              sem terreno    3.98 ms  ( 251 fps)   231014 tris   109 chamadas
+adarve_leste_sul      completo    4.38 ms  ( 228 fps)   281978 tris   318 chamadas
+adarve_leste_sul   sem terreno    4.07 ms  ( 246 fps)   178664 tris   283 chamadas
+pomar                 completo    4.07 ms  ( 246 fps)   288805 tris   155 chamadas
+pomar              sem terreno    4.05 ms  ( 247 fps)   202616 tris   130 chamadas
+trono                 completo    5.16 ms  ( 194 fps)   438379 tris   574 chamadas
+trono              sem terreno    5.32 ms  ( 188 fps)   315473 tris   537 chamadas
+terraco_menagem       completo    5.29 ms  ( 189 fps)   460210 tris   595 chamadas
+terraco_menagem    sem terreno    5.63 ms  ( 178 fps)   338511 tris   557 chamadas
+MEDIA 4.67 ms (214 fps) | PIOR patio_entrada 5.82 ms (172 fps) | memória estática 89 MB | vídeo 106 MB | NVIDIA GeForce GTX 1650

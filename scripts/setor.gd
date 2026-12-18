@@ -51,6 +51,14 @@ var raiz: Node3D
 ## ARQUITETURA (ver ArquiteturaMapa): pé-direito da sala fechada, do piso até o teto. 0 = o castelo
 ## antigo, de paredes de 5 m sem teto. Quem preenche é ArquiteturaMapa.aplicar(), nunca o mapa.
 var pe_direito := 0.0
+## CIDADELA (ver CasteloMapa.CIDADELA). Na planta antiga ficam todos no padrão.
+var logico := false             # não vira caixa no blockout: a geometria vem pronta (escada helicoidal)
+var helice := {}                # {"y0", "y1"}: o poço helicoidal vai de y0 a y1
+var cinturao := 1               # 1 cidade baixa, 2 fortaleza, 3 castelo de cima, 0 subterrâneo, 9 travessia
+var tipo := "sala"              # sala, rua, escada, helice, adarve, mirante, ponte
+var sub := false                # escavado na montanha (a encosta passa por cima)
+var sem_saia := false           # não leva fundação até o chão (a ponte tem os arcos dela)
+var modelo := ""                # de que setor da planta antiga herda luz, cor e programa
 const LAJE_TETO := 0.8          # espessura da cobertura por cima do teto (abóbada + enchimento)
 
 
@@ -74,6 +82,13 @@ static func de(d: Dictionary) -> Setor:
 	s.beirada = d.get("beirada", [])
 	s.vaos = d.get("vaos", [])
 	s.nota = d.get("nota", "")
+	s.logico = d.get("logico", false)
+	s.helice = d.get("helice", {})
+	s.cinturao = int(d.get("cinturao", 1))
+	s.tipo = d.get("tipo", "sala")
+	s.sub = d.get("sub", false)
+	s.sem_saia = d.get("sem_saia", false)
+	s.modelo = d.get("modelo", s.nome)
 	return s
 
 

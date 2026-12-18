@@ -67,6 +67,8 @@ static var _baldes_tri := {}                   # Vector2i -> PackedInt32Array de
 
 ## Põe o terreno na cena. `setores` é a mesma lista que CasteloBlockout recebeu.
 static func construir(pai: Node3D, setores: Array) -> Node3D:
+	if CasteloMapa.CIDADELA:
+		return TerrenoCidadela.construir(pai, setores)
 	_setores = setores
 	_enterro_por_nome.clear()
 	_montar_baldes()
@@ -141,12 +143,16 @@ static func _solido(raiz: Node3D, nome: String, forma: Shape3D) -> void:
 ## Altura do chão de fora, lida da própria malha: o que se vê é o que se pisa e é onde a peça pousa.
 ## Vale para qualquer ponto; onde não há terra devolve o fundo do fosso.
 static func altura_em(x: float, z: float) -> float:
+	if CasteloMapa.CIDADELA:
+		return TerrenoCidadela.altura_em(x, z)
 	var h := _face_em(x, z)
 	return h if h > -INF else Y_FORA
 
 
 ## Há terra neste ponto? Serve ao teste que procura vão sem chão.
 static func tem_chao(x: float, z: float) -> bool:
+	if CasteloMapa.CIDADELA:
+		return true
 	return _face_em(x, z) > -INF
 
 
@@ -265,6 +271,8 @@ static func _montar_baldes() -> void:
 ## pátio no meio do castelo é a céu aberto e mesmo assim não tem horizonte, porque além da muralha
 ## dele há outra muralha.
 static func enterro(s: Setor) -> float:
+	if CasteloMapa.CIDADELA:
+		return TerrenoCidadela.enterro(s)
 	if _enterro_por_nome.has(s.nome):
 		return _enterro_por_nome[s.nome]
 	var perto := SAIDA_LONGE + CELULA

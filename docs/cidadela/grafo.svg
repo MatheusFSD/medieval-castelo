@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="358" height="945" font-family="Georgia, serif">
+<rect width="100%" height="100%" fill="#f6f3ec"/>
+<text x="12" y="20" font-size="16">Grafo de circulação — vermelho: atalho; azul tracejado: fecha laço (fora da MST); círculo grosso: ponto de articulação</text>
+<line x1="166.5" y1="900.0" x2="166.5" y2="840.0" stroke="#555" stroke-width="2"/>
+<line x1="166.5" y1="840.0" x2="166.5" y2="807.0" stroke="#555" stroke-width="2"/>
+<line x1="166.5" y1="807.0" x2="220.5" y2="816.0" stroke="#555" stroke-width="2"/>
+<line x1="220.5" y1="816.0" x2="274.5" y2="819.0" stroke="#555" stroke-width="2"/>
+<line x1="274.5" y1="819.0" x2="313.5" y2="819.0" stroke="#c0392b" stroke-width="2"/>
+<line x1="166.5" y1="807.0" x2="94.5" y2="792.0" stroke="#555" stroke-width="2"/>
+<line x1="94.5" y1="792.0" x2="45.0" y2="768.0" stroke="#555" stroke-width="2"/>
+<line x1="94.5" y1="792.0" x2="88.5" y2="738.0" stroke="#555" stroke-width="2"/>
+<line x1="88.5" y1="738.0" x2="172.5" y2="706.5" stroke="#2e86c1" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="172.5" y1="706.5" x2="244.5" y2="711.0" stroke="#2e86c1" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="166.5" y1="807.0" x2="166.5" y2="764.2" stroke="#555" stroke-width="2"/>
+<line x1="172.5" y1="706.5" x2="166.5" y2="764.2" stroke="#555" stroke-width="2"/>
+<line x1="220.5" y1="816.0" x2="232.5" y2="766.5" stroke="#c0392b" stroke-width="2"/>
+<line x1="244.5" y1="711.0" x2="232.5" y2="766.5" stroke="#c0392b" stroke-width="2"/>
+<line x1="172.5" y1="706.5" x2="172.5" y2="655.5" stroke="#555" stroke-width="2"/>
+<line x1="172.5" y1="655.5" x2="165.0" y2="631.5" stroke="#555" stroke-width="2"/>
+<line x1="165.0" y1="631.5" x2="154.5" y2="607.5" stroke="#555" stroke-width="2"/>
+<line x1="154.5" y1="607.5" x2="154.5" y2="580.5" stroke="#555" stroke-width="2"/>
+<line x1="154.5" y1="580.5" x2="154.5" y2="538.5" stroke="#555" stroke-width="2"/>
+<line x1="154.5" y1="538.5" x2="217.5" y2="550.5" stroke="#2e86c1" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="154.5" y1="538.5" x2="100.5" y2="552.0" stroke="#555" stroke-width="2"/>
+<line x1="100.5" y1="552.0" x2="67.5" y2="556.5" stroke="#555" stroke-width="2"/>
+<line x1="67.5" y1="556.5" x2="67.5" y2="591.0" stroke="#555" stroke-width="2"/>
+<line x1="154.5" y1="538.5" x2="153.0" y2="478.5" stroke="#555" stroke-width="2"/>
+<line x1="153.0" y1="478.5" x2="93.0" y2="481.5" stroke="#2e86c1" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="153.0" y1="478.5" x2="135.0" y2="436.5" stroke="#555" stroke-width="2"/>
+<line x1="135.0" y1="436.5" x2="123.0" y2="400.5" stroke="#555" stroke-width="2"/>
+<line x1="153.0" y1="478.5" x2="177.0" y2="436.5" stroke="#555" stroke-width="2"/>
+<line x1="93.0" y1="481.5" x2="78.8" y2="517.5" stroke="#555" stroke-width="2"/>
+<line x1="67.5" y1="556.5" x2="78.8" y2="517.5" stroke="#555" stroke-width="2"/>
+<line x1="177.0" y1="436.5" x2="195.0" y2="400.5" stroke="#555" stroke-width="2"/>
+<line x1="217.5" y1="550.5" x2="226.5" y2="502.5" stroke="#555" stroke-width="2"/>
+<line x1="226.5" y1="502.5" x2="229.5" y2="457.5" stroke="#555" stroke-width="2"/>
+<line x1="229.5" y1="457.5" x2="243.0" y2="415.5" stroke="#555" stroke-width="2"/>
+<line x1="229.5" y1="457.5" x2="181.5" y2="459.0" stroke="#555" stroke-width="2"/>
+<line x1="181.5" y1="459.0" x2="136.5" y2="453.0" stroke="#555" stroke-width="2"/>
+<line x1="136.5" y1="453.0" x2="102.0" y2="453.0" stroke="#c0392b" stroke-width="2"/>
+<line x1="93.0" y1="481.5" x2="102.0" y2="453.0" stroke="#c0392b" stroke-width="2"/>
+<line x1="243.0" y1="415.5" x2="234.0" y2="343.5" stroke="#2e86c1" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="234.0" y1="343.5" x2="222.0" y2="271.5" stroke="#555" stroke-width="2"/>
+<line x1="195.0" y1="400.5" x2="205.5" y2="336.0" stroke="#c0392b" stroke-width="2"/>
+<line x1="222.0" y1="271.5" x2="205.5" y2="336.0" stroke="#c0392b" stroke-width="2"/>
+<line x1="313.5" y1="819.0" x2="313.5" y2="687.0" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="313.5" y1="687.0" x2="313.5" y2="555.0" stroke="#2e86c1" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="313.5" y1="555.0" x2="313.5" y2="406.5" stroke="#2e86c1" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="313.5" y1="406.5" x2="313.5" y2="258.0" stroke="#555" stroke-width="2"/>
+<line x1="313.5" y1="258.0" x2="313.5" y2="183.0" stroke="#555" stroke-width="2"/>
+<line x1="313.5" y1="183.0" x2="313.5" y2="108.0" stroke="#555" stroke-width="2"/>
+<line x1="313.5" y1="108.0" x2="265.5" y2="108.0" stroke="#555" stroke-width="2"/>
+<line x1="222.0" y1="271.5" x2="278.2" y2="258.0" stroke="#555" stroke-width="2"/>
+<line x1="313.5" y1="258.0" x2="278.2" y2="258.0" stroke="#555" stroke-width="2"/>
+<line x1="265.5" y1="108.0" x2="214.5" y2="108.0" stroke="#555" stroke-width="2"/>
+<line x1="214.5" y1="108.0" x2="214.5" y2="78.0" stroke="#555" stroke-width="2"/>
+<line x1="214.5" y1="78.0" x2="202.5" y2="48.0" stroke="#555" stroke-width="2"/>
+<line x1="202.5" y1="48.0" x2="190.5" y2="78.0" stroke="#555" stroke-width="2"/>
+<line x1="190.5" y1="78.0" x2="180.0" y2="120.0" stroke="#555" stroke-width="2"/>
+<line x1="180.0" y1="120.0" x2="163.5" y2="180.0" stroke="#555" stroke-width="2"/>
+<line x1="202.5" y1="48.0" x2="166.5" y2="54.0" stroke="#555" stroke-width="2"/>
+<line x1="166.5" y1="54.0" x2="124.5" y2="63.0" stroke="#555" stroke-width="2"/>
+<line x1="202.5" y1="48.0" x2="235.5" y2="45.0" stroke="#555" stroke-width="2"/>
+<line x1="235.5" y1="45.0" x2="202.5" y2="66.0" stroke="#555" stroke-width="2"/>
+<line x1="217.5" y1="550.5" x2="229.5" y2="629.2" stroke="#c0392b" stroke-width="2"/>
+<line x1="244.5" y1="711.0" x2="229.5" y2="629.2" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="67.5" y1="591.0" x2="70.5" y2="660.8" stroke="#c0392b" stroke-width="2"/>
+<line x1="88.5" y1="738.0" x2="70.5" y2="660.8" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="217.5" y1="550.5" x2="271.5" y2="555.0" stroke="#c0392b" stroke-width="2"/>
+<line x1="313.5" y1="555.0" x2="271.5" y2="555.0" stroke="#c0392b" stroke-width="2"/>
+<line x1="244.5" y1="711.0" x2="288.0" y2="711.0" stroke="#c0392b" stroke-width="2"/>
+<line x1="313.5" y1="687.0" x2="288.0" y2="711.0" stroke="#c0392b" stroke-width="2"/>
+<circle cx="166.5" cy="900.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="174.5" y="903.0" font-size="9">ponte (0)</text>
+<circle cx="166.5" cy="840.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="174.5" y="843.0" font-size="9">barbaca (0)</text>
+<circle cx="166.5" cy="807.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="174.5" y="810.0" font-size="9">patio_entrada (0)</text>
+<circle cx="220.5" cy="816.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="228.5" y="819.0" font-size="9">estabulos (0)</text>
+<circle cx="274.5" cy="819.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="282.5" y="822.0" font-size="9">cocheira (0)</text>
+<circle cx="313.5" cy="819.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="321.5" y="822.0" font-size="9">c_atalho (12)</text>
+<circle cx="94.5" cy="792.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="102.5" y="795.0" font-size="9">vila (6)</text>
+<circle cx="45.0" cy="768.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="53.0" y="771.0" font-size="9">mirante_desfiladeiro (6)</text>
+<circle cx="88.5" cy="738.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="96.5" y="741.0" font-size="9">becos (12)</text>
+<circle cx="172.5" cy="706.5" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="180.5" y="709.5" font-size="9">mercado (12)</text>
+<circle cx="244.5" cy="711.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="252.5" y="714.0" font-size="9">horta (12)</text>
+<circle cx="166.5" cy="764.2" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="174.5" y="767.2" font-size="9">c_mercado (12)</text>
+<circle cx="232.5" cy="766.5" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="240.5" y="769.5" font-size="9">rampa_carrocas (12)</text>
+<circle cx="172.5" cy="655.5" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="180.5" y="658.5" font-size="9">escadaria_1 (22)</text>
+<circle cx="165.0" cy="631.5" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="173.0" y="634.5" font-size="9">patamar_escadaria (22)</text>
+<circle cx="154.5" cy="607.5" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="162.5" y="610.5" font-size="9">escadaria_2 (32)</text>
+<circle cx="154.5" cy="580.5" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="162.5" y="583.5" font-size="9">portao_interno (32)</text>
+<circle cx="154.5" cy="538.5" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="162.5" y="541.5" font-size="9">patio_armas (32)</text>
+<circle cx="217.5" cy="550.5" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="225.5" y="553.5" font-size="9">armaria (32)</text>
+<circle cx="100.5" cy="552.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="108.5" y="555.0" font-size="9">c_capela (32)</text>
+<circle cx="67.5" cy="556.5" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="75.5" y="559.5" font-size="9">capela (32)</text>
+<circle cx="67.5" cy="591.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="75.5" y="594.0" font-size="9">terraco_capela (32)</text>
+<circle cx="153.0" cy="478.5" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="161.0" y="481.5" font-size="9">salao (32)</text>
+<circle cx="93.0" cy="481.5" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="101.0" y="484.5" font-size="9">cozinha (32)</text>
+<circle cx="135.0" cy="436.5" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="143.0" y="439.5" font-size="9">c_enfermaria (32)</text>
+<circle cx="123.0" cy="400.5" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="131.0" y="403.5" font-size="9">enfermaria (32)</text>
+<circle cx="177.0" cy="436.5" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="185.0" y="439.5" font-size="9">c_biblioteca (32)</text>
+<circle cx="78.8" cy="517.5" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="86.8" y="520.5" font-size="9">sacristia (32)</text>
+<circle cx="195.0" cy="400.5" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="203.0" y="403.5" font-size="9">biblioteca (32)</text>
+<circle cx="226.5" cy="502.5" r="6" fill="#5d566a" stroke="#000" stroke-width="3"/>
+<text x="234.5" y="505.5" font-size="9">escada_masmorra (32)</text>
+<circle cx="229.5" cy="457.5" r="6" fill="#5d566a" stroke="#000" stroke-width="3"/>
+<text x="237.5" y="460.5" font-size="9">celas (14)</text>
+<circle cx="243.0" cy="415.5" r="6" fill="#5d566a" stroke="#000" stroke-width="3"/>
+<text x="251.0" y="418.5" font-size="9">tortura (14)</text>
+<circle cx="181.5" cy="459.0" r="6" fill="#5d566a" stroke="#000" stroke-width="3"/>
+<text x="189.5" y="462.0" font-size="9">c_criptas (14)</text>
+<circle cx="136.5" cy="453.0" r="6" fill="#5d566a" stroke="#000" stroke-width="1"/>
+<text x="144.5" y="456.0" font-size="9">criptas (6)</text>
+<circle cx="102.0" cy="453.0" r="6" fill="#5d566a" stroke="#000" stroke-width="1"/>
+<text x="110.0" y="456.0" font-size="9">ossario (32)</text>
+<circle cx="234.0" cy="343.5" r="6" fill="#5d566a" stroke="#000" stroke-width="3"/>
+<text x="242.0" y="346.5" font-size="9">c_pomar_sobe (46)</text>
+<circle cx="222.0" cy="271.5" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="230.0" y="274.5" font-size="9">pomar (46)</text>
+<circle cx="205.5" cy="336.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="213.5" y="339.0" font-size="9">c_pomar (46)</text>
+<circle cx="313.5" cy="687.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="321.5" y="690.0" font-size="9">adarve_leste_sul (34)</text>
+<circle cx="313.5" cy="555.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="321.5" y="558.0" font-size="9">torre_sudeste (34)</text>
+<circle cx="313.5" cy="406.5" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="321.5" y="409.5" font-size="9">adarve_leste_centro (56)</text>
+<circle cx="313.5" cy="258.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="321.5" y="261.0" font-size="9">torre_leste (56)</text>
+<circle cx="313.5" cy="183.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="321.5" y="186.0" font-size="9">adarve_leste (86)</text>
+<circle cx="313.5" cy="108.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="321.5" y="111.0" font-size="9">torre_nordeste (86)</text>
+<circle cx="265.5" cy="108.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="273.5" y="111.0" font-size="9">adarve_norte (86)</text>
+<circle cx="278.2" cy="258.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="286.2" y="261.0" font-size="9">escada_adarve (56)</text>
+<circle cx="214.5" cy="108.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="222.5" y="111.0" font-size="9">torre_base (86)</text>
+<circle cx="214.5" cy="78.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="222.5" y="81.0" font-size="9">escada_t1 (100)</text>
+<circle cx="202.5" cy="48.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="210.5" y="51.0" font-size="9">patamar (100)</text>
+<circle cx="190.5" cy="78.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="198.5" y="81.0" font-size="9">escada_t2 (114)</text>
+<circle cx="180.0" cy="120.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="188.0" y="123.0" font-size="9">antecamara (114)</text>
+<circle cx="163.5" cy="180.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="171.5" y="183.0" font-size="9">trono (114)</text>
+<circle cx="166.5" cy="54.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="174.5" y="57.0" font-size="9">c_jardim (100)</text>
+<circle cx="124.5" cy="63.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="132.5" y="66.0" font-size="9">jardim_alto (100)</text>
+<circle cx="235.5" cy="45.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="3"/>
+<text x="243.5" y="48.0" font-size="9">escada_menagem (140)</text>
+<circle cx="202.5" cy="66.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="210.5" y="69.0" font-size="9">terraco_menagem (140)</text>
+<circle cx="229.5" cy="629.2" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="237.5" y="632.2" font-size="9">rampa_poterna (32)</text>
+<circle cx="70.5" cy="660.8" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="78.5" y="663.8" font-size="9">escada_penitentes (32)</text>
+<circle cx="271.5" cy="555.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="279.5" y="558.0" font-size="9">passadico_armaria (34)</text>
+<circle cx="288.0" cy="711.0" r="6" fill="#d8c9a3" stroke="#000" stroke-width="1"/>
+<text x="296.0" y="714.0" font-size="9">escada_horta (21)</text>
+</svg>

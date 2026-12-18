@@ -43,6 +43,7 @@ func _process(_delta: float) -> bool:
 		var eixo_x: bool = s.rampa.eixo == "x"
 		var n := 40
 		var anterior := INF
+		var alvo_anterior := 0.0
 		var faixa: Vector2 = s.faixa_y()
 		for k in n + 1:
 			var t := float(k) / n
@@ -50,20 +51,34 @@ func _process(_delta: float) -> bool:
 			var x: float = lerpf(s.x0() + 1.5, s.x1() - 1.5, t) if eixo_x else s.x
 			var z: float = s.z if eixo_x else lerpf(s.z0() + 1.5, s.z1() - 1.5, t)
 			var alvo: float = s.altura_em(x, z)
-			# O raio começa ACIMA de tudo: se nascer dentro de uma parede, não acerta nada
-			var q := PhysicsRayQueryParameters3D.create(Vector3(x, faixa.y + 8.0, z), Vector3(x, faixa.x - 3.0, z), 1)
+			# O raio começa 3 m acima do piso pretendido: o arco, o passadiço ou a abóbada que passa por
+			# cima da rampa não é chão (e o que ficar abaixo de 3 m já barraria o personagem de qualquer jeito)
+			var q := PhysicsRayQueryParameters3D.create(Vector3(x, alvo + 3.0, z), Vector3(x, faixa.x - 3.0, z), 1)
 			q.exclude = _tetos   # a abóbada da arquitetura nova não é chão
 			var r := espaco.intersect_ray(q)
+			# o cenário (casa, carroça) em cima de uma RUA em rampa não é o chão dela
+			var fora := _tetos.duplicate()
+			# a encosta da montanha (cidadela) passa por cima das salas escavadas: não é chão delas
+			for solo in _cena.find_children("SoloCidadela", "StaticBody3D", true, false):
+				fora.append((solo as CollisionObject3D).get_rid())
+			q.exclude = fora
+			r = espaco.intersect_ray(q)
+			while not r.is_empty() and String((r.collider as Node).name).begins_with("Pedra_"):
+				fora.append((r.collider as CollisionObject3D).get_rid())
+				q.exclude = fora
+				r = espaco.intersect_ray(q)
 			if r.is_empty():
 				buracos.append("%s em %.0f%%" % [s.nome, t * 100.0])
 				anterior = INF
 				continue
 			var h: float = r.position.y
 			if absf(h - alvo) > TOLERANCIA:
-				fora_do_lugar.append("%s em %.0f%% (%.2f m de diferença)" % [s.nome, t * 100.0, h - alvo])
-			if anterior != INF and absf(h - anterior) > DEGRAU_MAX:
+				fora_do_lugar.append("%s em %.0f%% (%.2f m de diferença, %s)" % [s.nome, t * 100.0, h - alvo, (r.collider as Node).get_parent().name + "/" + (r.collider as Node).name])
+			# degrau = salto ALÉM do que a própria rampa sobe entre duas amostras
+			if anterior != INF and absf((h - anterior) - (alvo - alvo_anterior)) > DEGRAU_MAX:
 				degraus.append("%s em %.0f%% (degrau de %.2f m)" % [s.nome, t * 100.0, absf(h - anterior)])
 			anterior = h
+			alvo_anterior = alvo
 	_checar("todas as rampas foram percorridas", rampas >= 6, "%d rampas" % rampas)
 	_checar("o chão existe em toda a rampa (sem buraco para cair)", buracos.is_empty(), str(buracos.slice(0, 4)))
 	_checar("a rampa está na altura pretendida de ponta a ponta", fora_do_lugar.is_empty(), str(fora_do_lugar.slice(0, 4)))

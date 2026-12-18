@@ -108,12 +108,33 @@ const FOLGA_CIMA := 0.55
 const PE_MINIMO := 3.2
 
 
+const CORREDOR := {"tipo": "corredor", "pe": 5.0, "teto": "berco", "arco": "romanico", "fase": 0}
+## Na cidadela, setor novo herda o programa do `modelo` (o setor da planta antiga de que copia o
+## clima) quando os dois são do mesmo tipo: aberto com aberto, fechado com fechado.
+static var _modelo := {}
+static var _aberto := {}
+
+
 static func programa(nome: String) -> Dictionary:
-	return PROGRAMA.get(nome, {"tipo": "corredor", "pe": 5.0, "teto": "berco", "arco": "romanico", "fase": 0})
+	if PROGRAMA.has(nome):
+		return PROGRAMA[nome]
+	var m: String = _modelo.get(nome, "")
+	if m != "" and PROGRAMA.has(m):
+		var p: Dictionary = PROGRAMA[m]
+		if bool(_aberto.get(nome, false)) == not p.has("pe"):
+			return p
+	return CORREDOR
+
+
+static func torres() -> Array:
+	return [] if CasteloMapa.CIDADELA else TORRES
 
 
 ## Preenche Setor.pe_direito de cada sala fechada, já descontado o que passa por cima dela.
 static func aplicar(setores: Array) -> void:
+	for s: Setor in setores:
+		_modelo[s.nome] = s.modelo
+		_aberto[s.nome] = s.aberto
 	for s: Setor in setores:
 		var p := programa(s.nome)
 		if s.aberto or not p.has("pe"):

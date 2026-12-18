@@ -24,6 +24,12 @@ func _checar(nome: String, condicao: bool, detalhe := "") -> void:
 		_falhas += 1
 
 
+## Os pontos do teste foram escritos na planta antiga; na cidadela vão para o mesmo lugar do setor
+## de mesmo nome (o mesmo reposicionamento que leva os famintos e o cenário).
+func _m(v: Vector3) -> Vector3:
+	return CasteloMapa.remapear3(v.x, v.z, v.y)
+
+
 func _todos() -> Array:
 	return get_nodes_in_group("famintos")
 
@@ -46,7 +52,7 @@ func _physics_process(_d: float) -> bool:
 		_checar("na ponte, todos assentam e desligam", ligados.is_empty(), "%d ligados" % ligados.size())
 	if _f == 45:
 		# Barbacã: entra pela porta sul e para à vista dos dois.
-		_por(Vector3(0, 0.1, 97.0))
+		_por(_m(Vector3(0, 0.1, 97.0)))
 		_alvo = _todos()[0]
 		_checar("chegou perto, acorda", not _alvo.dormindo and _alvo.visible and _alvo.can_process())
 	if _f == 95:
@@ -61,17 +67,17 @@ func _physics_process(_d: float) -> bool:
 		_checar("morre", _alvo.morto)
 	if _f == 505:
 		# Um do pátio do outro lado da parede, a menos de 12 m: está na tela, mas não vê.
-		_por(Vector3(-13.5, 0.1, 49.0))
-		_cego = _do_ponto(Vector2(-13.5, 56.5))
+		_por(_m(Vector3(-13.5, 0.1, 49.0)))
+		_cego = _do_ponto(CasteloMapa.remapear(-13.5, 56.5))
 	if _f == 560:
 		_checar("parede tapa a visão", not _cego.dormindo and not _cego._alerta, "a %.1f m" % _cego.global_position.distance_to(j.global_position))
-		_por(Vector3(0, 0.1, 131))
+		_por(CasteloMapa.inicio() + Vector3(0, 0.1, 0))
 	if _f == 700:
 		var acordados := _todos().filter(func(e): return not e.dormindo).size()
 		_checar("voltou para a ponte: todos dormem", acordados == 0, "%d acordados" % acordados)
 		var caiu := _todos().filter(func(e): return e.global_position.y < -0.5).size()
 		_checar("ninguém caiu do mapa", caiu == 0)
-		_checar("o chão do sangue é o piso do setor", absf(_c._altura_do_chao(Vector3(88, 9, -34)) - 7.0) < 0.01 and absf(_c._altura_do_chao(Vector3(0, 1, 92))) < 0.01)
+		_checar("o chão do sangue é o piso do setor", absf(_c._altura_do_chao(_m(Vector3(88, 9, -34))) - _m(Vector3(88, 7, -34)).y) < 0.01 and absf(_c._altura_do_chao(_m(Vector3(0, 1, 92))) - _m(Vector3(0, 0, 92)).y) < 0.01)
 		_sangue_e_parede()
 		j.receber_dano(999.0, Vector3.ZERO)
 		_checar("morrer mostra a tela de morte", _c._hud.modo == "morte")
@@ -83,18 +89,21 @@ func _physics_process(_d: float) -> bool:
 ## Gotas jogadas com força contra a parede leste do pátio caem do lado de cá, e a poça não a atravessa.
 func _sangue_e_parede() -> void:
 	var gore = get_first_node_in_group("gore")
-	var raio := PhysicsRayQueryParameters3D.create(Vector3(-13.5, 1.0, 72), Vector3(60, 1.0, 72), 1)
+	# z 80 na planta antiga: longe da porta leste do pátio (na cidadela ela mudou de lugar)
+	var o := _m(Vector3(-13.5, 1.0, 80 if CasteloMapa.CIDADELA else 72))
+	var z := o.z
+	var raio := PhysicsRayQueryParameters3D.create(o, o + Vector3(73.5, 0, 0), 1)
 	var parede: float = root.get_world_3d().direct_space_state.intersect_ray(raio).position.x
 	gore._gotas.clear()
 	for i in 20:
-		gore.gota(Vector3(parede - 0.8, 1.2, 72), Vector3(6, 2, 0))
+		gore.gota(Vector3(parede - 0.8, o.y + 0.2, z), Vector3(6, 2, 0))
 	var longe := -INF
 	while not gore._gotas.is_empty():
 		gore._atualizar_gotas(1.0 / 60.0)
 		for g in gore._gotas:
 			longe = maxf(longe, g.pos.x)
 	_checar("o sangue não atravessa a parede", longe < parede and longe > parede - 0.3, "gota em %.2f, parede em %.2f" % [longe, parede])
-	var cabe: Dictionary = gore._caber_no_piso(Vector3(parede - 0.3, 0, 72), 0.8)
+	var cabe: Dictionary = gore._caber_no_piso(Vector3(parede - 0.3, o.y - 1.0, z), 0.8)
 	_checar("a poça encosta na parede sem passar dela", cabe.pos.x + cabe.alcance < parede + 0.02 and cabe.alcance > 0.7, "borda em %.2f" % (cabe.pos.x + cabe.alcance))
 
 

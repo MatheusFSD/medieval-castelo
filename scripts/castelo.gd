@@ -54,6 +54,14 @@ const TERCEIRA_PESSOA := true
 const CEU_ALTO := Color(0.24, 0.27, 0.32)
 const CEU_HORIZONTE := Color(0.47, 0.49, 0.52)
 const NEVOA_COR_3P := Color(0.33, 0.35, 0.38)
+## CIDADELA (CasteloMapa.CIDADELA): a névoa F(d) = 1 - exp(-densidade·d) tem que deixar ler a
+## arquitetura de longe. Com 0,0007: a 150 m some 10%, a 500 m 30%, a 2 km 75% — os quatro planos
+## de profundidade continuam separados em vez de virar uma parede cinza.
+const NEVOA_CIDADELA := 0.0007
+const NEVOA_AEREA := 0.55          # o céu tinge o longe (perspectiva aérea)
+const CAMERA_LONGE := 6000.0       # o plano de corte da câmera: a montanha inteira e o horizonte
+## Atalhos da cidadela: começam fechados a cada corrida. true = todos abertos (teste, captura).
+const ATALHOS_ABERTOS := false
 
 ## TESTE do sistema de armadura: a armadura completa espalhada na ponte, na frente de onde o jogador
 ## nasce, de baixo para cima (grevas primeiro, elmo por último). Desligue quando as peças tiverem
@@ -75,12 +83,16 @@ func _ready() -> void:
 	else:
 		ArquiteturaCastelo.desativar()
 	_criar_ambiente()
+	# Na cidadela, a fundação de cada setor desce até a terra de verdade (não até y = -1,6)
+	CasteloBlockout.base_saia = TerrenoCidadela.base_saia if CasteloMapa.CIDADELA else Callable()
 	var por_nome := CasteloBlockout.construir(self, setores)
 	if ARQUITETURA:
 		ArquiteturaCastelo.construir(self, setores)
 	# A terra vem ANTES do cenário: é ela que diz em que altura a árvore de fora pousa.
 	TerrenoCastelo.construir(self, setores)
 	CenarioCastelo.construir(self, por_nome)
+	if CasteloMapa.CIDADELA:
+		PortaoAtalho.criar_todos(self, ATALHOS_ABERTOS)
 	_criar_gore()
 	_criar_jogador()
 	FamintosCastelo.construir(self, setores)
@@ -120,6 +132,11 @@ func _altura_do_chao(p: Vector3) -> float:
 		_setor_do_chao = Setor.em(setores, p.x, p.z, p.y)
 	if _setor_do_chao == null:
 		return TerrenoCastelo.altura_em(p.x, p.z)
+	if _setor_do_chao.logico:
+		# escada helicoidal: o piso não é um plano; pergunta para a colisão
+		var q := PhysicsRayQueryParameters3D.create(p + Vector3.UP * 0.5, p + Vector3.DOWN * 30.0)
+		var r := get_world_3d().direct_space_state.intersect_ray(q)
+		return (r.position as Vector3).y if not r.is_empty() else _setor_do_chao.piso
 	return _setor_do_chao.altura_em(p.x, p.z)
 
 
@@ -159,6 +176,9 @@ func _criar_ambiente() -> void:
 		_env.background_mode = Environment.BG_SKY
 		_env.fog_light_color = NEVOA_COR_3P
 		_env.fog_sky_affect = 0.25
+		if CasteloMapa.CIDADELA:
+			_env.fog_density = NEVOA_CIDADELA
+			_env.fog_aerial_perspective = NEVOA_AEREA
 	var mundo := WorldEnvironment.new()
 	mundo.environment = _env
 	add_child(mundo)
@@ -176,13 +196,15 @@ func _criar_jogador() -> void:
 	jogador = Jogador.new()
 	jogador.name = "Aldric"
 	jogador.terceira_pessoa = TERCEIRA_PESSOA
-	jogador.position = CasteloMapa.INICIO + Vector3(0, 0.2, 0)
+	jogador.position = CasteloMapa.inicio() + Vector3(0, 0.2, 0)
 	add_child(jogador)
+	if CasteloMapa.CIDADELA and jogador.camera != null:
+		jogador.camera.far = CAMERA_LONGE
 	jogador.morreu.connect(_ao_morrer)
 	if ARMADURA_DE_TESTE:
 		for par in ARMADURA_NA_PONTE:
 			var peca := PecaArmadura.criar(par[0])
-			peca.position = CasteloMapa.INICIO + (par[1] as Vector3)
+			peca.position = CasteloMapa.inicio() + (par[1] as Vector3)
 			add_child(peca)
 
 
@@ -236,8 +258,8 @@ func _criar_camera_alta() -> void:
 	_camera_alta = Camera3D.new()
 	_camera_alta.projection = Camera3D.PROJECTION_ORTHOGONAL
 	_camera_alta.rotation = Vector3(deg_to_rad(-35.264), deg_to_rad(45.0), 0)
-	_camera_alta.far = 900.0
-	_camera_alta.size = 260.0
+	_camera_alta.far = 2400.0 if CasteloMapa.CIDADELA else 900.0
+	_camera_alta.size = 720.0 if CasteloMapa.CIDADELA else 260.0
 	var centro := _centro_do_mapa()
 	_camera_alta.position = centro + _camera_alta.basis.z * 300.0
 	add_child(_camera_alta)
@@ -327,6 +349,8 @@ func _trocar_setor(s: Setor) -> void:
 	var fundo := TerrenoCastelo.enterro(s)
 	_fundo_alvo = FUNDO_FORA.lerp(FUNDO_DENTRO, fundo) if s.aberto else FUNDO_DENTRO
 	_nevoa_alvo = lerpf(NEVOA_FORA, NEVOA_DENTRO, fundo) if s.aberto else NEVOA_DENTRO
+	if CasteloMapa.CIDADELA and not s.sub:
+		_nevoa_alvo = NEVOA_CIDADELA if s.aberto else lerpf(NEVOA_CIDADELA, NEVOA_DENTRO, 0.4)
 	_rotulo.text = s.rotulo + ("    (" + s.nota + ")" if s.nota != "" else "")
 	if _so_perto:
 		_atualizar_visibilidade()

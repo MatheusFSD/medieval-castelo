@@ -19,6 +19,13 @@ extends RefCounted
 ## rampa passa a ser só colisão — quem se vê são os degraus de pedra.
 
 const PASTA := "res://assets/arquitetura"
+## As peças montadas (GLB por setor + colisoes.json): as do castelo antigo ficam em PASTA; as da
+## cidadela, à parte, para o castelo antigo continuar inteiro com CasteloMapa.CIDADELA = false.
+const PASTA_CIDADELA := "res://assets/cidadela/arquitetura"
+
+
+static func pasta_pecas() -> String:
+	return PASTA_CIDADELA if CasteloMapa.CIDADELA else PASTA
 const SHADER := "res://shaders/arquitetura.gdshader"
 const SHADER_VIDRO := "res://shaders/vitral.gdshader"
 
@@ -175,7 +182,7 @@ static func construir(pai: Node3D, setores: Array) -> Node3D:
 	var por_nome := {}
 	for s: Setor in setores:
 		por_nome[s.nome] = s
-	var pasta := PASTA + "/setores"
+	var pasta := pasta_pecas() + "/setores"
 	for arq in ResourceLoader.list_directory(pasta):
 		if not arq.ends_with(".glb"):
 			continue
@@ -214,7 +221,7 @@ static func _vestir(no: Node3D, estilo: String) -> void:
 
 
 static func _carregar_colisoes(raiz: Node3D, por_nome: Dictionary) -> void:
-	var arq := PASTA + "/colisoes.json"
+	var arq := pasta_pecas() + "/colisoes.json"
 	if not FileAccess.file_exists(arq):
 		return
 	var dados = JSON.parse_string(FileAccess.get_file_as_string(arq))
@@ -248,8 +255,12 @@ static func _carregar_colisoes(raiz: Node3D, por_nome: Dictionary) -> void:
 			var b := BoxShape3D.new()
 			b.size = Vector3(c.tam[0], c.tam[1], c.tam[2])
 			cs.shape = b
-			var giro := Basis.IDENTITY
-			if c.get("eixo", "") == "x":
+			var giro := Basis(Vector3.UP, float(c.get("giro", 0.0)))
+			if c.get("eixo", "") == "q":
+				# caixa girada em Y (`giro`) e depois inclinada no eixo Z local (`ang`): um degrau de
+				# rampa de escada helicoidal, um trecho de muralha que sobe a encosta
+				giro = Basis(Vector3.UP, float(c.get("giro", 0.0))) * Basis(Vector3(0, 0, 1), float(c.ang))
+			elif c.get("eixo", "") == "x":
 				giro = Basis(Vector3(0, 0, 1), float(c.ang))
 			elif c.get("eixo", "") == "z":
 				giro = Basis(Vector3(1, 0, 0), -float(c.ang))

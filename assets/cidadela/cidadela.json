@@ -1,0 +1,8151 @@
+{
+ "versao": 1,
+ "inicio": [
+  0.0,
+  0.0,
+  260.0
+ ],
+ "setores": [
+  {
+   "nome": "ponte",
+   "modelo": "ponte",
+   "x": 0.0,
+   "z": 232.0,
+   "w": 12.0,
+   "d": 64.0,
+   "piso": 0.0,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [
+    "leste",
+    "oeste"
+   ],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 0.0
+    }
+   ],
+   "cinturao": -1,
+   "tipo": "ponte",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": true,
+   "ritmo": "E",
+   "combate": "estreito",
+   "nota": "ponte sobre o desfiladeiro; o jogador nasce na ponta sul"
+  },
+  {
+   "nome": "barbaca",
+   "modelo": "barbaca",
+   "x": 0.0,
+   "z": 192.0,
+   "w": 24.0,
+   "d": 16.0,
+   "piso": 0.0,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 0.0
+    },
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 0.0
+    }
+   ],
+   "cinturao": 1,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "C",
+   "combate": "emboscada"
+  },
+  {
+   "nome": "patio_entrada",
+   "modelo": "patio_entrada",
+   "x": 0.0,
+   "z": 170.0,
+   "w": 40.0,
+   "d": 28.0,
+   "piso": 0.0,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 0.0
+    },
+    {
+     "lado": "leste",
+     "pos": 6.0,
+     "larg": 6.0,
+     "y": 0.0
+    },
+    {
+     "lado": "oeste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 0.0
+    },
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 0.0
+    }
+   ],
+   "cinturao": 1,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "E",
+   "combate": "arena"
+  },
+  {
+   "nome": "estabulos",
+   "modelo": "estabulos",
+   "x": 36.0,
+   "z": 176.0,
+   "w": 32.0,
+   "d": 24.0,
+   "piso": 0.0,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "oeste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 0.0
+    },
+    {
+     "lado": "leste",
+     "pos": 2.0,
+     "larg": 6.0,
+     "y": 0.0
+    },
+    {
+     "lado": "norte",
+     "pos": 8.0,
+     "larg": 6.0,
+     "y": 0.0
+    }
+   ],
+   "cinturao": 1,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "C",
+   "combate": "emboscada"
+  },
+  {
+   "nome": "cocheira",
+   "modelo": "cocheira",
+   "x": 72.0,
+   "z": 178.0,
+   "w": 40.0,
+   "d": 16.0,
+   "piso": 0.0,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "oeste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 0.0
+    },
+    {
+     "lado": "leste",
+     "pos": 0.0,
+     "larg": 4.0,
+     "y": 0.0
+    }
+   ],
+   "cinturao": 1,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "E",
+   "combate": "passagem"
+  },
+  {
+   "nome": "c_atalho",
+   "modelo": "c_atalho",
+   "x": 98.0,
+   "z": 178.0,
+   "w": 12.0,
+   "d": 12.0,
+   "piso": 0.0,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "oeste",
+     "pos": 0.0,
+     "larg": 4.0,
+     "y": 0.0
+    },
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 12.0
+    }
+   ],
+   "cinturao": 1,
+   "tipo": "helice",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "C",
+   "combate": "",
+   "helice": {
+    "y0": 0.0,
+    "y1": 12.0
+   },
+   "logico": true,
+   "nota": "torre da escada que desce da Grande Muralha"
+  },
+  {
+   "nome": "vila",
+   "modelo": "vila",
+   "x": -48.0,
+   "z": 160.0,
+   "w": 56.0,
+   "d": 48.0,
+   "piso": 6.0,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "leste",
+     "pos": 10.0,
+     "larg": 6.0,
+     "y": 0.0
+    },
+    {
+     "lado": "oeste",
+     "pos": -16.0,
+     "larg": 6.0,
+     "y": 6.0
+    },
+    {
+     "lado": "norte",
+     "pos": -14.0,
+     "larg": 6.0,
+     "y": 4.5
+    }
+   ],
+   "cinturao": 1,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "C",
+   "combate": "emboscada",
+   "rampa": {
+    "eixo": "x",
+    "para": 0.0
+   }
+  },
+  {
+   "nome": "mirante_desfiladeiro",
+   "modelo": "vila",
+   "x": -81.0,
+   "z": 144.0,
+   "w": 10.0,
+   "d": 14.0,
+   "piso": 6.0,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [
+    "norte",
+    "sul",
+    "oeste"
+   ],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "leste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 6.0
+    }
+   ],
+   "cinturao": 1,
+   "tipo": "mirante",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "E",
+   "combate": "",
+   "estilo": "muralha",
+   "rotulo": "Balcão do Desfiladeiro"
+  },
+  {
+   "nome": "becos",
+   "modelo": "becos",
+   "x": -52.0,
+   "z": 124.0,
+   "w": 48.0,
+   "d": 24.0,
+   "piso": 1.583,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": -10.0,
+     "larg": 6.0,
+     "y": 4.5
+    },
+    {
+     "lado": "leste",
+     "pos": -6.0,
+     "larg": 6.0,
+     "y": 11.583
+    },
+    {
+     "lado": "norte",
+     "pos": -12.0,
+     "larg": 6.0,
+     "y": 4.083
+    }
+   ],
+   "cinturao": 1,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "C",
+   "combate": "emboscada",
+   "rampa": {
+    "eixo": "x",
+    "para": 11.583
+   }
+  },
+  {
+   "nome": "mercado",
+   "modelo": "mercado",
+   "x": 4.0,
+   "z": 103.0,
+   "w": 64.0,
+   "d": 48.0,
+   "piso": 11.583,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "oeste",
+     "pos": 15.0,
+     "larg": 6.0,
+     "y": 11.583
+    },
+    {
+     "lado": "leste",
+     "pos": 3.0,
+     "larg": 8.0,
+     "y": 11.583
+    },
+    {
+     "lado": "sul",
+     "pos": -4.0,
+     "larg": 6.0,
+     "y": 11.583
+    },
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 11.583
+    }
+   ],
+   "cinturao": 1,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "E",
+   "combate": "arena"
+  },
+  {
+   "nome": "horta",
+   "modelo": "horta",
+   "x": 52.0,
+   "z": 106.0,
+   "w": 32.0,
+   "d": 32.0,
+   "piso": 11.583,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "oeste",
+     "pos": 0.0,
+     "larg": 8.0,
+     "y": 11.583
+    },
+    {
+     "lado": "sul",
+     "pos": -8.0,
+     "larg": 6.0,
+     "y": 11.583
+    },
+    {
+     "lado": "norte",
+     "pos": -10.0,
+     "larg": 6.0,
+     "y": 11.583
+    },
+    {
+     "lado": "leste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 11.583
+    }
+   ],
+   "cinturao": 1,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "E",
+   "combate": "arena"
+  },
+  {
+   "nome": "c_mercado",
+   "modelo": "c_mercado",
+   "x": 0.0,
+   "z": 141.5,
+   "w": 12.0,
+   "d": 29.0,
+   "piso": 11.583,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 0.0
+    },
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 11.583
+    }
+   ],
+   "cinturao": 1,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "C",
+   "combate": "",
+   "rampa": {
+    "eixo": "z",
+    "para": 0.0
+   },
+   "nota": "rua de degraus: o caminho curto, sem passar pela vila"
+  },
+  {
+   "nome": "rampa_carrocas",
+   "modelo": "cocheira",
+   "x": 44.0,
+   "z": 143.0,
+   "w": 8.0,
+   "d": 42.0,
+   "piso": 11.583,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 0.0
+    },
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 11.583
+    }
+   ],
+   "cinturao": 1,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "C",
+   "combate": "",
+   "rampa": {
+    "eixo": "z",
+    "para": 0.0
+   },
+   "estilo": "rua",
+   "rotulo": "Rampa das Carroças"
+  },
+  {
+   "nome": "escadaria_1",
+   "modelo": "c_mercado",
+   "x": 4.0,
+   "z": 69.0,
+   "w": 12.0,
+   "d": 20.0,
+   "piso": 21.583,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 11.583
+    },
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 21.583
+    }
+   ],
+   "cinturao": 1,
+   "tipo": "escada",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": "",
+   "rampa": {
+    "eixo": "z",
+    "para": 11.583
+   },
+   "estilo": "muralha",
+   "rotulo": "Escadaria do Mercado"
+  },
+  {
+   "nome": "patamar_escadaria",
+   "modelo": "c_mercado",
+   "x": -1.0,
+   "z": 53.0,
+   "w": 28.0,
+   "d": 12.0,
+   "piso": 21.583,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [
+    "sul",
+    "leste",
+    "oeste"
+   ],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 5.0,
+     "larg": 6.0,
+     "y": 21.583
+    },
+    {
+     "lado": "norte",
+     "pos": -7.0,
+     "larg": 6.0,
+     "y": 21.583
+    }
+   ],
+   "cinturao": 1,
+   "tipo": "mirante",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "E",
+   "combate": "",
+   "estilo": "muralha",
+   "rotulo": "Belvedere da Escadaria"
+  },
+  {
+   "nome": "escadaria_2",
+   "modelo": "c_mercado",
+   "x": -8.0,
+   "z": 37.0,
+   "w": 12.0,
+   "d": 20.0,
+   "piso": 31.583,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 21.583
+    },
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    }
+   ],
+   "cinturao": 1,
+   "tipo": "escada",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": "",
+   "rampa": {
+    "eixo": "z",
+    "para": 21.583
+   },
+   "estilo": "muralha",
+   "rotulo": "Escadaria do Portão"
+  },
+  {
+   "nome": "portao_interno",
+   "modelo": "portao_interno",
+   "x": -8.0,
+   "z": 19.0,
+   "w": 16.0,
+   "d": 16.0,
+   "piso": 31.583,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    }
+   ],
+   "cinturao": 2,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "C",
+   "combate": "emboscada"
+  },
+  {
+   "nome": "patio_armas",
+   "modelo": "patio_armas",
+   "x": -8.0,
+   "z": -9.0,
+   "w": 56.0,
+   "d": 40.0,
+   "piso": 31.583,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "leste",
+     "pos": 8.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "oeste",
+     "pos": 9.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "norte",
+     "pos": -1.0,
+     "larg": 6.0,
+     "y": 31.583
+    }
+   ],
+   "cinturao": 2,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "E",
+   "combate": "arena"
+  },
+  {
+   "nome": "armaria",
+   "modelo": "armaria",
+   "x": 34.0,
+   "z": -1.0,
+   "w": 28.0,
+   "d": 28.0,
+   "piso": 31.583,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "oeste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "norte",
+     "pos": 6.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "sul",
+     "pos": 8.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "leste",
+     "pos": 3.0,
+     "larg": 6.0,
+     "y": 31.583
+    }
+   ],
+   "cinturao": 2,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "C",
+   "combate": "emboscada"
+  },
+  {
+   "nome": "c_capela",
+   "modelo": "c_capela",
+   "x": -44.0,
+   "z": 0.0,
+   "w": 16.0,
+   "d": 8.0,
+   "piso": 31.583,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "leste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "oeste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    }
+   ],
+   "cinturao": 2,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": ""
+  },
+  {
+   "nome": "capela",
+   "modelo": "capela",
+   "x": -66.0,
+   "z": 3.0,
+   "w": 28.0,
+   "d": 32.0,
+   "piso": 31.583,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "leste",
+     "pos": -3.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "norte",
+     "pos": 7.5,
+     "larg": 6.0,
+     "y": 31.583
+    }
+   ],
+   "cinturao": 2,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "E",
+   "combate": "arena"
+  },
+  {
+   "nome": "terraco_capela",
+   "modelo": "c_capela",
+   "x": -66.0,
+   "z": 26.0,
+   "w": 28.0,
+   "d": 14.0,
+   "piso": 31.583,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [
+    "sul",
+    "oeste",
+    "leste"
+   ],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "sul",
+     "pos": 2.0,
+     "larg": 6.0,
+     "y": 31.583
+    }
+   ],
+   "cinturao": 2,
+   "tipo": "mirante",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "E",
+   "combate": "",
+   "estilo": "muralha",
+   "rotulo": "Terraço da Capela"
+  },
+  {
+   "nome": "salao",
+   "modelo": "salao",
+   "x": -9.0,
+   "z": -49.0,
+   "w": 48.0,
+   "d": 40.0,
+   "piso": 31.583,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "oeste",
+     "pos": 2.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "norte",
+     "pos": -12.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "norte",
+     "pos": 16.0,
+     "larg": 6.0,
+     "y": 31.583
+    }
+   ],
+   "cinturao": 2,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "E",
+   "combate": "arena"
+  },
+  {
+   "nome": "cozinha",
+   "modelo": "cozinha",
+   "x": -49.0,
+   "z": -47.0,
+   "w": 32.0,
+   "d": 28.0,
+   "piso": 31.583,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "leste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "sul",
+     "pos": -9.5,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "norte",
+     "pos": 6.0,
+     "larg": 4.0,
+     "y": 31.583
+    }
+   ],
+   "cinturao": 2,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "C",
+   "combate": "emboscada"
+  },
+  {
+   "nome": "c_enfermaria",
+   "modelo": "c_enfermaria",
+   "x": -21.0,
+   "z": -77.0,
+   "w": 8.0,
+   "d": 16.0,
+   "piso": 31.583,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    }
+   ],
+   "cinturao": 2,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": ""
+  },
+  {
+   "nome": "enfermaria",
+   "modelo": "enfermaria",
+   "x": -29.0,
+   "z": -101.0,
+   "w": 36.0,
+   "d": 32.0,
+   "piso": 31.583,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 8.0,
+     "larg": 6.0,
+     "y": 31.583
+    }
+   ],
+   "cinturao": 2,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "C",
+   "combate": "emboscada"
+  },
+  {
+   "nome": "c_biblioteca",
+   "modelo": "c_biblioteca",
+   "x": 7.0,
+   "z": -77.0,
+   "w": 8.0,
+   "d": 16.0,
+   "piso": 31.583,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    }
+   ],
+   "cinturao": 2,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": ""
+  },
+  {
+   "nome": "sacristia",
+   "modelo": "c_capela",
+   "x": -58.5,
+   "z": -23.0,
+   "w": 8.0,
+   "d": 20.0,
+   "piso": 31.583,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    }
+   ],
+   "cinturao": 2,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": "",
+   "estilo": "servico",
+   "rotulo": "Passagem da Sacristia",
+   "nota": "fecha o laço capela - cozinha - salão"
+  },
+  {
+   "nome": "biblioteca",
+   "modelo": "biblioteca",
+   "x": 19.0,
+   "z": -101.0,
+   "w": 32.0,
+   "d": 32.0,
+   "piso": 31.583,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": -12.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "norte",
+     "pos": 7.0,
+     "larg": 6.0,
+     "y": 31.583
+    }
+   ],
+   "cinturao": 2,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "C",
+   "combate": "emboscada"
+  },
+  {
+   "nome": "escada_masmorra",
+   "modelo": "escada_masmorra",
+   "x": 40.0,
+   "z": -33.0,
+   "w": 8.0,
+   "d": 36.0,
+   "piso": 13.583,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 13.583
+    }
+   ],
+   "cinturao": 0,
+   "tipo": "sala",
+   "sub": true,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": "",
+   "rampa": {
+    "eixo": "z",
+    "para": 31.583
+   }
+  },
+  {
+   "nome": "celas",
+   "modelo": "celas",
+   "x": 42.0,
+   "z": -63.0,
+   "w": 40.0,
+   "d": 24.0,
+   "piso": 13.583,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": -2.0,
+     "larg": 6.0,
+     "y": 13.583
+    },
+    {
+     "lado": "norte",
+     "pos": 9.0,
+     "larg": 6.0,
+     "y": 13.583
+    },
+    {
+     "lado": "oeste",
+     "pos": 1.0,
+     "larg": 6.0,
+     "y": 13.583
+    }
+   ],
+   "cinturao": 0,
+   "tipo": "sala",
+   "sub": true,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "C",
+   "combate": "estreito"
+  },
+  {
+   "nome": "tortura",
+   "modelo": "tortura",
+   "x": 51.0,
+   "z": -91.0,
+   "w": 32.0,
+   "d": 32.0,
+   "piso": 13.583,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 13.583
+    },
+    {
+     "lado": "norte",
+     "pos": -6.0,
+     "larg": 6.0,
+     "y": 13.583
+    }
+   ],
+   "cinturao": 0,
+   "tipo": "sala",
+   "sub": true,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "E",
+   "combate": "arena"
+  },
+  {
+   "nome": "c_criptas",
+   "modelo": "c_criptas",
+   "x": 10.0,
+   "z": -62.0,
+   "w": 24.0,
+   "d": 8.0,
+   "piso": 5.583,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "leste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 13.583
+    },
+    {
+     "lado": "oeste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 5.583
+    }
+   ],
+   "cinturao": 0,
+   "tipo": "sala",
+   "sub": true,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": "",
+   "rampa": {
+    "eixo": "x",
+    "para": 13.583
+   }
+  },
+  {
+   "nome": "criptas",
+   "modelo": "criptas",
+   "x": -20.0,
+   "z": -66.0,
+   "w": 36.0,
+   "d": 32.0,
+   "piso": 5.583,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "leste",
+     "pos": 4.0,
+     "larg": 6.0,
+     "y": 5.583
+    },
+    {
+     "lado": "oeste",
+     "pos": 0.0,
+     "larg": 4.0,
+     "y": 5.583
+    }
+   ],
+   "cinturao": 0,
+   "tipo": "sala",
+   "sub": true,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "C",
+   "combate": "emboscada"
+  },
+  {
+   "nome": "ossario",
+   "modelo": "c_criptas",
+   "x": -43.0,
+   "z": -66.0,
+   "w": 10.0,
+   "d": 10.0,
+   "piso": 5.583,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "leste",
+     "pos": 0.0,
+     "larg": 4.0,
+     "y": 5.583
+    },
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 4.0,
+     "y": 31.583
+    }
+   ],
+   "cinturao": 0,
+   "tipo": "helice",
+   "sub": true,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": "",
+   "helice": {
+    "y0": 5.583,
+    "y1": 31.583
+   },
+   "logico": true,
+   "estilo": "cripta",
+   "rotulo": "Poço do Ossário",
+   "nota": "poço de içar do celeiro; o alçapão da cozinha abre de baixo"
+  },
+  {
+   "nome": "c_pomar_sobe",
+   "modelo": "c_pomar_sobe",
+   "x": 45.0,
+   "z": -139.0,
+   "w": 8.0,
+   "d": 64.0,
+   "piso": 45.583,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 13.583
+    },
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 45.583
+    }
+   ],
+   "cinturao": 0,
+   "tipo": "sala",
+   "sub": true,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": "",
+   "rampa": {
+    "eixo": "z",
+    "para": 13.583
+   },
+   "rotulo": "Saída dos Condenados"
+  },
+  {
+   "nome": "pomar",
+   "modelo": "pomar",
+   "x": 37.0,
+   "z": -187.0,
+   "w": 40.0,
+   "d": 32.0,
+   "piso": 45.583,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 8.0,
+     "larg": 6.0,
+     "y": 45.583
+    },
+    {
+     "lado": "sul",
+     "pos": -11.0,
+     "larg": 6.0,
+     "y": 45.583
+    },
+    {
+     "lado": "leste",
+     "pos": -9.0,
+     "larg": 6.0,
+     "y": 45.583
+    }
+   ],
+   "cinturao": 2,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "E",
+   "combate": "arena"
+  },
+  {
+   "nome": "c_pomar",
+   "modelo": "c_pomar",
+   "x": 26.0,
+   "z": -144.0,
+   "w": 8.0,
+   "d": 54.0,
+   "piso": 45.583,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 45.583
+    }
+   ],
+   "cinturao": 2,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": "",
+   "rampa": {
+    "eixo": "z",
+    "para": 31.583
+   },
+   "nota": "galeria que desce do pomar; a grade da biblioteca abre do lado do pomar"
+  },
+  {
+   "nome": "adarve_leste_sul",
+   "modelo": "adarve_leste",
+   "x": 98.0,
+   "z": 90.0,
+   "w": 8.0,
+   "d": 164.0,
+   "piso": 34.0,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [
+    "leste",
+    "oeste"
+   ],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 12.0
+    },
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 34.0
+    },
+    {
+     "lado": "oeste",
+     "pos": 16.0,
+     "larg": 6.0,
+     "y": 20.854
+    }
+   ],
+   "cinturao": 1,
+   "tipo": "adarve",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": "estreito",
+   "rampa": {
+    "eixo": "z",
+    "para": 12.0
+   },
+   "estilo": "muralha",
+   "rotulo": "Grande Muralha (sul)"
+  },
+  {
+   "nome": "torre_sudeste",
+   "modelo": "adarve_leste",
+   "x": 98.0,
+   "z": 2.0,
+   "w": 12.0,
+   "d": 12.0,
+   "piso": 34.0,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [
+    "leste",
+    "oeste"
+   ],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 34.0
+    },
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 34.0
+    },
+    {
+     "lado": "oeste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 34.0
+    }
+   ],
+   "cinturao": 1,
+   "tipo": "adarve",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "E",
+   "combate": "",
+   "estilo": "muralha",
+   "rotulo": "Torre do Meio"
+  },
+  {
+   "nome": "adarve_leste_centro",
+   "modelo": "adarve_leste",
+   "x": 98.0,
+   "z": -97.0,
+   "w": 8.0,
+   "d": 186.0,
+   "piso": 56.0,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [
+    "leste",
+    "oeste"
+   ],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 34.0
+    },
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 56.0
+    }
+   ],
+   "cinturao": 1,
+   "tipo": "adarve",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": "estreito",
+   "rampa": {
+    "eixo": "z",
+    "para": 34.0
+   },
+   "estilo": "muralha",
+   "rotulo": "Grande Muralha"
+  },
+  {
+   "nome": "torre_leste",
+   "modelo": "adarve_leste",
+   "x": 98.0,
+   "z": -196.0,
+   "w": 12.0,
+   "d": 12.0,
+   "piso": 56.0,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [
+    "leste"
+   ],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 56.0
+    },
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 56.0
+    },
+    {
+     "lado": "oeste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 56.0
+    }
+   ],
+   "cinturao": 1,
+   "tipo": "mirante",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "E",
+   "combate": "",
+   "estilo": "muralha",
+   "rotulo": "Torre da Muralha"
+  },
+  {
+   "nome": "adarve_leste",
+   "modelo": "adarve_leste",
+   "x": 98.0,
+   "z": -246.0,
+   "w": 8.0,
+   "d": 88.0,
+   "piso": 86.0,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [
+    "leste",
+    "oeste"
+   ],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 56.0
+    },
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 86.0
+    }
+   ],
+   "cinturao": 1,
+   "tipo": "adarve",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": "estreito",
+   "rampa": {
+    "eixo": "z",
+    "para": 56.0
+   },
+   "estilo": "muralha"
+  },
+  {
+   "nome": "torre_nordeste",
+   "modelo": "adarve_norte",
+   "x": 98.0,
+   "z": -296.0,
+   "w": 12.0,
+   "d": 12.0,
+   "piso": 86.0,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [
+    "norte",
+    "leste"
+   ],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 86.0
+    },
+    {
+     "lado": "oeste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 86.0
+    }
+   ],
+   "cinturao": 1,
+   "tipo": "adarve",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "E",
+   "combate": "",
+   "estilo": "muralha",
+   "rotulo": "Torre Nordeste"
+  },
+  {
+   "nome": "adarve_norte",
+   "modelo": "adarve_norte",
+   "x": 66.0,
+   "z": -296.0,
+   "w": 52.0,
+   "d": 8.0,
+   "piso": 86.0,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [
+    "norte",
+    "sul"
+   ],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "leste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 86.0
+    },
+    {
+     "lado": "oeste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 86.0
+    }
+   ],
+   "cinturao": 9,
+   "tipo": "adarve",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": "estreito",
+   "estilo": "muralha"
+  },
+  {
+   "nome": "escada_adarve",
+   "modelo": "escada_adarve",
+   "x": 74.5,
+   "z": -196.0,
+   "w": 35.0,
+   "d": 8.0,
+   "piso": 45.583,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "oeste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 45.583
+    },
+    {
+     "lado": "leste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 56.0
+    }
+   ],
+   "cinturao": 9,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": "",
+   "rampa": {
+    "eixo": "x",
+    "para": 56.0
+   },
+   "estilo": "muralha"
+  },
+  {
+   "nome": "torre_base",
+   "modelo": "torre_base",
+   "x": 32.0,
+   "z": -296.0,
+   "w": 16.0,
+   "d": 16.0,
+   "piso": 86.0,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "leste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 86.0
+    },
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 86.0
+    }
+   ],
+   "cinturao": 3,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "C",
+   "combate": ""
+  },
+  {
+   "nome": "escada_t1",
+   "modelo": "escada_t1",
+   "x": 32.0,
+   "z": -316.0,
+   "w": 16.0,
+   "d": 24.0,
+   "piso": 100.0,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 86.0
+    },
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 100.0
+    }
+   ],
+   "cinturao": 3,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": "",
+   "rampa": {
+    "eixo": "z",
+    "para": 86.0
+   }
+  },
+  {
+   "nome": "patamar",
+   "modelo": "patamar",
+   "x": 24.0,
+   "z": -336.0,
+   "w": 32.0,
+   "d": 16.0,
+   "piso": 100.0,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "sul",
+     "pos": 8.0,
+     "larg": 6.0,
+     "y": 100.0
+    },
+    {
+     "lado": "sul",
+     "pos": -8.0,
+     "larg": 6.0,
+     "y": 100.0
+    },
+    {
+     "lado": "oeste",
+     "pos": 4.0,
+     "larg": 6.0,
+     "y": 100.0
+    },
+    {
+     "lado": "leste",
+     "pos": -2.0,
+     "larg": 4.0,
+     "y": 100.0
+    }
+   ],
+   "cinturao": 3,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "C",
+   "combate": "emboscada"
+  },
+  {
+   "nome": "escada_t2",
+   "modelo": "escada_t2",
+   "x": 16.0,
+   "z": -316.0,
+   "w": 16.0,
+   "d": 24.0,
+   "piso": 100.0,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 100.0
+    },
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 114.0
+    }
+   ],
+   "cinturao": 3,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": "",
+   "rampa": {
+    "eixo": "z",
+    "para": 114.0
+   }
+  },
+  {
+   "nome": "antecamara",
+   "modelo": "antecamara",
+   "x": 9.0,
+   "z": -288.0,
+   "w": 40.0,
+   "d": 32.0,
+   "piso": 114.0,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "norte",
+     "pos": 7.0,
+     "larg": 6.0,
+     "y": 114.0
+    },
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 114.0
+    }
+   ],
+   "cinturao": 3,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "C",
+   "combate": "arena"
+  },
+  {
+   "nome": "trono",
+   "modelo": "trono",
+   "x": -2.0,
+   "z": -248.0,
+   "w": 56.0,
+   "d": 48.0,
+   "piso": 114.0,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "norte",
+     "pos": 11.0,
+     "larg": 6.0,
+     "y": 114.0
+    }
+   ],
+   "cinturao": 3,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "E",
+   "combate": "chefe"
+  },
+  {
+   "nome": "c_jardim",
+   "modelo": "c_jardim",
+   "x": 0.0,
+   "z": -332.0,
+   "w": 16.0,
+   "d": 8.0,
+   "piso": 100.0,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "leste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 100.0
+    },
+    {
+     "lado": "oeste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 100.0
+    }
+   ],
+   "cinturao": 3,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": ""
+  },
+  {
+   "nome": "jardim_alto",
+   "modelo": "jardim_alto",
+   "x": -28.0,
+   "z": -326.0,
+   "w": 40.0,
+   "d": 40.0,
+   "piso": 100.0,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [
+    "norte",
+    "oeste",
+    "sul"
+   ],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "leste",
+     "pos": -6.0,
+     "larg": 6.0,
+     "y": 100.0
+    }
+   ],
+   "cinturao": 3,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "E",
+   "combate": "arena"
+  },
+  {
+   "nome": "escada_menagem",
+   "modelo": "escada_t2",
+   "x": 46.0,
+   "z": -338.0,
+   "w": 12.0,
+   "d": 12.0,
+   "piso": 100.0,
+   "aberto": false,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "oeste",
+     "pos": 0.0,
+     "larg": 4.0,
+     "y": 100.0
+    },
+    {
+     "lado": "oeste",
+     "pos": 0.0,
+     "larg": 4.0,
+     "y": 140.0
+    }
+   ],
+   "cinturao": 3,
+   "tipo": "helice",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": "",
+   "helice": {
+    "y0": 100.0,
+    "y1": 140.0
+   },
+   "logico": true,
+   "estilo": "torre",
+   "rotulo": "Escada da Menagem"
+  },
+  {
+   "nome": "terraco_menagem",
+   "modelo": "jardim_alto",
+   "x": 24.0,
+   "z": -324.0,
+   "w": 32.0,
+   "d": 40.0,
+   "piso": 140.0,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [
+    "norte",
+    "sul",
+    "oeste",
+    "leste"
+   ],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "leste",
+     "pos": -14.0,
+     "larg": 4.0,
+     "y": 140.0
+    }
+   ],
+   "cinturao": 3,
+   "tipo": "mirante",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "E",
+   "combate": "",
+   "estilo": "muralha",
+   "rotulo": "Alto da Menagem"
+  },
+  {
+   "nome": "rampa_poterna",
+   "modelo": "c_capela",
+   "x": 42.0,
+   "z": 51.5,
+   "w": 8.0,
+   "d": 77.0,
+   "piso": 31.583,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 11.583
+    }
+   ],
+   "cinturao": 9,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": "",
+   "rampa": {
+    "eixo": "z",
+    "para": 11.583
+   },
+   "estilo": "muralha",
+   "rotulo": "Rampa da Poterna"
+  },
+  {
+   "nome": "escada_penitentes",
+   "modelo": "c_capela",
+   "x": -64.0,
+   "z": 72.5,
+   "w": 8.0,
+   "d": 79.0,
+   "piso": 31.583,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "norte",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "sul",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 4.083
+    }
+   ],
+   "cinturao": 9,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": true,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": "",
+   "rampa": {
+    "eixo": "z",
+    "para": 4.083
+   },
+   "estilo": "muralha",
+   "rotulo": "Escada dos Penitentes"
+  },
+  {
+   "nome": "passadico_armaria",
+   "modelo": "adarve_leste",
+   "x": 70.0,
+   "z": 2.0,
+   "w": 44.0,
+   "d": 8.0,
+   "piso": 31.583,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [
+    "norte",
+    "sul"
+   ],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "oeste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 31.583
+    },
+    {
+     "lado": "leste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 34.0
+    }
+   ],
+   "cinturao": 9,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": "",
+   "rampa": {
+    "eixo": "x",
+    "para": 34.0
+   },
+   "estilo": "muralha",
+   "rotulo": "Passadiço da Armaria",
+   "nota": "ponte de pedra da Grande Muralha à armaria; a grade abre do lado da muralha"
+  },
+  {
+   "nome": "escada_horta",
+   "modelo": "adarve_leste",
+   "x": 81.0,
+   "z": 106.0,
+   "w": 26.0,
+   "d": 8.0,
+   "piso": 11.583,
+   "aberto": true,
+   "muros": [],
+   "parapeito": [],
+   "beirada": [],
+   "vaos": [
+    {
+     "lado": "oeste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 11.583
+    },
+    {
+     "lado": "leste",
+     "pos": 0.0,
+     "larg": 6.0,
+     "y": 20.854
+    }
+   ],
+   "cinturao": 9,
+   "tipo": "sala",
+   "sub": false,
+   "terraco": false,
+   "sem_saia": false,
+   "ritmo": "T",
+   "combate": "",
+   "rampa": {
+    "eixo": "x",
+    "para": 20.854
+   },
+   "estilo": "muralha",
+   "rotulo": "Escada da Horta",
+   "nota": "desce da muralha para a horta; abre de cima"
+  }
+ ],
+ "atalhos": [
+  {
+   "id": "rampa_carrocas",
+   "setor": "rampa_carrocas",
+   "fechado": "estabulos",
+   "abre_de": "horta",
+   "x": 44.0,
+   "z": 164.0,
+   "y": 0.0,
+   "larg": 6.0,
+   "lado": "sul",
+   "estado_inicial": "fechado",
+   "Q": 0.444
+  },
+  {
+   "id": "ossario",
+   "setor": "ossario",
+   "fechado": "cozinha",
+   "abre_de": "criptas",
+   "x": -43.0,
+   "z": -61.0,
+   "y": 31.583,
+   "larg": 4.0,
+   "lado": "sul",
+   "estado_inicial": "fechado",
+   "Q": 0.611
+  },
+  {
+   "id": "c_pomar",
+   "setor": "c_pomar",
+   "fechado": "biblioteca",
+   "abre_de": "pomar",
+   "x": 26.0,
+   "z": -117.0,
+   "y": 31.583,
+   "larg": 6.0,
+   "lado": "sul",
+   "estado_inicial": "fechado",
+   "Q": 0.719
+  },
+  {
+   "id": "rampa_poterna",
+   "setor": "rampa_poterna",
+   "fechado": "horta",
+   "abre_de": "armaria",
+   "x": 42.0,
+   "z": 90.0,
+   "y": 11.583,
+   "larg": 6.0,
+   "lado": "sul",
+   "estado_inicial": "fechado",
+   "Q": 0.382
+  },
+  {
+   "id": "escada_penitentes",
+   "setor": "escada_penitentes",
+   "fechado": "becos",
+   "abre_de": "terraco_capela",
+   "x": -64.0,
+   "z": 112.0,
+   "y": 4.083,
+   "larg": 6.0,
+   "lado": "sul",
+   "estado_inicial": "fechado",
+   "Q": 0.54
+  },
+  {
+   "id": "passadico_armaria",
+   "setor": "passadico_armaria",
+   "fechado": "armaria",
+   "abre_de": "torre_sudeste",
+   "x": 48.0,
+   "z": 2.0,
+   "y": 31.583,
+   "larg": 6.0,
+   "lado": "oeste",
+   "estado_inicial": "fechado",
+   "Q": 0.862
+  },
+  {
+   "id": "escada_horta",
+   "setor": "escada_horta",
+   "fechado": "horta",
+   "abre_de": "adarve_leste_sul",
+   "x": 68.0,
+   "z": 106.0,
+   "y": 11.583,
+   "larg": 6.0,
+   "lado": "oeste",
+   "estado_inicial": "fechado",
+   "Q": 0.915
+  },
+  {
+   "id": "c_atalho",
+   "setor": "c_atalho",
+   "fechado": "cocheira",
+   "abre_de": "c_atalho",
+   "x": 92.0,
+   "z": 178.0,
+   "y": 0.0,
+   "larg": 4.0,
+   "lado": "oeste",
+   "estado_inicial": "fechado",
+   "Q": 0.851
+  }
+ ],
+ "mirantes": [
+  {
+   "id": "m_ponte",
+   "nome": "Ponte do Desfiladeiro",
+   "setor": "ponte",
+   "x": 0.0,
+   "y": 1.7,
+   "z": 228.8,
+   "area_vista_m2": 607638,
+   "planos": 2,
+   "horizonte": 0.03,
+   "marcos": [
+    "menagem",
+    "campanario",
+    "portao",
+    "ponte",
+    "grande_muralha",
+    "trono"
+   ],
+   "Q": 0.665,
+   "perto_m2": 34496,
+   "medio_m2": 144312,
+   "longe_m2": 428830
+  },
+  {
+   "id": "m_muralha_inferior",
+   "nome": "Muralha Inferior",
+   "setor": "adarve_leste_sul",
+   "x": 98.0,
+   "y": 15.24,
+   "z": 160.52,
+   "area_vista_m2": 981657,
+   "planos": 2,
+   "horizonte": 0.07,
+   "marcos": [
+    "menagem",
+    "campanario",
+    "portao",
+    "grande_muralha",
+    "jardim",
+    "salao",
+    "trono"
+   ],
+   "Q": 0.727,
+   "perto_m2": 53142,
+   "medio_m2": 308315,
+   "longe_m2": 620201
+  },
+  {
+   "id": "m_desfiladeiro",
+   "nome": "Balcão do Desfiladeiro",
+   "setor": "mirante_desfiladeiro",
+   "x": -84.0,
+   "y": 7.7,
+   "z": 144.0,
+   "area_vista_m2": 656721,
+   "planos": 2,
+   "horizonte": 0.07,
+   "marcos": [
+    "menagem",
+    "campanario",
+    "portao",
+    "grande_muralha",
+    "ruina",
+    "salao",
+    "trono"
+   ],
+   "Q": 0.717,
+   "perto_m2": 27876,
+   "medio_m2": 191877,
+   "longe_m2": 436968
+  },
+  {
+   "id": "m_belvedere",
+   "nome": "Belvedere da Escadaria",
+   "setor": "patamar_escadaria",
+   "x": -1.0,
+   "y": 23.28,
+   "z": 56.6,
+   "area_vista_m2": 448427,
+   "planos": 1,
+   "horizonte": 0.03,
+   "marcos": [
+    "menagem",
+    "campanario",
+    "portao",
+    "grande_muralha"
+   ],
+   "Q": 0.53,
+   "perto_m2": 14486,
+   "medio_m2": 32377,
+   "longe_m2": 401564
+  },
+  {
+   "id": "m_capela",
+   "nome": "Terraço da Capela",
+   "setor": "terraco_capela",
+   "x": -68.8,
+   "y": 33.28,
+   "z": 30.2,
+   "area_vista_m2": 676022,
+   "planos": 2,
+   "horizonte": 0.05,
+   "marcos": [
+    "campanario",
+    "portao"
+   ],
+   "Q": 0.517,
+   "perto_m2": 17063,
+   "medio_m2": 172551,
+   "longe_m2": 486407
+  },
+  {
+   "id": "m_muralha_intermediaria",
+   "nome": "Torre da Muralha",
+   "setor": "torre_leste",
+   "x": 98.0,
+   "y": 57.7,
+   "z": -196.0,
+   "area_vista_m2": 991445,
+   "planos": 2,
+   "horizonte": 0.1,
+   "marcos": [
+    "menagem",
+    "campanario",
+    "grande_muralha",
+    "jardim",
+    "salao"
+   ],
+   "Q": 0.658,
+   "perto_m2": 55368,
+   "medio_m2": 283444,
+   "longe_m2": 652633
+  },
+  {
+   "id": "m_jardim",
+   "nome": "Jardim Suspenso",
+   "setor": "jardim_alto",
+   "x": -42.0,
+   "y": 101.7,
+   "z": -326.0,
+   "area_vista_m2": 999465,
+   "planos": 2,
+   "horizonte": 0.19,
+   "marcos": [
+    "menagem",
+    "campanario",
+    "grande_muralha",
+    "ruina",
+    "trono"
+   ],
+   "Q": 0.684,
+   "perto_m2": 13044,
+   "medio_m2": 342786,
+   "longe_m2": 643635
+  },
+  {
+   "id": "m_menagem",
+   "nome": "Alto da Menagem",
+   "setor": "terraco_menagem",
+   "x": 24.0,
+   "y": 141.7,
+   "z": -338.0,
+   "area_vista_m2": 1770110,
+   "planos": 2,
+   "horizonte": 0.4,
+   "marcos": [
+    "menagem",
+    "grande_muralha",
+    "jardim",
+    "trono"
+   ],
+   "Q": 0.723,
+   "perto_m2": 36493,
+   "medio_m2": 547530,
+   "longe_m2": 1186088
+  }
+ ],
+ "muralhas": [
+  {
+   "anel": 1,
+   "R": 188.35,
+   "a": [
+    37.746,
+    118.437,
+    32.692,
+    54.028,
+    20.759,
+    16.9,
+    11.225,
+    10.256,
+    5.844,
+    1.605
+   ],
+   "phi": [
+    2.231,
+    -3.128,
+    -1.409,
+    0.211,
+    2.052,
+    -2.49,
+    -0.905,
+    2.466,
+    0.367,
+    -0.244
+   ],
+   "centro": [
+    12.0,
+    -40.0
+   ],
+   "harmonicas": 10,
+   "poligono": [
+    [
+     101.51,
+     193.19
+    ],
+    [
+     93.74,
+     211.56
+    ],
+    [
+     79.07,
+     229.0
+    ],
+    [
+     65.7,
+     236.25
+    ],
+    [
+     46.25,
+     238.92
+    ],
+    [
+     -61.06,
+     214.79
+    ],
+    [
+     -77.5,
+     205.91
+    ],
+    [
+     -90.78,
+     190.86
+    ],
+    [
+     -99.3,
+     169.32
+    ],
+    [
+     -102.35,
+     143.0
+    ],
+    [
+     -92.64,
+     50.96
+    ],
+    [
+     -100.01,
+     41.38
+    ],
+    [
+     -128.68,
+     25.6
+    ],
+    [
+     -135.35,
+     7.88
+    ],
+    [
+     -129.95,
+     -7.23
+    ],
+    [
+     -104.95,
+     -44.08
+    ],
+    [
+     -117.53,
+     -77.14
+    ],
+    [
+     -117.32,
+     -92.25
+    ],
+    [
+     -106.01,
+     -102.75
+    ],
+    [
+     -75.14,
+     -110.56
+    ],
+    [
+     -70.45,
+     -116.89
+    ],
+    [
+     -71.32,
+     -126.28
+    ],
+    [
+     -99.85,
+     -212.24
+    ],
+    [
+     -113.95,
+     -276.87
+    ],
+    [
+     -118.84,
+     -333.87
+    ],
+    [
+     -115.27,
+     -389.67
+    ],
+    [
+     -102.32,
+     -438.68
+    ],
+    [
+     -80.7,
+     -476.11
+    ],
+    [
+     -52.46,
+     -498.67
+    ],
+    [
+     -36.75,
+     -503.83
+    ],
+    [
+     -12.31,
+     -503.82
+    ],
+    [
+     3.99,
+     -498.81
+    ],
+    [
+     27.52,
+     -484.34
+    ],
+    [
+     61.67,
+     -444.53
+    ],
+    [
+     86.62,
+     -391.08
+    ],
+    [
+     101.21,
+     -331.78
+    ],
+    [
+     102.95,
+     -319.91
+    ],
+    [
+     98.0,
+     -296.0
+    ],
+    [
+     98.0,
+     178.0
+    ]
+   ],
+   "trechos": [
+    {
+     "a": [
+      101.51,
+      193.19
+     ],
+     "b": [
+      97.63,
+      202.38
+     ],
+     "base": -9.52,
+     "topo_a": 15.39,
+     "topo_b": 12.4,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      97.63,
+      202.38
+     ],
+     "b": [
+      93.74,
+      211.56
+     ],
+     "base": -29.02,
+     "topo_a": 12.4,
+     "topo_b": -7.1,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      93.74,
+      211.56
+     ],
+     "b": [
+      86.4,
+      220.28
+     ],
+     "base": -46.25,
+     "topo_a": -11.72,
+     "topo_b": -25.53,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      86.4,
+      220.28
+     ],
+     "b": [
+      79.07,
+      229.0
+     ],
+     "base": -59.58,
+     "topo_a": -28.94,
+     "topo_b": -40.18,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      79.07,
+      229.0
+     ],
+     "b": [
+      72.38,
+      232.62
+     ],
+     "base": -62.94,
+     "topo_a": -38.4,
+     "topo_b": -41.76,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      72.38,
+      232.62
+     ],
+     "b": [
+      65.7,
+      236.25
+     ],
+     "base": -63.96,
+     "topo_a": -41.76,
+     "topo_b": -42.38,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      65.7,
+      236.25
+     ],
+     "b": [
+      55.97,
+      237.58
+     ],
+     "base": -63.56,
+     "topo_a": -44.2,
+     "topo_b": -43.26,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      55.97,
+      237.58
+     ],
+     "b": [
+      46.25,
+      238.92
+     ],
+     "base": -62.62,
+     "topo_a": -43.26,
+     "topo_b": -41.87,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      46.25,
+      238.92
+     ],
+     "b": [
+      36.56,
+      236.74
+     ],
+     "base": -62.61,
+     "topo_a": -39.79,
+     "topo_b": -41.17,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      36.56,
+      236.74
+     ],
+     "b": [
+      26.87,
+      234.56
+     ],
+     "base": -63.55,
+     "topo_a": -41.17,
+     "topo_b": -42.11,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      26.87,
+      234.56
+     ],
+     "b": [
+      17.19,
+      232.38
+     ],
+     "base": -63.9,
+     "topo_a": -42.11,
+     "topo_b": -42.35,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      17.19,
+      232.38
+     ],
+     "b": [
+      7.5,
+      230.21
+     ],
+     "base": -63.79,
+     "topo_a": -42.35,
+     "topo_b": -41.75,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -7.5,
+      226.83
+     ],
+     "b": [
+      -18.21,
+      224.43
+     ],
+     "base": -60.92,
+     "topo_a": -38.91,
+     "topo_b": -36.81,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -18.21,
+      224.43
+     ],
+     "b": [
+      -28.92,
+      222.02
+     ],
+     "base": -58.35,
+     "topo_a": -36.24,
+     "topo_b": -33.71,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -28.92,
+      222.02
+     ],
+     "b": [
+      -39.64,
+      219.61
+     ],
+     "base": -55.24,
+     "topo_a": -33.05,
+     "topo_b": -30.13,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -39.64,
+      219.61
+     ],
+     "b": [
+      -50.35,
+      217.2
+     ],
+     "base": -51.67,
+     "topo_a": -29.34,
+     "topo_b": -26.06,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -50.35,
+      217.2
+     ],
+     "b": [
+      -61.06,
+      214.79
+     ],
+     "base": -47.6,
+     "topo_a": -25.19,
+     "topo_b": -21.52,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -61.06,
+      214.79
+     ],
+     "b": [
+      -69.28,
+      210.35
+     ],
+     "base": -43.05,
+     "topo_a": -22.69,
+     "topo_b": -12.52,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -69.28,
+      210.35
+     ],
+     "b": [
+      -77.5,
+      205.91
+     ],
+     "base": -32.89,
+     "topo_a": -12.52,
+     "topo_b": -0.93,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -77.5,
+      205.91
+     ],
+     "b": [
+      -84.14,
+      198.38
+     ],
+     "base": -21.29,
+     "topo_a": 0.82,
+     "topo_b": 9.9,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -84.14,
+      198.38
+     ],
+     "b": [
+      -90.78,
+      190.86
+     ],
+     "base": -8.18,
+     "topo_a": 10.56,
+     "topo_b": 12.97,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -90.78,
+      190.86
+     ],
+     "b": [
+      -95.04,
+      180.09
+     ],
+     "base": -5.11,
+     "topo_a": 4.0,
+     "topo_b": 4.0,
+     "esp": 3.2,
+     "baixo": true
+    },
+    {
+     "a": [
+      -95.04,
+      180.09
+     ],
+     "b": [
+      -99.3,
+      169.32
+     ],
+     "base": -1.26,
+     "topo_a": 4.0,
+     "topo_b": 4.0,
+     "esp": 3.2,
+     "baixo": true
+    },
+    {
+     "a": [
+      -99.3,
+      169.32
+     ],
+     "b": [
+      -100.32,
+      160.55
+     ],
+     "base": -0.02,
+     "topo_a": 4.0,
+     "topo_b": 4.0,
+     "esp": 3.2,
+     "baixo": true
+    },
+    {
+     "a": [
+      -100.32,
+      160.55
+     ],
+     "b": [
+      -101.34,
+      151.78
+     ],
+     "base": -0.85,
+     "topo_a": 4.0,
+     "topo_b": 4.0,
+     "esp": 3.2,
+     "baixo": true
+    },
+    {
+     "a": [
+      -101.34,
+      151.78
+     ],
+     "b": [
+      -102.35,
+      143.0
+     ],
+     "base": -2.85,
+     "topo_a": 4.0,
+     "topo_b": 4.0,
+     "esp": 3.2,
+     "baixo": true
+    },
+    {
+     "a": [
+      -102.35,
+      143.0
+     ],
+     "b": [
+      -101.14,
+      131.5
+     ],
+     "base": -4.68,
+     "topo_a": 4.0,
+     "topo_b": 4.0,
+     "esp": 3.2,
+     "baixo": true
+    },
+    {
+     "a": [
+      -101.14,
+      131.5
+     ],
+     "b": [
+      -99.92,
+      119.99
+     ],
+     "base": -5.52,
+     "topo_a": 4.0,
+     "topo_b": 4.0,
+     "esp": 3.2,
+     "baixo": true
+    },
+    {
+     "a": [
+      -99.92,
+      119.99
+     ],
+     "b": [
+      -98.71,
+      108.49
+     ],
+     "base": -5.52,
+     "topo_a": 4.0,
+     "topo_b": 4.0,
+     "esp": 3.2,
+     "baixo": true
+    },
+    {
+     "a": [
+      -98.71,
+      108.49
+     ],
+     "b": [
+      -97.49,
+      96.98
+     ],
+     "base": -5.19,
+     "topo_a": 4.0,
+     "topo_b": 4.0,
+     "esp": 3.2,
+     "baixo": true
+    },
+    {
+     "a": [
+      -97.49,
+      96.98
+     ],
+     "b": [
+      -96.28,
+      85.48
+     ],
+     "base": -3.16,
+     "topo_a": 16.3,
+     "topo_b": 19.57,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -96.28,
+      85.48
+     ],
+     "b": [
+      -95.06,
+      73.97
+     ],
+     "base": 0.77,
+     "topo_a": 20.49,
+     "topo_b": 24.51,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -95.06,
+      73.97
+     ],
+     "b": [
+      -93.85,
+      62.46
+     ],
+     "base": 5.71,
+     "topo_a": 25.62,
+     "topo_b": 30.5,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -93.85,
+      62.46
+     ],
+     "b": [
+      -92.64,
+      50.96
+     ],
+     "base": 11.7,
+     "topo_a": 29.58,
+     "topo_b": 29.58,
+     "esp": 3.2,
+     "baixo": true
+    },
+    {
+     "a": [
+      -92.64,
+      50.96
+     ],
+     "b": [
+      -96.32,
+      46.17
+     ],
+     "base": 16.69,
+     "topo_a": 29.58,
+     "topo_b": 29.58,
+     "esp": 3.2,
+     "baixo": true
+    },
+    {
+     "a": [
+      -96.32,
+      46.17
+     ],
+     "b": [
+      -100.01,
+      41.38
+     ],
+     "base": 14.71,
+     "topo_a": 29.58,
+     "topo_b": 29.58,
+     "esp": 3.2,
+     "baixo": true
+    },
+    {
+     "a": [
+      -100.01,
+      41.38
+     ],
+     "b": [
+      -109.57,
+      36.12
+     ],
+     "base": 6.09,
+     "topo_a": 29.58,
+     "topo_b": 25.66,
+     "esp": 3.2,
+     "baixo": true
+    },
+    {
+     "a": [
+      -109.57,
+      36.12
+     ],
+     "b": [
+      -119.13,
+      30.86
+     ],
+     "base": -2.66,
+     "topo_a": 23.83,
+     "topo_b": 16.78,
+     "esp": 3.2,
+     "baixo": true
+    },
+    {
+     "a": [
+      -119.13,
+      30.86
+     ],
+     "b": [
+      -128.68,
+      25.6
+     ],
+     "base": -10.72,
+     "topo_a": 15.08,
+     "topo_b": 8.57,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -128.68,
+      25.6
+     ],
+     "b": [
+      -132.01,
+      16.74
+     ],
+     "base": -13.07,
+     "topo_a": 9.64,
+     "topo_b": 7.3,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -132.01,
+      16.74
+     ],
+     "b": [
+      -135.35,
+      7.88
+     ],
+     "base": -15.33,
+     "topo_a": 7.3,
+     "topo_b": 5.03,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -135.35,
+      7.88
+     ],
+     "b": [
+      -132.65,
+      0.32
+     ],
+     "base": -15.33,
+     "topo_a": 2.13,
+     "topo_b": 4.54,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -132.65,
+      0.32
+     ],
+     "b": [
+      -129.95,
+      -7.23
+     ],
+     "base": -12.92,
+     "topo_a": 4.54,
+     "topo_b": 7.05,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -129.95,
+      -7.23
+     ],
+     "b": [
+      -123.7,
+      -16.44
+     ],
+     "base": -10.41,
+     "topo_a": 11.12,
+     "topo_b": 15.76,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -123.7,
+      -16.44
+     ],
+     "b": [
+      -117.45,
+      -25.66
+     ],
+     "base": -4.64,
+     "topo_a": 16.96,
+     "topo_b": 21.9,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -117.45,
+      -25.66
+     ],
+     "b": [
+      -111.2,
+      -34.87
+     ],
+     "base": 1.5,
+     "topo_a": 23.17,
+     "topo_b": 28.29,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -111.2,
+      -34.87
+     ],
+     "b": [
+      -104.95,
+      -44.08
+     ],
+     "base": 7.88,
+     "topo_a": 29.5,
+     "topo_b": 33.9,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -104.95,
+      -44.08
+     ],
+     "b": [
+      -109.15,
+      -55.1
+     ],
+     "base": 8.85,
+     "topo_a": 33.02,
+     "topo_b": 29.41,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -109.15,
+      -55.1
+     ],
+     "b": [
+      -113.34,
+      -66.12
+     ],
+     "base": 2.56,
+     "topo_a": 28.37,
+     "topo_b": 23.56,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -113.34,
+      -66.12
+     ],
+     "b": [
+      -117.53,
+      -77.14
+     ],
+     "base": -5.63,
+     "topo_a": 22.08,
+     "topo_b": 15.54,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -117.53,
+      -77.14
+     ],
+     "b": [
+      -117.43,
+      -84.7
+     ],
+     "base": -8.25,
+     "topo_a": 14.39,
+     "topo_b": 11.78,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -117.43,
+      -84.7
+     ],
+     "b": [
+      -117.32,
+      -92.25
+     ],
+     "base": -10.76,
+     "topo_a": 11.78,
+     "topo_b": 9.27,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -117.32,
+      -92.25
+     ],
+     "b": [
+      -111.67,
+      -97.5
+     ],
+     "base": -10.76,
+     "topo_a": 8.01,
+     "topo_b": 11.62,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -111.67,
+      -97.5
+     ],
+     "b": [
+      -106.01,
+      -102.75
+     ],
+     "base": -7.15,
+     "topo_a": 11.62,
+     "topo_b": 14.71,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -106.01,
+      -102.75
+     ],
+     "b": [
+      -95.72,
+      -105.35
+     ],
+     "base": -4.06,
+     "topo_a": 15.77,
+     "topo_b": 22.14,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -95.72,
+      -105.35
+     ],
+     "b": [
+      -85.43,
+      -107.96
+     ],
+     "base": 3.88,
+     "topo_a": 23.56,
+     "topo_b": 28.77,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -85.43,
+      -107.96
+     ],
+     "b": [
+      -75.14,
+      -110.56
+     ],
+     "base": 10.51,
+     "topo_a": 30.02,
+     "topo_b": 34.38,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -75.14,
+      -110.56
+     ],
+     "b": [
+      -70.45,
+      -116.89
+     ],
+     "base": 16.12,
+     "topo_a": 35.06,
+     "topo_b": 36.36,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -70.45,
+      -116.89
+     ],
+     "b": [
+      -71.32,
+      -126.28
+     ],
+     "base": 15.19,
+     "topo_a": 39.23,
+     "topo_b": 37.0,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -71.32,
+      -126.28
+     ],
+     "b": [
+      -74.88,
+      -137.02
+     ],
+     "base": 11.92,
+     "topo_a": 32.58,
+     "topo_b": 29.89,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -74.88,
+      -137.02
+     ],
+     "b": [
+      -78.45,
+      -147.77
+     ],
+     "base": 9.51,
+     "topo_a": 29.31,
+     "topo_b": 27.3,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -78.45,
+      -147.77
+     ],
+     "b": [
+      -82.02,
+      -158.51
+     ],
+     "base": 8.48,
+     "topo_a": 26.9,
+     "topo_b": 26.02,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -82.02,
+      -158.51
+     ],
+     "b": [
+      -85.58,
+      -169.26
+     ],
+     "base": 8.13,
+     "topo_a": 25.87,
+     "topo_b": 25.54,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -85.58,
+      -169.26
+     ],
+     "b": [
+      -89.15,
+      -180.0
+     ],
+     "base": 8.13,
+     "topo_a": 25.54,
+     "topo_b": 25.67,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -89.15,
+      -180.0
+     ],
+     "b": [
+      -92.72,
+      -190.75
+     ],
+     "base": 8.19,
+     "topo_a": 25.86,
+     "topo_b": 25.69,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -92.72,
+      -190.75
+     ],
+     "b": [
+      -96.29,
+      -201.49
+     ],
+     "base": 7.27,
+     "topo_a": 25.58,
+     "topo_b": 25.01,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -96.29,
+      -201.49
+     ],
+     "b": [
+      -99.85,
+      -212.24
+     ],
+     "base": 4.91,
+     "topo_a": 24.66,
+     "topo_b": 22.79,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -99.85,
+      -212.24
+     ],
+     "b": [
+      -102.2,
+      -223.01
+     ],
+     "base": 3.98,
+     "topo_a": 24.63,
+     "topo_b": 23.91,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -102.2,
+      -223.01
+     ],
+     "b": [
+      -104.55,
+      -233.78
+     ],
+     "base": 2.94,
+     "topo_a": 23.7,
+     "topo_b": 22.8,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -104.55,
+      -233.78
+     ],
+     "b": [
+      -106.9,
+      -244.55
+     ],
+     "base": 2.37,
+     "topo_a": 22.66,
+     "topo_b": 22.12,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -106.9,
+      -244.55
+     ],
+     "b": [
+      -109.25,
+      -255.33
+     ],
+     "base": 2.37,
+     "topo_a": 22.12,
+     "topo_b": 22.59,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -109.25,
+      -255.33
+     ],
+     "b": [
+      -111.6,
+      -266.1
+     ],
+     "base": 2.87,
+     "topo_a": 22.68,
+     "topo_b": 22.96,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -111.6,
+      -266.1
+     ],
+     "b": [
+      -113.95,
+      -276.87
+     ],
+     "base": 3.24,
+     "topo_a": 23.09,
+     "topo_b": 23.95,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -113.95,
+      -276.87
+     ],
+     "b": [
+      -114.92,
+      -288.27
+     ],
+     "base": 4.23,
+     "topo_a": 23.76,
+     "topo_b": 25.06,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -114.92,
+      -288.27
+     ],
+     "b": [
+      -115.9,
+      -299.67
+     ],
+     "base": 4.27,
+     "topo_a": 25.07,
+     "topo_b": 23.73,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -115.9,
+      -299.67
+     ],
+     "b": [
+      -116.88,
+      -311.07
+     ],
+     "base": -0.51,
+     "topo_a": 23.3,
+     "topo_b": 19.86,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -116.88,
+      -311.07
+     ],
+     "b": [
+      -117.86,
+      -322.47
+     ],
+     "base": -10.61,
+     "topo_a": 18.52,
+     "topo_b": 10.91,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -117.86,
+      -322.47
+     ],
+     "b": [
+      -118.84,
+      -333.87
+     ],
+     "base": -26.81,
+     "topo_a": 8.42,
+     "topo_b": -4.02,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -118.84,
+      -333.87
+     ],
+     "b": [
+      -118.12,
+      -345.03
+     ],
+     "base": -47.29,
+     "topo_a": -9.02,
+     "topo_b": -24.9,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -118.12,
+      -345.03
+     ],
+     "b": [
+      -117.41,
+      -356.19
+     ],
+     "base": -73.11,
+     "topo_a": -29.5,
+     "topo_b": -49.9,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -117.41,
+      -356.19
+     ],
+     "b": [
+      -116.7,
+      -367.35
+     ],
+     "base": -100.02,
+     "topo_a": -55.32,
+     "topo_b": -76.84,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -116.7,
+      -367.35
+     ],
+     "b": [
+      -115.98,
+      -378.51
+     ],
+     "base": -124.06,
+     "topo_a": -82.23,
+     "topo_b": -102.1,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -115.98,
+      -378.51
+     ],
+     "b": [
+      -115.27,
+      -389.67
+     ],
+     "base": -138.13,
+     "topo_a": -106.27,
+     "topo_b": -118.48,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -115.27,
+      -389.67
+     ],
+     "b": [
+      -112.68,
+      -399.47
+     ],
+     "base": -143.28,
+     "topo_a": -118.69,
+     "topo_b": -123.63,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -112.68,
+      -399.47
+     ],
+     "b": [
+      -110.09,
+      -409.27
+     ],
+     "base": -143.28,
+     "topo_a": -123.51,
+     "topo_b": -117.73,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -110.09,
+      -409.27
+     ],
+     "b": [
+      -107.5,
+      -419.08
+     ],
+     "base": -137.17,
+     "topo_a": -115.1,
+     "topo_b": -100.15,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -107.5,
+      -419.08
+     ],
+     "b": [
+      -104.91,
+      -428.88
+     ],
+     "base": -119.59,
+     "topo_a": -95.39,
+     "topo_b": -72.95,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -104.91,
+      -428.88
+     ],
+     "b": [
+      -102.32,
+      -438.68
+     ],
+     "base": -92.39,
+     "topo_a": -66.64,
+     "topo_b": -40.08,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -102.32,
+      -438.68
+     ],
+     "b": [
+      -96.91,
+      -448.04
+     ],
+     "base": -59.52,
+     "topo_a": -32.42,
+     "topo_b": -10.93,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -96.91,
+      -448.04
+     ],
+     "b": [
+      -91.51,
+      -457.39
+     ],
+     "base": -32.74,
+     "topo_a": -5.74,
+     "topo_b": 14.22,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -91.51,
+      -457.39
+     ],
+     "b": [
+      -86.1,
+      -466.75
+     ],
+     "base": -7.59,
+     "topo_a": 18.74,
+     "topo_b": 34.35,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -86.1,
+      -466.75
+     ],
+     "b": [
+      -80.7,
+      -476.11
+     ],
+     "base": 12.54,
+     "topo_a": 37.53,
+     "topo_b": 46.26,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -80.7,
+      -476.11
+     ],
+     "b": [
+      -73.64,
+      -481.75
+     ],
+     "base": 24.45,
+     "topo_a": 45.29,
+     "topo_b": 46.09,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -73.64,
+      -481.75
+     ],
+     "b": [
+      -66.58,
+      -487.39
+     ],
+     "base": 24.11,
+     "topo_a": 46.09,
+     "topo_b": 44.95,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -66.58,
+      -487.39
+     ],
+     "b": [
+      -59.52,
+      -493.03
+     ],
+     "base": 20.56,
+     "topo_a": 44.95,
+     "topo_b": 41.4,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -59.52,
+      -493.03
+     ],
+     "b": [
+      -52.46,
+      -498.67
+     ],
+     "base": 15.14,
+     "topo_a": 41.4,
+     "topo_b": 35.98,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -52.46,
+      -498.67
+     ],
+     "b": [
+      -44.61,
+      -501.25
+     ],
+     "base": 10.98,
+     "topo_a": 33.94,
+     "topo_b": 29.78,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -44.61,
+      -501.25
+     ],
+     "b": [
+      -36.75,
+      -503.83
+     ],
+     "base": 6.5,
+     "topo_a": 29.78,
+     "topo_b": 25.3,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -36.75,
+      -503.83
+     ],
+     "b": [
+      -28.6,
+      -503.83
+     ],
+     "base": 4.35,
+     "topo_a": 26.11,
+     "topo_b": 23.96,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -28.6,
+      -503.83
+     ],
+     "b": [
+      -20.46,
+      -503.83
+     ],
+     "base": 2.22,
+     "topo_a": 23.96,
+     "topo_b": 21.82,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -20.46,
+      -503.83
+     ],
+     "b": [
+      -12.31,
+      -503.82
+     ],
+     "base": 0.61,
+     "topo_a": 21.82,
+     "topo_b": 20.22,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -12.31,
+      -503.82
+     ],
+     "b": [
+      -4.16,
+      -501.32
+     ],
+     "base": -0.24,
+     "topo_a": 19.66,
+     "topo_b": 18.81,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      -4.16,
+      -501.32
+     ],
+     "b": [
+      3.99,
+      -498.81
+     ],
+     "base": -1.7,
+     "topo_a": 18.81,
+     "topo_b": 17.35,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      3.99,
+      -498.81
+     ],
+     "b": [
+      11.83,
+      -493.99
+     ],
+     "base": -3.78,
+     "topo_a": 15.33,
+     "topo_b": 13.25,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      11.83,
+      -493.99
+     ],
+     "b": [
+      19.67,
+      -489.16
+     ],
+     "base": -7.04,
+     "topo_a": 13.25,
+     "topo_b": 9.99,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      19.67,
+      -489.16
+     ],
+     "b": [
+      27.52,
+      -484.34
+     ],
+     "base": -11.8,
+     "topo_a": 9.99,
+     "topo_b": 5.23,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      27.52,
+      -484.34
+     ],
+     "b": [
+      34.35,
+      -476.38
+     ],
+     "base": -22.63,
+     "topo_a": 8.2,
+     "topo_b": -0.08,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      34.35,
+      -476.38
+     ],
+     "b": [
+      41.18,
+      -468.42
+     ],
+     "base": -36.82,
+     "topo_a": -2.63,
+     "topo_b": -13.77,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      41.18,
+      -468.42
+     ],
+     "b": [
+      48.01,
+      -460.46
+     ],
+     "base": -52.9,
+     "topo_a": -16.82,
+     "topo_b": -29.58,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      48.01,
+      -460.46
+     ],
+     "b": [
+      54.84,
+      -452.49
+     ],
+     "base": -69.45,
+     "topo_a": -32.9,
+     "topo_b": -46.18,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      54.84,
+      -452.49
+     ],
+     "b": [
+      61.67,
+      -444.53
+     ],
+     "base": -84.43,
+     "topo_a": -49.44,
+     "topo_b": -61.67,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      61.67,
+      -444.53
+     ],
+     "b": [
+      66.66,
+      -433.84
+     ],
+     "base": -103.11,
+     "topo_a": -66.71,
+     "topo_b": -82.42,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      66.66,
+      -433.84
+     ],
+     "b": [
+      71.65,
+      -423.15
+     ],
+     "base": -114.42,
+     "topo_a": -85.38,
+     "topo_b": -95.21,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      71.65,
+      -423.15
+     ],
+     "b": [
+      76.64,
+      -412.46
+     ],
+     "base": -116.36,
+     "topo_a": -96.69,
+     "topo_b": -98.01,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      76.64,
+      -412.46
+     ],
+     "b": [
+      81.63,
+      -401.77
+     ],
+     "base": -115.74,
+     "topo_a": -97.18,
+     "topo_b": -90.45,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      81.63,
+      -401.77
+     ],
+     "b": [
+      86.62,
+      -391.08
+     ],
+     "base": -108.18,
+     "topo_a": -87.91,
+     "topo_b": -75.15,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      86.62,
+      -391.08
+     ],
+     "b": [
+      89.05,
+      -381.2
+     ],
+     "base": -92.87,
+     "topo_a": -68.26,
+     "topo_b": -51.31,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      89.05,
+      -381.2
+     ],
+     "b": [
+      91.49,
+      -371.31
+     ],
+     "base": -72.2,
+     "topo_a": -46.61,
+     "topo_b": -26.68,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      91.49,
+      -371.31
+     ],
+     "b": [
+      93.92,
+      -361.43
+     ],
+     "base": -47.57,
+     "topo_a": -21.59,
+     "topo_b": -1.05,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      93.92,
+      -361.43
+     ],
+     "b": [
+      96.35,
+      -351.55
+     ],
+     "base": -21.94,
+     "topo_a": 4.1,
+     "topo_b": 23.96,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      96.35,
+      -351.55
+     ],
+     "b": [
+      98.78,
+      -341.67
+     ],
+     "base": 3.06,
+     "topo_a": 28.59,
+     "topo_b": 45.15,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      98.78,
+      -341.67
+     ],
+     "b": [
+      101.21,
+      -331.78
+     ],
+     "base": 24.26,
+     "topo_a": 47.35,
+     "topo_b": 47.42,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      101.21,
+      -331.78
+     ],
+     "b": [
+      102.08,
+      -325.85
+     ],
+     "base": 25.16,
+     "topo_a": 46.4,
+     "topo_b": 45.46,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      102.08,
+      -325.85
+     ],
+     "b": [
+      102.95,
+      -319.91
+     ],
+     "base": 24.22,
+     "topo_a": 45.46,
+     "topo_b": 44.52,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      102.95,
+      -319.91
+     ],
+     "b": [
+      101.25,
+      -311.7
+     ],
+     "base": 24.22,
+     "topo_a": 43.09,
+     "topo_b": 43.35,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      101.25,
+      -311.7
+     ],
+     "b": [
+      99.55,
+      -303.5
+     ],
+     "base": 24.48,
+     "topo_a": 43.35,
+     "topo_b": 43.61,
+     "esp": 3.2
+    },
+    {
+     "a": [
+      99.73,
+      185.5
+     ],
+     "b": [
+      101.51,
+      193.19
+     ],
+     "base": -6.52,
+     "topo_a": 15.79,
+     "topo_b": 13.6,
+     "esp": 3.2
+    }
+   ],
+   "torres": [
+    {
+     "x": 101.51,
+     "z": 193.19,
+     "r": 5.0,
+     "base": -6.52,
+     "topo": 24.39,
+     "ruina": false
+    },
+    {
+     "x": 79.07,
+     "z": 229.0,
+     "r": 5.0,
+     "base": -59.58,
+     "topo": -16.53,
+     "ruina": false
+    },
+    {
+     "x": 65.7,
+     "z": 236.25,
+     "r": 5.0,
+     "base": -63.56,
+     "topo": -32.76,
+     "ruina": false
+    },
+    {
+     "x": 46.25,
+     "z": 238.92,
+     "r": 5.0,
+     "base": -61.23,
+     "topo": -30.79,
+     "ruina": false
+    },
+    {
+     "x": -77.5,
+     "z": 205.91,
+     "r": 5.0,
+     "base": -21.29,
+     "topo": 19.56,
+     "ruina": false
+    },
+    {
+     "x": -90.78,
+     "z": 190.86,
+     "r": 5.0,
+     "base": -5.11,
+     "topo": 21.97,
+     "ruina": false
+    },
+    {
+     "x": -92.64,
+     "z": 50.96,
+     "r": 5.0,
+     "base": 17.34,
+     "topo": 31.08,
+     "ruina": false
+    },
+    {
+     "x": -128.68,
+     "z": 25.6,
+     "r": 5.0,
+     "base": -10.72,
+     "topo": 25.78,
+     "ruina": false
+    },
+    {
+     "x": -135.35,
+     "z": 7.88,
+     "r": 5.0,
+     "base": -15.33,
+     "topo": 2.07,
+     "ruina": true
+    },
+    {
+     "x": -104.95,
+     "z": -44.08,
+     "r": 5.0,
+     "base": 13.5,
+     "topo": 42.9,
+     "ruina": false
+    },
+    {
+     "x": -117.53,
+     "z": -77.14,
+     "r": 5.0,
+     "base": -5.63,
+     "topo": 32.56,
+     "ruina": false
+    },
+    {
+     "x": -117.32,
+     "z": -92.25,
+     "r": 5.0,
+     "base": -10.76,
+     "topo": 20.78,
+     "ruina": false
+    },
+    {
+     "x": -106.01,
+     "z": -102.75,
+     "r": 5.0,
+     "base": -4.06,
+     "topo": 32.56,
+     "ruina": false
+    },
+    {
+     "x": -75.14,
+     "z": -110.56,
+     "r": 5.0,
+     "base": 16.12,
+     "topo": 48.23,
+     "ruina": false
+    },
+    {
+     "x": -80.7,
+     "z": -476.11,
+     "r": 5.0,
+     "base": 24.45,
+     "topo": 55.26,
+     "ruina": false
+    },
+    {
+     "x": -52.46,
+     "z": -498.67,
+     "r": 5.0,
+     "base": 15.14,
+     "topo": 50.4,
+     "ruina": false
+    },
+    {
+     "x": -36.75,
+     "z": -503.83,
+     "r": 5.0,
+     "base": 6.5,
+     "topo": 38.78,
+     "ruina": false
+    },
+    {
+     "x": 102.95,
+     "z": -319.91,
+     "r": 5.0,
+     "base": 24.22,
+     "topo": 56.42,
+     "ruina": false
+    },
+    {
+     "x": -97.49,
+     "z": 96.98,
+     "r": 5.0,
+     "base": -3.16,
+     "topo": 29.49,
+     "ruina": false
+    },
+    {
+     "x": -85.58,
+     "z": -169.26,
+     "r": 5.0,
+     "base": 8.13,
+     "topo": 35.02,
+     "ruina": false
+    },
+    {
+     "x": -106.9,
+     "z": -244.55,
+     "r": 5.0,
+     "base": 2.37,
+     "topo": 31.8,
+     "ruina": false
+    }
+   ],
+   "folga_dentro": -30.96,
+   "folga_fora": -36.3
+  },
+  {
+   "anel": 2,
+   "R": 115.71,
+   "a": [
+    9.772,
+    102.651,
+    30.45,
+    18.669,
+    9.718,
+    11.255,
+    10.039,
+    16.692
+   ],
+   "phi": [
+    1.799,
+    2.937,
+    -0.569,
+    0.336,
+    2.249,
+    -1.297,
+    2.735,
+    -2.837
+   ],
+   "centro": [
+    10.0,
+    -150.0
+   ],
+   "harmonicas": 8,
+   "poligono": [
+    [
+     38.08,
+     -150.0
+    ],
+    [
+     63.49,
+     -137.65
+    ],
+    [
+     72.64,
+     -127.2
+    ],
+    [
+     64.76,
+     -122.1
+    ],
+    [
+     37.66,
+     -125.1
+    ],
+    [
+     57.87,
+     -84.11
+    ],
+    [
+     70.1,
+     -45.91
+    ],
+    [
+     73.25,
+     -14.36
+    ],
+    [
+     66.52,
+     14.14
+    ],
+    [
+     56.96,
+     25.27
+    ],
+    [
+     45.14,
+     30.81
+    ],
+    [
+     6.75,
+     36.07
+    ],
+    [
+     -44.36,
+     52.89
+    ],
+    [
+     -67.6,
+     52.16
+    ],
+    [
+     -86.4,
+     39.2
+    ],
+    [
+     -97.24,
+     15.14
+    ],
+    [
+     -99.2,
+     -19.86
+    ],
+    [
+     -91.34,
+     -58.76
+    ],
+    [
+     -78.59,
+     -87.97
+    ],
+    [
+     -60.13,
+     -112.71
+    ],
+    [
+     -36.45,
+     -132.17
+    ],
+    [
+     0.78,
+     -149.19
+    ],
+    [
+     -1.81,
+     -150.0
+    ],
+    [
+     -18.69,
+     -156.62
+    ],
+    [
+     -14.04,
+     -159.23
+    ],
+    [
+     0.06,
+     -156.21
+    ],
+    [
+     -31.96,
+     -191.96
+    ],
+    [
+     -56.35,
+     -229.08
+    ],
+    [
+     -77.72,
+     -275.27
+    ],
+    [
+     -88.22,
+     -313.46
+    ],
+    [
+     -90.82,
+     -347.88
+    ],
+    [
+     -85.47,
+     -374.9
+    ],
+    [
+     -73.57,
+     -392.7
+    ],
+    [
+     -52.96,
+     -402.53
+    ],
+    [
+     -20.82,
+     -401.04
+    ],
+    [
+     47.1,
+     -384.23
+    ],
+    [
+     68.55,
+     -368.51
+    ],
+    [
+     81.06,
+     -345.23
+    ],
+    [
+     85.79,
+     -320.24
+    ],
+    [
+     85.46,
+     -291.93
+    ],
+    [
+     65.81,
+     -205.81
+    ],
+    [
+     69.95,
+     -200.31
+    ],
+    [
+     88.65,
+     -195.41
+    ],
+    [
+     91.92,
+     -186.47
+    ],
+    [
+     75.92,
+     -168.9
+    ]
+   ],
+   "trechos": [
+    {
+     "a": [
+      38.08,
+      -150.0
+     ],
+     "b": [
+      39.5,
+      -149.31
+     ],
+     "base": 41.7,
+     "topo_a": 69.39,
+     "topo_b": 70.45,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      50.5,
+      -143.96
+     ],
+     "b": [
+      56.99,
+      -140.81
+     ],
+     "base": 36.55,
+     "topo_a": 62.15,
+     "topo_b": 58.59,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      56.99,
+      -140.81
+     ],
+     "b": [
+      63.49,
+      -137.65
+     ],
+     "base": 33.0,
+     "topo_a": 58.59,
+     "topo_b": 55.04,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      63.49,
+      -137.65
+     ],
+     "b": [
+      68.06,
+      -132.43
+     ],
+     "base": 30.59,
+     "topo_a": 55.21,
+     "topo_b": 52.8,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      68.06,
+      -132.43
+     ],
+     "b": [
+      72.64,
+      -127.2
+     ],
+     "base": 28.21,
+     "topo_a": 52.8,
+     "topo_b": 50.42,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      72.64,
+      -127.2
+     ],
+     "b": [
+      64.76,
+      -122.1
+     ],
+     "base": 28.21,
+     "topo_a": 50.24,
+     "topo_b": 53.33,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      64.76,
+      -122.1
+     ],
+     "b": [
+      57.63,
+      -122.89
+     ],
+     "base": 31.3,
+     "topo_a": 55.83,
+     "topo_b": 58.09,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      57.63,
+      -122.89
+     ],
+     "b": [
+      50.5,
+      -123.68
+     ],
+     "base": 33.56,
+     "topo_a": 58.09,
+     "topo_b": 59.46,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      39.5,
+      -124.89
+     ],
+     "b": [
+      37.66,
+      -125.1
+     ],
+     "base": 33.79,
+     "topo_a": 56.82,
+     "topo_b": 56.23,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      37.66,
+      -125.1
+     ],
+     "b": [
+      39.5,
+      -121.36
+     ],
+     "base": 31.4,
+     "topo_a": 57.84,
+     "topo_b": 55.44,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      47.32,
+      -105.5
+     ],
+     "b": [
+      52.6,
+      -94.8
+     ],
+     "base": 24.81,
+     "topo_a": 51.33,
+     "topo_b": 48.88,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      52.6,
+      -94.8
+     ],
+     "b": [
+      57.87,
+      -84.11
+     ],
+     "base": 23.72,
+     "topo_a": 48.43,
+     "topo_b": 47.45,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      57.87,
+      -84.11
+     ],
+     "b": [
+      60.31,
+      -76.5
+     ],
+     "base": 23.72,
+     "topo_a": 49.3,
+     "topo_b": 49.52,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      60.31,
+      -76.5
+     ],
+     "b": [
+      61.27,
+      -73.5
+     ],
+     "base": 23.89,
+     "topo_a": 50.64,
+     "topo_b": 50.58,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      61.27,
+      -73.5
+     ],
+     "b": [
+      63.5,
+      -66.52
+     ],
+     "base": 23.89,
+     "topo_a": 46.99,
+     "topo_b": 47.93,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      63.5,
+      -66.52
+     ],
+     "b": [
+      66.8,
+      -56.22
+     ],
+     "base": 24.83,
+     "topo_a": 49.45,
+     "topo_b": 50.74,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      66.8,
+      -56.22
+     ],
+     "b": [
+      70.1,
+      -45.91
+     ],
+     "base": 26.42,
+     "topo_a": 51.0,
+     "topo_b": 51.64,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      70.1,
+      -45.91
+     ],
+     "b": [
+      71.15,
+      -35.39
+     ],
+     "base": 27.33,
+     "topo_a": 49.58,
+     "topo_b": 50.05,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      71.15,
+      -35.39
+     ],
+     "b": [
+      72.2,
+      -24.88
+     ],
+     "base": 28.02,
+     "topo_a": 50.13,
+     "topo_b": 50.17,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      72.2,
+      -24.88
+     ],
+     "b": [
+      73.25,
+      -14.36
+     ],
+     "base": 27.53,
+     "topo_a": 50.12,
+     "topo_b": 49.69,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      73.25,
+      -14.36
+     ],
+     "b": [
+      70.68,
+      -3.5
+     ],
+     "base": 27.53,
+     "topo_a": 49.93,
+     "topo_b": 49.87,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      68.09,
+      7.5
+     ],
+     "b": [
+      66.52,
+      14.14
+     ],
+     "base": 24.72,
+     "topo_a": 51.25,
+     "topo_b": 49.93,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      66.52,
+      14.14
+     ],
+     "b": [
+      61.74,
+      19.7
+     ],
+     "base": 24.09,
+     "topo_a": 51.77,
+     "topo_b": 51.14,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      61.74,
+      19.7
+     ],
+     "b": [
+      56.96,
+      25.27
+     ],
+     "base": 23.47,
+     "topo_a": 51.14,
+     "topo_b": 50.52,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      56.96,
+      25.27
+     ],
+     "b": [
+      47.5,
+      29.7
+     ],
+     "base": 23.47,
+     "topo_a": 47.42,
+     "topo_b": 48.54,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      36.5,
+      31.99
+     ],
+     "b": [
+      26.58,
+      33.35
+     ],
+     "base": 24.31,
+     "topo_a": 28.31,
+     "topo_b": 28.31,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      26.58,
+      33.35
+     ],
+     "b": [
+      16.67,
+      34.71
+     ],
+     "base": 26.26,
+     "topo_a": 30.26,
+     "topo_b": 30.26,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      16.67,
+      34.71
+     ],
+     "b": [
+      6.75,
+      36.07
+     ],
+     "base": 26.11,
+     "topo_a": 30.11,
+     "topo_b": 30.11,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      6.75,
+      36.07
+     ],
+     "b": [
+      -0.5,
+      38.46
+     ],
+     "base": 23.5,
+     "topo_a": 27.5,
+     "topo_b": 27.5,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      -15.5,
+      43.39
+     ],
+     "b": [
+      -25.12,
+      46.56
+     ],
+     "base": 20.38,
+     "topo_a": 24.38,
+     "topo_b": 24.38,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      -25.12,
+      46.56
+     ],
+     "b": [
+      -34.74,
+      49.73
+     ],
+     "base": 19.73,
+     "topo_a": 23.73,
+     "topo_b": 23.73,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      -34.74,
+      49.73
+     ],
+     "b": [
+      -44.36,
+      52.89
+     ],
+     "base": 19.29,
+     "topo_a": 23.29,
+     "topo_b": 23.29,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      -44.36,
+      52.89
+     ],
+     "b": [
+      -51.43,
+      52.67
+     ],
+     "base": 19.29,
+     "topo_a": 23.29,
+     "topo_b": 23.29,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      -51.43,
+      52.67
+     ],
+     "b": [
+      -58.5,
+      52.45
+     ],
+     "base": 20.62,
+     "topo_a": 29.58,
+     "topo_b": 29.58,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      -69.5,
+      50.85
+     ],
+     "b": [
+      -77.95,
+      45.02
+     ],
+     "base": 23.02,
+     "topo_a": 29.58,
+     "topo_b": 29.58,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      -77.95,
+      45.02
+     ],
+     "b": [
+      -86.4,
+      39.2
+     ],
+     "base": 23.56,
+     "topo_a": 29.58,
+     "topo_b": 29.58,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      -86.4,
+      39.2
+     ],
+     "b": [
+      -90.01,
+      31.18
+     ],
+     "base": 23.83,
+     "topo_a": 29.58,
+     "topo_b": 29.58,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      -90.01,
+      31.18
+     ],
+     "b": [
+      -93.63,
+      23.16
+     ],
+     "base": 22.61,
+     "topo_a": 29.58,
+     "topo_b": 29.58,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      -93.63,
+      23.16
+     ],
+     "b": [
+      -97.24,
+      15.14
+     ],
+     "base": 19.73,
+     "topo_a": 29.58,
+     "topo_b": 29.58,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      -97.24,
+      15.14
+     ],
+     "b": [
+      -97.89,
+      3.47
+     ],
+     "base": 19.67,
+     "topo_a": 29.58,
+     "topo_b": 29.58,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      -97.89,
+      3.47
+     ],
+     "b": [
+      -98.55,
+      -8.19
+     ],
+     "base": 19.54,
+     "topo_a": 29.58,
+     "topo_b": 29.58,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      -98.55,
+      -8.19
+     ],
+     "b": [
+      -99.2,
+      -19.86
+     ],
+     "base": 19.28,
+     "topo_a": 46.9,
+     "topo_b": 46.71,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -99.2,
+      -19.86
+     ],
+     "b": [
+      -97.23,
+      -29.58
+     ],
+     "base": 19.28,
+     "topo_a": 41.37,
+     "topo_b": 43.06,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -97.23,
+      -29.58
+     ],
+     "b": [
+      -95.27,
+      -39.31
+     ],
+     "base": 20.97,
+     "topo_a": 43.06,
+     "topo_b": 44.1,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -95.27,
+      -39.31
+     ],
+     "b": [
+      -93.3,
+      -49.03
+     ],
+     "base": 22.01,
+     "topo_a": 44.1,
+     "topo_b": 44.22,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -93.3,
+      -49.03
+     ],
+     "b": [
+      -91.34,
+      -58.76
+     ],
+     "base": 21.65,
+     "topo_a": 44.22,
+     "topo_b": 43.74,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -91.34,
+      -58.76
+     ],
+     "b": [
+      -87.09,
+      -68.49
+     ],
+     "base": 21.65,
+     "topo_a": 44.14,
+     "topo_b": 44.52,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -87.09,
+      -68.49
+     ],
+     "b": [
+      -82.84,
+      -78.23
+     ],
+     "base": 22.12,
+     "topo_a": 44.6,
+     "topo_b": 44.56,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -82.84,
+      -78.23
+     ],
+     "b": [
+      -78.59,
+      -87.97
+     ],
+     "base": 21.46,
+     "topo_a": 44.5,
+     "topo_b": 44.03,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -78.59,
+      -87.97
+     ],
+     "b": [
+      -72.44,
+      -96.22
+     ],
+     "base": 21.46,
+     "topo_a": 43.72,
+     "topo_b": 43.83,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -72.44,
+      -96.22
+     ],
+     "b": [
+      -66.28,
+      -104.46
+     ],
+     "base": 21.64,
+     "topo_a": 43.84,
+     "topo_b": 44.25,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -66.28,
+      -104.46
+     ],
+     "b": [
+      -60.13,
+      -112.71
+     ],
+     "base": 22.06,
+     "topo_a": 44.39,
+     "topo_b": 45.81,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -60.13,
+      -112.71
+     ],
+     "b": [
+      -52.24,
+      -119.2
+     ],
+     "base": 23.62,
+     "topo_a": 47.86,
+     "topo_b": 51.86,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -52.24,
+      -119.2
+     ],
+     "b": [
+      -44.34,
+      -125.68
+     ],
+     "base": 28.15,
+     "topo_a": 52.36,
+     "topo_b": 53.38,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -44.34,
+      -125.68
+     ],
+     "b": [
+      -36.45,
+      -132.17
+     ],
+     "base": 29.67,
+     "topo_a": 54.09,
+     "topo_b": 56.96,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -36.45,
+      -132.17
+     ],
+     "b": [
+      -27.14,
+      -136.42
+     ],
+     "base": 33.25,
+     "topo_a": 61.78,
+     "topo_b": 63.1,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -27.14,
+      -136.42
+     ],
+     "b": [
+      -17.84,
+      -140.68
+     ],
+     "base": 35.14,
+     "topo_a": 63.25,
+     "topo_b": 63.5,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -17.84,
+      -140.68
+     ],
+     "b": [
+      -8.53,
+      -144.94
+     ],
+     "base": 34.75,
+     "topo_a": 63.47,
+     "topo_b": 62.91,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -8.53,
+      -144.94
+     ],
+     "b": [
+      0.78,
+      -149.19
+     ],
+     "base": 34.02,
+     "topo_a": 62.71,
+     "topo_b": 62.08,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      0.78,
+      -149.19
+     ],
+     "b": [
+      -1.81,
+      -150.0
+     ],
+     "base": 34.02,
+     "topo_a": 56.9,
+     "topo_b": 57.62,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -1.81,
+      -150.0
+     ],
+     "b": [
+      -10.25,
+      -153.31
+     ],
+     "base": 34.73,
+     "topo_a": 57.59,
+     "topo_b": 61.19,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -10.25,
+      -153.31
+     ],
+     "b": [
+      -18.69,
+      -156.62
+     ],
+     "base": 38.33,
+     "topo_a": 61.19,
+     "topo_b": 66.0,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -18.69,
+      -156.62
+     ],
+     "b": [
+      -14.04,
+      -159.23
+     ],
+     "base": 43.08,
+     "topo_a": 68.93,
+     "topo_b": 68.86,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -14.04,
+      -159.23
+     ],
+     "b": [
+      -6.99,
+      -157.72
+     ],
+     "base": 39.38,
+     "topo_a": 67.73,
+     "topo_b": 64.03,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -6.99,
+      -157.72
+     ],
+     "b": [
+      0.06,
+      -156.21
+     ],
+     "base": 36.3,
+     "topo_a": 64.03,
+     "topo_b": 60.96,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      0.06,
+      -156.21
+     ],
+     "b": [
+      -7.95,
+      -165.15
+     ],
+     "base": 36.3,
+     "topo_a": 63.55,
+     "topo_b": 70.58,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -7.95,
+      -165.15
+     ],
+     "b": [
+      -15.95,
+      -174.09
+     ],
+     "base": 44.52,
+     "topo_a": 72.87,
+     "topo_b": 83.7,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -15.95,
+      -174.09
+     ],
+     "b": [
+      -23.95,
+      -183.02
+     ],
+     "base": 57.64,
+     "topo_a": 86.8,
+     "topo_b": 100.13,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -23.95,
+      -183.02
+     ],
+     "b": [
+      -31.96,
+      -191.96
+     ],
+     "base": 74.07,
+     "topo_a": 102.95,
+     "topo_b": 113.57,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -31.96,
+      -191.96
+     ],
+     "b": [
+      -38.06,
+      -201.24
+     ],
+     "base": 87.51,
+     "topo_a": 116.18,
+     "topo_b": 121.43,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -38.06,
+      -201.24
+     ],
+     "b": [
+      -44.16,
+      -210.52
+     ],
+     "base": 94.74,
+     "topo_a": 122.35,
+     "topo_b": 123.81,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -44.16,
+      -210.52
+     ],
+     "b": [
+      -50.25,
+      -219.8
+     ],
+     "base": 90.83,
+     "topo_a": 123.62,
+     "topo_b": 119.56,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -50.25,
+      -219.8
+     ],
+     "b": [
+      -56.35,
+      -229.08
+     ],
+     "base": 80.11,
+     "topo_a": 117.52,
+     "topo_b": 109.14,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -56.35,
+      -229.08
+     ],
+     "b": [
+      -60.62,
+      -238.31
+     ],
+     "base": 70.34,
+     "topo_a": 103.52,
+     "topo_b": 95.73,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -60.62,
+      -238.31
+     ],
+     "b": [
+      -64.9,
+      -247.55
+     ],
+     "base": 60.67,
+     "topo_a": 93.75,
+     "topo_b": 85.79,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -64.9,
+      -247.55
+     ],
+     "b": [
+      -69.17,
+      -256.79
+     ],
+     "base": 54.31,
+     "topo_a": 84.08,
+     "topo_b": 78.82,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -69.17,
+      -256.79
+     ],
+     "b": [
+      -73.44,
+      -266.03
+     ],
+     "base": 50.18,
+     "topo_a": 77.72,
+     "topo_b": 74.27,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -73.44,
+      -266.03
+     ],
+     "b": [
+      -77.72,
+      -275.27
+     ],
+     "base": 48.12,
+     "topo_a": 73.59,
+     "topo_b": 71.78,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -77.72,
+      -275.27
+     ],
+     "b": [
+      -80.34,
+      -284.82
+     ],
+     "base": 48.12,
+     "topo_a": 71.64,
+     "topo_b": 72.78,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -80.34,
+      -284.82
+     ],
+     "b": [
+      -82.97,
+      -294.37
+     ],
+     "base": 48.91,
+     "topo_a": 72.78,
+     "topo_b": 72.42,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -82.97,
+      -294.37
+     ],
+     "b": [
+      -85.59,
+      -303.92
+     ],
+     "base": 48.01,
+     "topo_a": 72.42,
+     "topo_b": 71.53,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -85.59,
+      -303.92
+     ],
+     "b": [
+      -88.22,
+      -313.46
+     ],
+     "base": 44.2,
+     "topo_a": 71.53,
+     "topo_b": 67.72,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -88.22,
+      -313.46
+     ],
+     "b": [
+      -89.09,
+      -324.93
+     ],
+     "base": 37.78,
+     "topo_a": 68.9,
+     "topo_b": 64.31,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -89.09,
+      -324.93
+     ],
+     "b": [
+      -89.95,
+      -336.4
+     ],
+     "base": 22.1,
+     "topo_a": 62.48,
+     "topo_b": 50.71,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -89.95,
+      -336.4
+     ],
+     "b": [
+      -90.82,
+      -347.88
+     ],
+     "base": -4.86,
+     "topo_a": 46.81,
+     "topo_b": 26.28,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -90.82,
+      -347.88
+     ],
+     "b": [
+      -89.04,
+      -356.88
+     ],
+     "base": -28.5,
+     "topo_a": 22.05,
+     "topo_b": -1.59,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -89.04,
+      -356.88
+     ],
+     "b": [
+      -87.25,
+      -365.89
+     ],
+     "base": -58.0,
+     "topo_a": -1.59,
+     "topo_b": -31.09,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -87.25,
+      -365.89
+     ],
+     "b": [
+      -85.47,
+      -374.9
+     ],
+     "base": -92.37,
+     "topo_a": -31.09,
+     "topo_b": -65.46,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -85.47,
+      -374.9
+     ],
+     "b": [
+      -79.52,
+      -383.8
+     ],
+     "base": -118.78,
+     "topo_a": -67.16,
+     "topo_b": -88.22,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -79.52,
+      -383.8
+     ],
+     "b": [
+      -73.57,
+      -392.7
+     ],
+     "base": -144.47,
+     "topo_a": -93.57,
+     "topo_b": -114.32,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -73.57,
+      -392.7
+     ],
+     "b": [
+      -63.27,
+      -397.62
+     ],
+     "base": -146.06,
+     "topo_a": -119.76,
+     "topo_b": -120.94,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -63.27,
+      -397.62
+     ],
+     "b": [
+      -52.96,
+      -402.53
+     ],
+     "base": -148.96,
+     "topo_a": -121.34,
+     "topo_b": -123.78,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -52.96,
+      -402.53
+     ],
+     "b": [
+      -42.25,
+      -402.03
+     ],
+     "base": -148.96,
+     "topo_a": -121.66,
+     "topo_b": -108.08,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -42.25,
+      -402.03
+     ],
+     "b": [
+      -31.54,
+      -401.54
+     ],
+     "base": -131.81,
+     "topo_a": -104.99,
+     "topo_b": -93.84,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -31.54,
+      -401.54
+     ],
+     "b": [
+      -20.82,
+      -401.04
+     ],
+     "base": -117.56,
+     "topo_a": -91.36,
+     "topo_b": -83.43,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -20.82,
+      -401.04
+     ],
+     "b": [
+      -9.5,
+      -398.24
+     ],
+     "base": -107.16,
+     "topo_a": -76.99,
+     "topo_b": -63.3,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -9.5,
+      -398.24
+     ],
+     "b": [
+      1.82,
+      -395.44
+     ],
+     "base": -89.75,
+     "topo_a": -60.24,
+     "topo_b": -49.42,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      1.82,
+      -395.44
+     ],
+     "b": [
+      13.14,
+      -392.64
+     ],
+     "base": -75.87,
+     "topo_a": -46.99,
+     "topo_b": -37.28,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      13.14,
+      -392.64
+     ],
+     "b": [
+      24.46,
+      -389.84
+     ],
+     "base": -63.72,
+     "topo_a": -35.25,
+     "topo_b": -27.32,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      24.46,
+      -389.84
+     ],
+     "b": [
+      35.78,
+      -387.04
+     ],
+     "base": -53.76,
+     "topo_a": -25.46,
+     "topo_b": -18.89,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      35.78,
+      -387.04
+     ],
+     "b": [
+      47.1,
+      -384.23
+     ],
+     "base": -45.34,
+     "topo_a": -17.54,
+     "topo_b": -13.9,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      47.1,
+      -384.23
+     ],
+     "b": [
+      54.25,
+      -378.99
+     ],
+     "base": -40.35,
+     "topo_a": -17.72,
+     "topo_b": -2.45,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      54.25,
+      -378.99
+     ],
+     "b": [
+      61.4,
+      -373.75
+     ],
+     "base": -25.08,
+     "topo_a": -2.45,
+     "topo_b": 9.75,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      61.4,
+      -373.75
+     ],
+     "b": [
+      68.55,
+      -368.51
+     ],
+     "base": -12.88,
+     "topo_a": 9.75,
+     "topo_b": 18.75,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      68.55,
+      -368.51
+     ],
+     "b": [
+      72.72,
+      -360.75
+     ],
+     "base": -3.88,
+     "topo_a": 18.51,
+     "topo_b": 38.06,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      72.72,
+      -360.75
+     ],
+     "b": [
+      76.89,
+      -352.99
+     ],
+     "base": 15.67,
+     "topo_a": 38.06,
+     "topo_b": 53.93,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      76.89,
+      -352.99
+     ],
+     "b": [
+      81.06,
+      -345.23
+     ],
+     "base": 31.54,
+     "topo_a": 53.93,
+     "topo_b": 60.52,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      81.06,
+      -345.23
+     ],
+     "b": [
+      82.64,
+      -336.9
+     ],
+     "base": 36.72,
+     "topo_a": 63.26,
+     "topo_b": 61.84,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      82.64,
+      -336.9
+     ],
+     "b": [
+      84.22,
+      -328.57
+     ],
+     "base": 35.15,
+     "topo_a": 61.84,
+     "topo_b": 60.28,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      84.22,
+      -328.57
+     ],
+     "b": [
+      85.79,
+      -320.24
+     ],
+     "base": 33.59,
+     "topo_a": 60.28,
+     "topo_b": 58.72,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      85.79,
+      -320.24
+     ],
+     "b": [
+      85.68,
+      -310.87
+     ],
+     "base": 32.89,
+     "topo_a": 57.67,
+     "topo_b": 56.96,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      85.68,
+      -310.87
+     ],
+     "b": [
+      85.58,
+      -301.5
+     ],
+     "base": 32.18,
+     "topo_a": 56.96,
+     "topo_b": 56.26,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      85.14,
+      -290.5
+     ],
+     "b": [
+      82.72,
+      -279.91
+     ],
+     "base": 31.53,
+     "topo_a": 59.1,
+     "topo_b": 59.47,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      82.72,
+      -279.91
+     ],
+     "b": [
+      80.31,
+      -269.33
+     ],
+     "base": 31.99,
+     "topo_a": 59.56,
+     "topo_b": 59.94,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      80.31,
+      -269.33
+     ],
+     "b": [
+      77.89,
+      -258.74
+     ],
+     "base": 32.46,
+     "topo_a": 60.03,
+     "topo_b": 60.4,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      77.89,
+      -258.74
+     ],
+     "b": [
+      75.48,
+      -248.16
+     ],
+     "base": 32.93,
+     "topo_a": 60.5,
+     "topo_b": 60.87,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      75.48,
+      -248.16
+     ],
+     "b": [
+      73.06,
+      -237.57
+     ],
+     "base": 33.39,
+     "topo_a": 60.97,
+     "topo_b": 61.34,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      73.06,
+      -237.57
+     ],
+     "b": [
+      70.65,
+      -226.99
+     ],
+     "base": 33.86,
+     "topo_a": 54.0,
+     "topo_b": 54.0,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      70.65,
+      -226.99
+     ],
+     "b": [
+      68.23,
+      -216.4
+     ],
+     "base": 34.33,
+     "topo_a": 54.0,
+     "topo_b": 54.0,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      68.23,
+      -216.4
+     ],
+     "b": [
+      65.81,
+      -205.81
+     ],
+     "base": 34.8,
+     "topo_a": 54.0,
+     "topo_b": 54.0,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      65.81,
+      -205.81
+     ],
+     "b": [
+      69.05,
+      -201.5
+     ],
+     "base": 33.12,
+     "topo_a": 54.0,
+     "topo_b": 54.0,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      91.18,
+      -188.5
+     ],
+     "b": [
+      91.92,
+      -186.47
+     ],
+     "base": 19.56,
+     "topo_a": 47.01,
+     "topo_b": 46.46,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      91.92,
+      -186.47
+     ],
+     "b": [
+      83.92,
+      -177.69
+     ],
+     "base": 19.56,
+     "topo_a": 45.47,
+     "topo_b": 48.32,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      83.92,
+      -177.69
+     ],
+     "b": [
+      75.92,
+      -168.9
+     ],
+     "base": 23.13,
+     "topo_a": 49.04,
+     "topo_b": 51.92,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      75.92,
+      -168.9
+     ],
+     "b": [
+      67.45,
+      -164.67
+     ],
+     "base": 26.73,
+     "topo_a": 51.45,
+     "topo_b": 54.0,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      67.45,
+      -164.67
+     ],
+     "b": [
+      58.97,
+      -160.44
+     ],
+     "base": 31.03,
+     "topo_a": 54.0,
+     "topo_b": 54.0,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      58.97,
+      -160.44
+     ],
+     "b": [
+      50.5,
+      -156.2
+     ],
+     "base": 35.68,
+     "topo_a": 60.4,
+     "topo_b": 67.4,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      39.5,
+      -150.71
+     ],
+     "b": [
+      38.08,
+      -150.0
+     ],
+     "base": 41.7,
+     "topo_a": 70.07,
+     "topo_b": 68.82,
+     "esp": 3.8
+    }
+   ],
+   "torres": [
+    {
+     "x": 63.49,
+     "z": -137.65,
+     "r": 5.6,
+     "base": 33.0,
+     "topo": 68.59,
+     "ruina": false
+    },
+    {
+     "x": 64.76,
+     "z": -122.1,
+     "r": 5.6,
+     "base": 31.3,
+     "topo": 68.09,
+     "ruina": false
+    },
+    {
+     "x": 73.25,
+     "z": -14.36,
+     "r": 5.6,
+     "base": 27.53,
+     "topo": 60.17,
+     "ruina": false
+    },
+    {
+     "x": 66.52,
+     "z": 14.14,
+     "r": 5.6,
+     "base": 24.72,
+     "topo": 61.77,
+     "ruina": false
+    },
+    {
+     "x": 56.96,
+     "z": 25.27,
+     "r": 5.6,
+     "base": 23.47,
+     "topo": 61.14,
+     "ruina": false
+    },
+    {
+     "x": -44.36,
+     "z": 52.89,
+     "r": 5.6,
+     "base": 19.29,
+     "topo": 27.29,
+     "ruina": false
+    },
+    {
+     "x": -86.4,
+     "z": 39.2,
+     "r": 5.6,
+     "base": 23.83,
+     "topo": 31.83,
+     "ruina": false
+    },
+    {
+     "x": -97.24,
+     "z": 15.14,
+     "r": 5.6,
+     "base": 19.73,
+     "topo": 31.08,
+     "ruina": false
+    },
+    {
+     "x": 0.78,
+     "z": -149.19,
+     "r": 5.6,
+     "base": 34.02,
+     "topo": 74.03,
+     "ruina": false
+    },
+    {
+     "x": -18.69,
+     "z": -156.62,
+     "r": 5.6,
+     "base": 43.14,
+     "topo": 78.93,
+     "ruina": false
+    },
+    {
+     "x": -85.47,
+     "z": -374.9,
+     "r": 5.6,
+     "base": -92.37,
+     "topo": -21.09,
+     "ruina": false
+    },
+    {
+     "x": -73.57,
+     "z": -392.7,
+     "r": 5.6,
+     "base": -144.47,
+     "topo": -78.22,
+     "ruina": false
+    },
+    {
+     "x": -52.96,
+     "z": -402.53,
+     "r": 5.6,
+     "base": -148.96,
+     "topo": -94.99,
+     "ruina": false
+    },
+    {
+     "x": 47.1,
+     "z": -384.23,
+     "r": 5.6,
+     "base": -40.35,
+     "topo": 7.55,
+     "ruina": false
+    },
+    {
+     "x": 68.55,
+     "z": -368.51,
+     "r": 5.6,
+     "base": -3.88,
+     "topo": 48.06,
+     "ruina": false
+    },
+    {
+     "x": 65.81,
+     "z": -205.81,
+     "r": 5.6,
+     "base": 36.1,
+     "topo": 55.5,
+     "ruina": false
+    },
+    {
+     "x": 75.92,
+     "z": -168.9,
+     "r": 5.6,
+     "base": 26.73,
+     "topo": 55.5,
+     "ruina": false
+    },
+    {
+     "x": 13.14,
+     "z": -392.64,
+     "r": 5.6,
+     "base": -63.72,
+     "topo": -15.46,
+     "ruina": false
+    },
+    {
+     "x": 75.64,
+     "z": -248.87,
+     "r": 5.6,
+     "base": 33.36,
+     "topo": 70.97,
+     "ruina": false
+    }
+   ],
+   "folga_dentro": 7.52,
+   "folga_fora": -23.67
+  },
+  {
+   "anel": 3,
+   "R": 64.22,
+   "a": [
+    21.879,
+    11.001,
+    14.371,
+    9.799,
+    2.838,
+    5.89
+   ],
+   "phi": [
+    -2.836,
+    2.722,
+    1.399,
+    -1.627,
+    -0.736,
+    -1.535
+   ],
+   "centro": [
+    16.0,
+    -300.0
+   ],
+   "harmonicas": 6,
+   "poligono": [
+    [
+     53.51,
+     -300.0
+    ],
+    [
+     57.95,
+     -293.36
+    ],
+    [
+     56.69,
+     -287.56
+    ],
+    [
+     37.08,
+     -279.64
+    ],
+    [
+     41.31,
+     -245.71
+    ],
+    [
+     35.65,
+     -221.17
+    ],
+    [
+     22.52,
+     -206.75
+    ],
+    [
+     3.99,
+     -202.15
+    ],
+    [
+     -22.8,
+     -208.6
+    ],
+    [
+     -39.87,
+     -223.1
+    ],
+    [
+     -45.14,
+     -246.85
+    ],
+    [
+     -35.81,
+     -283.17
+    ],
+    [
+     -54.14,
+     -300.0
+    ],
+    [
+     -67.41,
+     -313.21
+    ],
+    [
+     -73.29,
+     -327.3
+    ],
+    [
+     -70.67,
+     -340.42
+    ],
+    [
+     -60.72,
+     -349.82
+    ],
+    [
+     -28.24,
+     -356.62
+    ],
+    [
+     19.55,
+     -350.79
+    ],
+    [
+     46.56,
+     -357.48
+    ],
+    [
+     56.76,
+     -354.09
+    ],
+    [
+     61.16,
+     -345.16
+    ],
+    [
+     58.44,
+     -329.72
+    ],
+    [
+     46.7,
+     -308.8
+    ]
+   ],
+   "trechos": [
+    {
+     "a": [
+      57.33,
+      -290.5
+     ],
+     "b": [
+      56.69,
+      -287.56
+     ],
+     "base": 47.12,
+     "topo_a": 73.98,
+     "topo_b": 74.09,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      56.69,
+      -287.56
+     ],
+     "b": [
+      46.89,
+      -283.6
+     ],
+     "base": 47.24,
+     "topo_a": 72.41,
+     "topo_b": 76.66,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      46.89,
+      -283.6
+     ],
+     "b": [
+      37.08,
+      -279.64
+     ],
+     "base": 52.54,
+     "topo_a": 77.72,
+     "topo_b": 82.02,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      37.08,
+      -279.64
+     ],
+     "b": [
+      38.49,
+      -268.33
+     ],
+     "base": 56.1,
+     "topo_a": 85.2,
+     "topo_b": 83.76,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      38.49,
+      -268.33
+     ],
+     "b": [
+      39.9,
+      -257.02
+     ],
+     "base": 54.31,
+     "topo_a": 83.4,
+     "topo_b": 81.97,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      39.9,
+      -257.02
+     ],
+     "b": [
+      41.31,
+      -245.71
+     ],
+     "base": 52.52,
+     "topo_a": 81.61,
+     "topo_b": 80.18,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      41.31,
+      -245.71
+     ],
+     "b": [
+      39.43,
+      -237.53
+     ],
+     "base": 52.52,
+     "topo_a": 79.96,
+     "topo_b": 80.35,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      39.43,
+      -237.53
+     ],
+     "b": [
+      37.54,
+      -229.35
+     ],
+     "base": 52.91,
+     "topo_a": 80.35,
+     "topo_b": 80.74,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      37.54,
+      -229.35
+     ],
+     "b": [
+      35.65,
+      -221.17
+     ],
+     "base": 53.3,
+     "topo_a": 80.74,
+     "topo_b": 81.14,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      35.65,
+      -221.17
+     ],
+     "b": [
+      29.09,
+      -213.96
+     ],
+     "base": 53.69,
+     "topo_a": 78.06,
+     "topo_b": 79.87,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      29.09,
+      -213.96
+     ],
+     "b": [
+      22.52,
+      -206.75
+     ],
+     "base": 44.46,
+     "topo_a": 79.87,
+     "topo_b": 68.83,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      22.52,
+      -206.75
+     ],
+     "b": [
+      13.25,
+      -204.45
+     ],
+     "base": 43.69,
+     "topo_a": 70.74,
+     "topo_b": 71.82,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      13.25,
+      -204.45
+     ],
+     "b": [
+      3.99,
+      -202.15
+     ],
+     "base": 45.54,
+     "topo_a": 71.82,
+     "topo_b": 92.88,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      3.99,
+      -202.15
+     ],
+     "b": [
+      -4.94,
+      -204.3
+     ],
+     "base": 66.6,
+     "topo_a": 92.27,
+     "topo_b": 101.66,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -4.94,
+      -204.3
+     ],
+     "b": [
+      -13.87,
+      -206.45
+     ],
+     "base": 75.99,
+     "topo_a": 101.66,
+     "topo_b": 107.55,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -13.87,
+      -206.45
+     ],
+     "b": [
+      -22.8,
+      -208.6
+     ],
+     "base": 81.88,
+     "topo_a": 107.55,
+     "topo_b": 113.21,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -22.8,
+      -208.6
+     ],
+     "b": [
+      -31.33,
+      -215.85
+     ],
+     "base": 87.55,
+     "topo_a": 115.05,
+     "topo_b": 119.8,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -31.33,
+      -215.85
+     ],
+     "b": [
+      -39.87,
+      -223.1
+     ],
+     "base": 93.48,
+     "topo_a": 121.0,
+     "topo_b": 124.33,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -39.87,
+      -223.1
+     ],
+     "b": [
+      -41.63,
+      -231.02
+     ],
+     "base": 95.22,
+     "topo_a": 122.96,
+     "topo_b": 120.16,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -41.63,
+      -231.02
+     ],
+     "b": [
+      -43.39,
+      -238.93
+     ],
+     "base": 89.11,
+     "topo_a": 120.16,
+     "topo_b": 114.06,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -43.39,
+      -238.93
+     ],
+     "b": [
+      -45.14,
+      -246.85
+     ],
+     "base": 82.7,
+     "topo_a": 114.06,
+     "topo_b": 107.65,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -45.14,
+      -246.85
+     ],
+     "b": [
+      -42.81,
+      -255.93
+     ],
+     "base": 80.72,
+     "topo_a": 110.0,
+     "topo_b": 108.38,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -42.81,
+      -255.93
+     ],
+     "b": [
+      -40.47,
+      -265.01
+     ],
+     "base": 80.55,
+     "topo_a": 108.38,
+     "topo_b": 107.87,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -40.47,
+      -265.01
+     ],
+     "b": [
+      -38.14,
+      -274.09
+     ],
+     "base": 80.56,
+     "topo_a": 107.87,
+     "topo_b": 107.97,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -38.14,
+      -274.09
+     ],
+     "b": [
+      -35.81,
+      -283.17
+     ],
+     "base": 80.46,
+     "topo_a": 107.97,
+     "topo_b": 107.77,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -35.81,
+      -283.17
+     ],
+     "b": [
+      -41.92,
+      -288.78
+     ],
+     "base": 76.74,
+     "topo_a": 108.02,
+     "topo_b": 104.3,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -41.92,
+      -288.78
+     ],
+     "b": [
+      -48.03,
+      -294.39
+     ],
+     "base": 73.24,
+     "topo_a": 104.3,
+     "topo_b": 100.8,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -48.03,
+      -294.39
+     ],
+     "b": [
+      -54.14,
+      -300.0
+     ],
+     "base": 71.61,
+     "topo_a": 100.8,
+     "topo_b": 99.17,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -54.14,
+      -300.0
+     ],
+     "b": [
+      -60.78,
+      -306.61
+     ],
+     "base": 70.53,
+     "topo_a": 95.75,
+     "topo_b": 94.67,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -60.78,
+      -306.61
+     ],
+     "b": [
+      -67.41,
+      -313.21
+     ],
+     "base": 68.59,
+     "topo_a": 94.67,
+     "topo_b": 92.73,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -67.41,
+      -313.21
+     ],
+     "b": [
+      -70.35,
+      -320.25
+     ],
+     "base": 67.66,
+     "topo_a": 96.14,
+     "topo_b": 95.21,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -70.35,
+      -320.25
+     ],
+     "b": [
+      -73.29,
+      -327.3
+     ],
+     "base": 63.51,
+     "topo_a": 95.21,
+     "topo_b": 91.06,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -73.29,
+      -327.3
+     ],
+     "b": [
+      -71.98,
+      -333.86
+     ],
+     "base": 62.57,
+     "topo_a": 87.76,
+     "topo_b": 86.81,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -71.98,
+      -333.86
+     ],
+     "b": [
+      -70.67,
+      -340.42
+     ],
+     "base": 59.22,
+     "topo_a": 86.81,
+     "topo_b": 83.47,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -70.67,
+      -340.42
+     ],
+     "b": [
+      -65.7,
+      -345.12
+     ],
+     "base": 59.22,
+     "topo_a": 85.78,
+     "topo_b": 89.27,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -65.7,
+      -345.12
+     ],
+     "b": [
+      -60.72,
+      -349.82
+     ],
+     "base": 62.72,
+     "topo_a": 89.27,
+     "topo_b": 91.25,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -60.72,
+      -349.82
+     ],
+     "b": [
+      -49.89,
+      -352.09
+     ],
+     "base": 64.7,
+     "topo_a": 91.98,
+     "topo_b": 100.84,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -49.89,
+      -352.09
+     ],
+     "b": [
+      -39.07,
+      -354.36
+     ],
+     "base": 76.58,
+     "topo_a": 102.31,
+     "topo_b": 105.19,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -39.07,
+      -354.36
+     ],
+     "b": [
+      -28.24,
+      -356.62
+     ],
+     "base": 79.34,
+     "topo_a": 105.28,
+     "topo_b": 104.17,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -28.24,
+      -356.62
+     ],
+     "b": [
+      -18.68,
+      -355.46
+     ],
+     "base": 79.34,
+     "topo_a": 106.79,
+     "topo_b": 107.86,
+     "esp": 3.8
+    },
+    {
+     "a": [
+      -18.68,
+      -355.46
+     ],
+     "b": [
+      -9.12,
+      -354.29
+     ],
+     "base": 80.41,
+     "topo_a": 107.86,
+     "topo_b": 108.79,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      -9.12,
+      -354.29
+     ],
+     "b": [
+      0.44,
+      -353.12
+     ],
+     "base": 81.34,
+     "topo_a": 108.79,
+     "topo_b": 110.33,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      0.44,
+      -353.12
+     ],
+     "b": [
+      9.99,
+      -351.96
+     ],
+     "base": 80.43,
+     "topo_a": 110.33,
+     "topo_b": 107.88,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      9.99,
+      -351.96
+     ],
+     "b": [
+      19.55,
+      -350.79
+     ],
+     "base": 74.58,
+     "topo_a": 107.88,
+     "topo_b": 102.03,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      19.55,
+      -350.79
+     ],
+     "b": [
+      28.55,
+      -353.02
+     ],
+     "base": 69.38,
+     "topo_a": 99.33,
+     "topo_b": 94.12,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      28.55,
+      -353.02
+     ],
+     "b": [
+      37.56,
+      -355.25
+     ],
+     "base": 64.22,
+     "topo_a": 94.12,
+     "topo_b": 88.96,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      37.56,
+      -355.25
+     ],
+     "b": [
+      46.56,
+      -357.48
+     ],
+     "base": 58.46,
+     "topo_a": 88.96,
+     "topo_b": 83.2,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      46.56,
+      -357.48
+     ],
+     "b": [
+      56.76,
+      -354.09
+     ],
+     "base": 52.84,
+     "topo_a": 82.51,
+     "topo_b": 78.12,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      56.76,
+      -354.09
+     ],
+     "b": [
+      61.16,
+      -345.16
+     ],
+     "base": 49.57,
+     "topo_a": 77.76,
+     "topo_b": 74.49,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      61.16,
+      -345.16
+     ],
+     "b": [
+      59.8,
+      -337.44
+     ],
+     "base": 49.57,
+     "topo_a": 75.17,
+     "topo_b": 75.3,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      59.8,
+      -337.44
+     ],
+     "b": [
+      58.44,
+      -329.72
+     ],
+     "base": 49.69,
+     "topo_a": 75.3,
+     "topo_b": 75.42,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      58.44,
+      -329.72
+     ],
+     "b": [
+      52.57,
+      -319.26
+     ],
+     "base": 49.82,
+     "topo_a": 76.45,
+     "topo_b": 78.44,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      52.57,
+      -319.26
+     ],
+     "b": [
+      46.7,
+      -308.8
+     ],
+     "base": 52.31,
+     "topo_a": 78.94,
+     "topo_b": 80.94,
+     "esp": 3.8,
+     "baixo": true
+    },
+    {
+     "a": [
+      46.7,
+      -308.8
+     ],
+     "b": [
+      52.35,
+      -301.5
+     ],
+     "base": 50.91,
+     "topo_a": 82.39,
+     "topo_b": 78.49,
+     "esp": 3.8,
+     "baixo": true
+    }
+   ],
+   "torres": [
+    {
+     "x": 56.69,
+     "z": -287.56,
+     "r": 5.6,
+     "base": 47.24,
+     "topo": 89.72,
+     "ruina": false
+    },
+    {
+     "x": 37.08,
+     "z": -279.64,
+     "r": 5.6,
+     "base": 57.9,
+     "topo": 97.2,
+     "ruina": false
+    },
+    {
+     "x": 41.31,
+     "z": -245.71,
+     "r": 5.6,
+     "base": 52.52,
+     "topo": 93.97,
+     "ruina": false
+    },
+    {
+     "x": 35.65,
+     "z": -221.17,
+     "r": 5.6,
+     "base": 53.69,
+     "topo": 93.14,
+     "ruina": false
+    },
+    {
+     "x": 3.99,
+     "z": -202.15,
+     "r": 5.6,
+     "base": 66.6,
+     "topo": 113.66,
+     "ruina": false
+    },
+    {
+     "x": -22.8,
+     "z": -208.6,
+     "r": 5.6,
+     "base": 87.55,
+     "topo": 133.0,
+     "ruina": false
+    },
+    {
+     "x": -39.87,
+     "z": -223.1,
+     "r": 5.6,
+     "base": 98.01,
+     "topo": 136.33,
+     "ruina": false
+    },
+    {
+     "x": -45.14,
+     "z": -246.85,
+     "r": 5.6,
+     "base": 82.7,
+     "topo": 126.06,
+     "ruina": false
+    },
+    {
+     "x": -35.81,
+     "z": -283.17,
+     "r": 5.6,
+     "base": 80.46,
+     "topo": 120.02,
+     "ruina": false
+    },
+    {
+     "x": -67.41,
+     "z": -313.21,
+     "r": 5.6,
+     "base": 68.59,
+     "topo": 108.14,
+     "ruina": false
+    },
+    {
+     "x": -73.29,
+     "z": -327.3,
+     "r": 5.6,
+     "base": 63.51,
+     "topo": 107.21,
+     "ruina": false
+    },
+    {
+     "x": -60.72,
+     "z": -349.82,
+     "r": 5.6,
+     "base": 64.7,
+     "topo": 114.31,
+     "ruina": false
+    },
+    {
+     "x": -28.24,
+     "z": -356.62,
+     "r": 5.6,
+     "base": 79.34,
+     "topo": 119.86,
+     "ruina": false
+    },
+    {
+     "x": 19.55,
+     "z": -350.79,
+     "r": 5.6,
+     "base": 74.58,
+     "topo": 119.88,
+     "ruina": false
+    },
+    {
+     "x": 46.56,
+     "z": -357.48,
+     "r": 5.6,
+     "base": 58.46,
+     "topo": 100.96,
+     "ruina": false
+    },
+    {
+     "x": 61.16,
+     "z": -345.16,
+     "r": 5.6,
+     "base": 49.57,
+     "topo": 90.12,
+     "ruina": false
+    },
+    {
+     "x": 58.44,
+     "z": -329.72,
+     "r": 5.6,
+     "base": 49.82,
+     "topo": 90.94,
+     "ruina": false
+    },
+    {
+     "x": 46.7,
+     "z": -308.8,
+     "r": 5.6,
+     "base": 54.81,
+     "topo": 94.39,
+     "ruina": false
+    },
+    {
+     "x": -4.34,
+     "z": -353.71,
+     "r": 5.6,
+     "base": 82.12,
+     "topo": 122.33,
+     "ruina": false
+    }
+   ],
+   "folga_dentro": 6.46,
+   "folga_fora": -0.48
+  }
+ ],
+ "marcos": [
+  {
+   "id": "menagem",
+   "nome": "Torre de Menagem",
+   "x": 38.0,
+   "z": -316.0,
+   "y": 154.0
+  },
+  {
+   "id": "campanario",
+   "nome": "Campanário da Capela",
+   "x": -75.0,
+   "z": -8.0,
+   "y": 75.58333333333333
+  },
+  {
+   "id": "portao",
+   "nome": "Portão Monumental",
+   "x": 0.0,
+   "z": 192.0,
+   "y": 22.0
+  },
+  {
+   "id": "ponte",
+   "nome": "Ponte do Desfiladeiro",
+   "x": 0.0,
+   "z": 232.0,
+   "y": -20.0
+  },
+  {
+   "id": "grande_muralha",
+   "nome": "Grande Muralha",
+   "x": 98.0,
+   "z": 2.0,
+   "y": 40.0
+  },
+  {
+   "id": "jardim",
+   "nome": "Jardim Suspenso",
+   "x": -28.0,
+   "z": -326.0,
+   "y": 104.0
+  },
+  {
+   "id": "ruina",
+   "nome": "Torre Arruinada",
+   "x": -135.35,
+   "z": 7.88,
+   "y": 2.07
+  },
+  {
+   "id": "salao",
+   "nome": "Telhado do Grande Salão",
+   "x": -9.0,
+   "z": -49.0,
+   "y": 55.58333333333333
+  },
+  {
+   "id": "trono",
+   "nome": "Salão do Trono",
+   "x": -2.0,
+   "z": -248.0,
+   "y": 142.0
+  }
+ ],
+ "terreno": {
+  "visual": "terreno_2m.bin",
+  "n": 1025,
+  "x0": -1000.0,
+  "z0": -1050.0,
+  "passo": 1.953125,
+  "colisao": "terreno_1m.bin",
+  "cx0": -260.0,
+  "cz0": -480.0,
+  "cnx": 521,
+  "cnz": 841,
+  "campo": [
+   -46,
+   264,
+   46,
+   330
+  ]
+ },
+ "garganta": [
+  [
+   -1000,
+   300
+  ],
+  [
+   -420,
+   268
+  ],
+  [
+   -180,
+   238
+  ],
+  [
+   -60,
+   232
+  ],
+  [
+   0,
+   232
+  ],
+  [
+   90,
+   236
+  ],
+  [
+   200,
+   222
+  ],
+  [
+   330,
+   170
+  ],
+  [
+   1000,
+   140
+  ]
+ ]
+}

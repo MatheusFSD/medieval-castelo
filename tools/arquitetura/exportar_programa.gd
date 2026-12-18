@@ -43,7 +43,9 @@ func _exportar() -> void:
 		l.append({"nome": s.nome, "rotulo": s.rotulo, "x0": s.x0(), "x1": s.x1(), "z0": s.z0(), "z1": s.z1(),
 			"a": a.x, "b": a.y, "eixo": s.rampa.get("eixo", ""), "aberto": s.aberto, "muros": s.muros,
 			"parapeito": s.parapeito, "beirada": s.beirada, "estilo": s.estilo, "pe": s.pe_direito,
-			"lados": lados, "prog": ArquiteturaMapa.programa(s.nome), "vaos": s.vaos})
+			"lados": lados, "prog": ArquiteturaMapa.programa(s.nome), "vaos": s.vaos,
+			"logico": s.logico, "helice": s.helice, "sub": s.sub, "tipo": s.tipo, "cinturao": s.cinturao,
+			"sem_saia": s.sem_saia})
 
 	var paredes := []
 	for r in CasteloBlockout.registro:
@@ -89,7 +91,7 @@ func _exportar() -> void:
 					"z0": caixa.position.z, "z1": caixa.end.z, "y1": caixa.end.y})
 
 	var doc := {"setores": l, "paredes": paredes, "vaos": vaos.values(), "obstaculos": obst,
-		"torres": ArquiteturaMapa.TORRES, "laje": Setor.LAJE, "laje_teto": Setor.LAJE_TETO,
+		"torres": ArquiteturaMapa.torres(), "laje": Setor.LAJE, "laje_teto": Setor.LAJE_TETO,
 		"espessura": Setor.ESPESSURA}
 	# O blockout JÁ com o pé-direito novo (e o terreno), em cinza: a referência que castelo.py
 	# carrega no Blender para julgar a arquitetura no lugar.
