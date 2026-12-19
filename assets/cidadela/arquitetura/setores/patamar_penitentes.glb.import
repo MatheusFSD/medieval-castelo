@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://c0tg7jxdryajr"
-path="res://.godot/imported/muralha_2.glb-d57fc0b1d7b1c7051142301456e1aa4c.scn"
+uid="uid://ddf6yn58vlmw6"
+path="res://.godot/imported/patamar_penitentes.glb-07bc76cde60b0f7d1c644b7cf4fc9357.scn"
 
 [deps]
 
-source_file="res://assets/cidadela/arquitetura/setores/muralha_2.glb"
-dest_files=["res://.godot/imported/muralha_2.glb-d57fc0b1d7b1c7051142301456e1aa4c.scn"]
+source_file="res://assets/cidadela/arquitetura/setores/patamar_penitentes.glb"
+dest_files=["res://.godot/imported/patamar_penitentes.glb-07bc76cde60b0f7d1c644b7cf4fc9357.scn"]
 
 [params]
 

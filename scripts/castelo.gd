@@ -62,6 +62,11 @@ const NEVOA_AEREA := 0.55          # o céu tinge o longe (perspectiva aérea)
 const CAMERA_LONGE := 6000.0       # o plano de corte da câmera: a montanha inteira e o horizonte
 ## Atalhos da cidadela: começam fechados a cada corrida. true = todos abertos (teste, captura).
 const ATALHOS_ABERTOS := false
+## MODO EXPLORAÇÃO (validação do mapa): só o protagonista no mapa. Não cria famintos, chefes nem as
+## peças de armadura de teste, e abre todos os portões de atalho. Nada disso foi apagado: com false
+## volta tudo. É static var (e não const) para um teste poder religar o combate:
+##     load("res://scripts/castelo.gd").modo_exploracao = false
+static var modo_exploracao := true
 
 ## TESTE do sistema de armadura: a armadura completa espalhada na ponte, na frente de onde o jogador
 ## nasce, de baixo para cima (grevas primeiro, elmo por último). Desligue quando as peças tiverem
@@ -92,10 +97,11 @@ func _ready() -> void:
 	TerrenoCastelo.construir(self, setores)
 	CenarioCastelo.construir(self, por_nome)
 	if CasteloMapa.CIDADELA:
-		PortaoAtalho.criar_todos(self, ATALHOS_ABERTOS)
+		PortaoAtalho.criar_todos(self, ATALHOS_ABERTOS or modo_exploracao)
 	_criar_gore()
 	_criar_jogador()
-	FamintosCastelo.construir(self, setores)
+	if not modo_exploracao:
+		FamintosCastelo.construir(self, setores)
 	_atividade = Atividade.new()
 	add_child(_atividade)
 	var pausa := Pausa.new()
@@ -201,7 +207,7 @@ func _criar_jogador() -> void:
 	if CasteloMapa.CIDADELA and jogador.camera != null:
 		jogador.camera.far = CAMERA_LONGE
 	jogador.morreu.connect(_ao_morrer)
-	if ARMADURA_DE_TESTE:
+	if ARMADURA_DE_TESTE and not modo_exploracao:
 		for par in ARMADURA_NA_PONTE:
 			var peca := PecaArmadura.criar(par[0])
 			peca.position = CasteloMapa.inicio() + (par[1] as Vector3)

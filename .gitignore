@@ -18,3 +18,7 @@ tools/mixamo_espada_escudo/*.fbx
 
 # Cidadela: malha do terreno intermediária (regenerável: python3 tools/cidadela/malha_terreno.py)
 tools/cidadela/_terreno_malha.npz
+tools/cidadela/_relevo_natural.npy
+
+# Prints do castelo tirados a cada ajuste (tests/capture_cidadela.gd): revisão local
+capturas/

@@ -1,285 +1,124 @@
 {
  "semente": 1207,
- "folgas": {
-  "estab_op": 6.0,
-  "coch_op": 2.0,
-  "vila_of": 10.0,
-  "mird_op": -16.0,
-  "becos_op": -14.0,
-  "becos_of": -10.0,
-  "merc_of": 15.0,
-  "horta_op": 3.0,
-  "esc_op": 0.0,
-  "pat_of": 5.0,
-  "esc2_op": -7.0,
-  "patio_of": 0.0,
-  "arm_op": 8.0,
-  "ccap_op": 9.0,
-  "cap_of": -3.0,
-  "sal_op": -1.0,
-  "coz_op": 2.0,
-  "enf_of": 8.0,
-  "em_op": 6.0,
-  "celas_of": -2.0,
-  "tort_op": 9.0,
-  "ccr_op": 1.0,
-  "cr_of": 4.0,
-  "cps_op": -6.0,
-  "pom_of": 8.0,
-  "als_len": 164.0,
-  "ant_of": 7.0,
-  "tro_of": 11.0,
-  "cj_op": 4.0,
-  "ja_of": -6.0
- },
- "custo_inicial": 14.903720196799682,
- "custo_final": 10.600975989216895,
- "termos_iniciais": {
-  "sobreposicao": 0.0,
-  "vao": 0.0,
-  "relacoes": 1.0,
-  "terreno": 25.091905580082788,
-  "rampas": 0.6666666666666821,
-  "tempo": 1.8214075947207182
- },
- "termos_finais": {
-  "sobreposicao": 0.0,
-  "vao": 0.0,
-  "relacoes": 1.0,
-  "terreno": 10.882681565384608,
-  "rampas": 0.6666666666666821,
-  "tempo": 1.8014190931340512
- },
- "recozimento": [
-  [
-   0,
-   8.0,
-   42.904,
-   14.904
-  ],
-  [
-   100,
-   5.566,
-   16.919,
-   13.732
-  ],
-  [
-   200,
-   3.872,
-   16.365,
-   13.732
-  ],
-  [
-   300,
-   2.694,
-   14.65,
-   13.732
-  ],
-  [
-   400,
-   1.875,
-   15.659,
-   13.732
-  ],
-  [
-   500,
-   1.304,
-   15.661,
-   13.732
-  ],
-  [
-   600,
-   0.907,
-   13.764,
-   13.732
-  ],
-  [
-   700,
-   0.631,
-   13.34,
-   13.203
-  ],
-  [
-   800,
-   0.439,
-   13.957,
-   12.765
-  ],
-  [
-   900,
-   0.306,
-   12.455,
-   12.289
-  ],
-  [
-   1000,
-   0.213,
-   11.108,
-   11.003
-  ],
-  [
-   1100,
-   0.148,
-   10.684,
-   10.684
-  ],
-  [
-   1200,
-   0.103,
-   10.928,
-   10.601
-  ],
-  [
-   1300,
-   0.072,
-   10.975,
-   10.601
-  ]
- ],
- "taxa_aceite": 0.8592857142857143,
- "setores": 60,
- "portas": 69,
+ "setores": 65,
+ "portas": 74,
  "ids_41_presentes": 41,
+ "erros_planta": [],
+ "setores_principais_inclinados": [],
  "extensao": {
   "x": [
-   -86.0,
-   104.0
+   -120.0,
+   100.0
   ],
   "z": [
-   -346.0,
-   264.0
+   -270.0,
+   234.0
   ],
   "y": [
    0.0,
-   140.0
+   118.0
   ]
  },
- "desnivel_exploravel": 140.0,
- "aneis": [
+ "platos": [
   {
-   "anel": 1,
-   "R": 188.35,
-   "a": [
-    37.746,
-    118.437,
-    32.692,
-    54.028,
-    20.759,
-    16.9,
-    11.225,
-    10.256,
-    5.844,
-    1.605
-   ],
-   "phi": [
-    2.231,
-    -3.128,
-    -1.409,
-    0.211,
-    2.052,
-    -2.49,
-    -0.905,
-    2.466,
-    0.367,
-    -0.244
-   ],
-   "harmonicas": 10,
-   "folga_dentro": -30.96,
-   "folga_fora": -36.3,
-   "vertices": 39,
-   "trechos": 127,
-   "torres": 21,
-   "perimetro": 1792.0
+   "y": 0.0,
+   "salas": [
+    "barbaca",
+    "patio_entrada",
+    "estabulos",
+    "cocheira"
+   ]
   },
   {
-   "anel": 2,
-   "R": 115.71,
-   "a": [
-    9.772,
-    102.651,
-    30.45,
-    18.669,
-    9.718,
-    11.255,
-    10.039,
-    16.692
-   ],
-   "phi": [
-    1.799,
-    2.937,
-    -0.569,
-    0.336,
-    2.249,
-    -1.297,
-    2.735,
-    -2.837
-   ],
-   "harmonicas": 8,
-   "folga_dentro": 7.52,
-   "folga_fora": -23.67,
-   "vertices": 45,
-   "trechos": 128,
-   "torres": 19,
-   "perimetro": 1356.3
+   "y": 12.0,
+   "salas": [
+    "mercado",
+    "rua_becos",
+    "vila",
+    "mirante_desfiladeiro",
+    "becos",
+    "horta"
+   ]
   },
   {
-   "anel": 3,
-   "R": 64.22,
-   "a": [
-    21.879,
-    11.001,
-    14.371,
-    9.799,
-    2.838,
-    5.89
-   ],
-   "phi": [
-    -2.836,
-    2.722,
-    1.399,
-    -1.627,
-    -0.736,
-    -1.535
-   ],
-   "harmonicas": 6,
-   "folga_dentro": 6.46,
-   "folga_fora": -0.48,
-   "vertices": 24,
-   "trechos": 54,
-   "torres": 19,
-   "perimetro": 511.4
+   "y": 21.0,
+   "salas": [
+    "patamar_escadaria"
+   ]
+  },
+  {
+   "y": 30.0,
+   "salas": [
+    "portao_interno",
+    "patio_armas",
+    "armaria",
+    "poterna",
+    "c_capela",
+    "capela",
+    "terraco_capela",
+    "cozinha",
+    "sacristia",
+    "salao"
+   ]
+  },
+  {
+   "y": 46.0,
+   "salas": [
+    "enfermaria",
+    "biblioteca"
+   ]
+  },
+  {
+   "y": 38.0,
+   "salas": [
+    "pomar"
+   ]
+  },
+  {
+   "y": 40.0,
+   "salas": [
+    "torre_leste"
+   ]
+  },
+  {
+   "y": 64.0,
+   "salas": [
+    "torre_base"
+   ]
+  },
+  {
+   "y": 78.0,
+   "salas": [
+    "patamar",
+    "c_jardim",
+    "jardim_alto"
+   ]
+  },
+  {
+   "y": 92.0,
+   "salas": [
+    "antecamara",
+    "trono"
+   ]
+  },
+  {
+   "y": 118.0,
+   "salas": [
+    "terraco_menagem"
+   ]
   }
  ],
- "aneis_cruzados": [],
- "contencao": {
-  "1": [],
-  "2": [],
-  "3": []
+ "muralha": {
+  "trechos": 167,
+  "torres": 35,
+  "altura_mediana": 11.120000000000001
  },
+ "arrimos": 190,
  "grafo": {
-  "V": 60,
-  "E": 69,
+  "V": 65,
+  "E": 74,
   "ciclos": 10,
-  "ciclos_sem_atalhos": 2,
-  "bfs_prof": 18,
-  "articulacoes": [
-   "adarve_leste",
-   "adarve_norte",
-   "antecamara",
-   "barbaca",
-   "c_enfermaria",
-   "c_jardim",
-   "escada_menagem",
-   "escada_t1",
-   "escada_t2",
-   "patamar",
-   "patio_entrada",
-   "salao",
-   "torre_base",
-   "torre_leste",
-   "torre_nordeste",
-   "vila"
-  ],
+  "inalcancaveis_sem_atalhos": [],
   "articulacoes_primeira_visita": [
    "adarve_leste",
    "adarve_leste_centro",
@@ -297,6 +136,7 @@
    "escada_adarve",
    "escada_masmorra",
    "escada_menagem",
+   "escada_penitentes_baixa",
    "escada_t1",
    "escada_t2",
    "escadaria_1",
@@ -309,6 +149,7 @@
    "patio_entrada",
    "pomar",
    "portao_interno",
+   "rua_becos",
    "salao",
    "torre_base",
    "torre_leste",
@@ -316,429 +157,76 @@
    "torre_sudeste",
    "tortura",
    "vila"
-  ],
-  "mst": [
-   [
-    "escadaria_1",
-    "patamar_escadaria"
-   ],
-   [
-    "escadaria_2",
-    "portao_interno"
-   ],
-   [
-    "patamar_escadaria",
-    "escadaria_2"
-   ],
-   [
-    "escada_t1",
-    "patamar"
-   ],
-   [
-    "patamar",
-    "escada_t2"
-   ],
-   [
-    "barbaca",
-    "patio_entrada"
-   ],
-   [
-    "patamar",
-    "escada_menagem"
-   ],
-   [
-    "c_capela",
-    "capela"
-   ],
-   [
-    "capela",
-    "terraco_capela"
-   ],
-   [
-    "criptas",
-    "ossario"
-   ],
-   [
-    "patamar",
-    "c_jardim"
-   ],
-   [
-    "torre_base",
-    "escada_t1"
-   ],
-   [
-    "c_enfermaria",
-    "enfermaria"
-   ],
-   [
-    "torre_leste",
-    "escada_adarve"
-   ],
-   [
-    "cozinha",
-    "sacristia"
-   ],
-   [
-    "cocheira",
-    "c_atalho"
-   ],
-   [
-    "c_biblioteca",
-    "biblioteca"
-   ],
-   [
-    "capela",
-    "sacristia"
-   ],
-   [
-    "portao_interno",
-    "patio_armas"
-   ],
-   [
-    "torre_sudeste",
-    "passadico_armaria"
-   ],
-   [
-    "c_jardim",
-    "jardim_alto"
-   ],
-   [
-    "horta",
-    "escada_horta"
-   ],
-   [
-    "celas",
-    "tortura"
-   ],
-   [
-    "escada_masmorra",
-    "celas"
-   ],
-   [
-    "c_criptas",
-    "criptas"
-   ],
-   [
-    "salao",
-    "c_enfermaria"
-   ],
-   [
-    "patio_entrada",
-    "c_mercado"
-   ],
-   [
-    "torre_nordeste",
-    "adarve_norte"
-   ],
-   [
-    "escada_t2",
-    "antecamara"
-   ],
-   [
-    "salao",
-    "c_biblioteca"
-   ],
-   [
-    "adarve_leste_sul",
-    "escada_horta"
-   ],
-   [
-    "cozinha",
-    "ossario"
-   ],
-   [
-    "celas",
-    "c_criptas"
-   ],
-   [
-    "adarve_norte",
-    "torre_base"
-   ],
-   [
-    "mercado",
-    "escadaria_1"
-   ],
-   [
-    "estabulos",
-    "rampa_carrocas"
-   ],
-   [
-    "estabulos",
-    "cocheira"
-   ],
-   [
-    "armaria",
-    "passadico_armaria"
-   ],
-   [
-    "vila",
-    "becos"
-   ],
-   [
-    "patio_entrada",
-    "estabulos"
-   ],
-   [
-    "vila",
-    "mirante_desfiladeiro"
-   ],
-   [
-    "patio_armas",
-    "c_capela"
-   ],
-   [
-    "armaria",
-    "escada_masmorra"
-   ],
-   [
-    "horta",
-    "rampa_carrocas"
-   ],
-   [
-    "pomar",
-    "escada_adarve"
-   ],
-   [
-    "mercado",
-    "c_mercado"
-   ],
-   [
-    "ponte",
-    "barbaca"
-   ],
-   [
-    "patio_armas",
-    "salao"
-   ],
-   [
-    "antecamara",
-    "trono"
-   ],
-   [
-    "pomar",
-    "c_pomar"
-   ],
-   [
-    "biblioteca",
-    "c_pomar"
-   ],
-   [
-    "terraco_capela",
-    "escada_penitentes"
-   ],
-   [
-    "escada_menagem",
-    "terraco_menagem"
-   ],
-   [
-    "c_pomar_sobe",
-    "pomar"
-   ],
-   [
-    "patio_entrada",
-    "vila"
-   ],
-   [
-    "adarve_leste",
-    "torre_nordeste"
-   ],
-   [
-    "armaria",
-    "rampa_poterna"
-   ],
-   [
-    "torre_leste",
-    "adarve_leste"
-   ],
-   [
-    "adarve_leste_centro",
-    "torre_leste"
-   ]
-  ],
-  "lacos": [
-   [
-    "salao",
-    "cozinha"
-   ],
-   [
-    "patio_armas",
-    "armaria"
-   ],
-   [
-    "mercado",
-    "horta"
-   ],
-   [
-    "tortura",
-    "c_pomar_sobe"
-   ],
-   [
-    "horta",
-    "rampa_poterna"
-   ],
-   [
-    "becos",
-    "mercado"
-   ],
-   [
-    "becos",
-    "escada_penitentes"
-   ],
-   [
-    "adarve_leste_sul",
-    "torre_sudeste"
-   ],
-   [
-    "c_atalho",
-    "adarve_leste_sul"
-   ],
-   [
-    "torre_sudeste",
-    "adarve_leste_centro"
-   ]
   ]
  },
- "rota": [
-  "ponte",
-  "barbaca",
-  "patio_entrada",
-  "vila",
-  "becos",
-  "mercado",
-  "patamar_escadaria",
-  "portao_interno",
-  "patio_armas",
-  "c_capela",
-  "capela",
-  "sacristia",
-  "cozinha",
-  "salao",
-  "enfermaria",
-  "salao",
-  "biblioteca",
-  "salao",
-  "patio_armas",
-  "armaria",
-  "escada_masmorra",
-  "celas",
-  "tortura",
-  "c_pomar_sobe",
-  "pomar",
-  "escada_adarve",
-  "torre_leste",
-  "adarve_leste",
-  "torre_nordeste",
-  "adarve_norte",
-  "torre_base",
-  "patamar",
-  "escada_t2",
-  "antecamara",
-  "trono"
- ],
- "rota_m": 1399.6562730302119,
- "rota_deslocamento_min": 6.198580906865948,
- "rota_marcos_min": {
-  "barbaca": 0.17,
-  "patio_entrada": 0.26,
-  "vila": 0.52,
-  "becos": 0.76,
-  "mercado": 1.03,
-  "patamar_escadaria": 1.27,
-  "portao_interno": 1.44,
-  "patio_armas": 3.48,
-  "c_capela": 1.71,
-  "capela": 1.81,
-  "sacristia": 1.93,
-  "cozinha": 2.05,
-  "salao": 3.31,
-  "enfermaria": 2.49,
-  "biblioteca": 3.02,
-  "armaria": 3.66,
-  "escada_masmorra": 3.81,
-  "celas": 3.96,
-  "tortura": 4.1,
-  "c_pomar_sobe": 4.34,
-  "pomar": 4.58,
-  "escada_adarve": 4.75,
-  "torre_leste": 4.85,
-  "adarve_leste": 5.07,
-  "torre_nordeste": 5.28,
-  "adarve_norte": 5.41,
-  "torre_base": 5.56,
-  "patamar": 5.77,
-  "escada_t2": 5.88,
-  "antecamara": 6.01,
-  "trono": 6.2
- },
- "rota_minima_min": 3.5675021293995783,
+ "rota_m": 1431.811200623743,
+ "rota_deslocamento_min": 6.488998162785894,
  "luta_orcada_min": 28.833333333333332,
- "exploracao_orcada_min": 5.752700935947894,
- "transicoes_min": 1.1333333333333333,
- "total_estimado_min": 41.91794850948051,
+ "exploracao_orcada_min": 6.06553027147227,
  "atalhos": [
   {
    "id": "rampa_carrocas",
    "de": "horta",
    "para": "estabulos",
-   "t_antes": 34.1,
-   "t_depois": 19.0,
-   "Q": 0.444
-  },
-  {
-   "id": "ossario",
-   "de": "criptas",
-   "para": "cozinha",
-   "t_antes": 57.9,
-   "t_depois": 22.5,
-   "Q": 0.611
-  },
-  {
-   "id": "c_pomar",
-   "de": "pomar",
-   "para": "biblioteca",
-   "t_antes": 88.7,
-   "t_depois": 25.0,
-   "Q": 0.719
-  },
-  {
-   "id": "rampa_poterna",
-   "de": "armaria",
-   "para": "horta",
-   "t_antes": 46.2,
-   "t_depois": 28.5,
-   "Q": 0.382
-  },
-  {
-   "id": "escada_penitentes",
-   "de": "terraco_capela",
-   "para": "becos",
-   "t_antes": 60.0,
-   "t_depois": 27.6,
-   "Q": 0.54
-  },
-  {
-   "id": "passadico_armaria",
-   "de": "torre_sudeste",
-   "para": "armaria",
-   "t_antes": 116.5,
-   "t_depois": 16.1,
-   "Q": 0.862
-  },
-  {
-   "id": "escada_horta",
-   "de": "adarve_leste_sul",
-   "para": "horta",
-   "t_antes": 183.3,
-   "t_depois": 15.5,
-   "Q": 0.915
+   "t_antes": 31.3,
+   "t_depois": 15.1,
+   "Q": 0.518
   },
   {
    "id": "c_atalho",
    "de": "adarve_leste_sul",
    "para": "cocheira",
-   "t_antes": 209.7,
-   "t_depois": 31.3,
-   "Q": 0.851
+   "t_antes": 157.4,
+   "t_depois": 24.6,
+   "Q": 0.844
+  },
+  {
+   "id": "escada_horta",
+   "de": "adarve_leste_sul",
+   "para": "horta",
+   "t_antes": 133.0,
+   "t_depois": 12.2,
+   "Q": 0.908
+  },
+  {
+   "id": "rampa_poterna",
+   "de": "poterna",
+   "para": "horta",
+   "t_antes": 51.6,
+   "t_depois": 20.4,
+   "Q": 0.605
+  },
+  {
+   "id": "escada_penitentes",
+   "de": "terraco_capela",
+   "para": "patamar_penitentes",
+   "t_antes": 58.0,
+   "t_depois": 9.5,
+   "Q": 0.836
+  },
+  {
+   "id": "c_pomar",
+   "de": "pomar",
+   "para": "biblioteca",
+   "t_antes": 72.6,
+   "t_depois": 15.3,
+   "Q": 0.789
+  },
+  {
+   "id": "ossario",
+   "de": "criptas",
+   "para": "cozinha",
+   "t_antes": 55.6,
+   "t_depois": 21.4,
+   "Q": 0.616
+  },
+  {
+   "id": "passadico_armaria",
+   "de": "adarve_leste_centro",
+   "para": "armaria",
+   "t_antes": 64.6,
+   "t_depois": 16.3,
+   "Q": 0.748
   }
  ],
  "mirantes": [
@@ -748,179 +236,159 @@
    "setor": "ponte",
    "x": 0.0,
    "y": 1.7,
-   "z": 228.8,
-   "area_vista_m2": 607638,
+   "z": 205.2,
+   "area_vista_m2": 515821,
    "planos": 2,
-   "horizonte": 0.03,
+   "horizonte": 0.16,
    "marcos": [
     "menagem",
     "campanario",
     "portao",
-    "ponte",
-    "grande_muralha",
-    "trono"
-   ],
-   "Q": 0.665,
-   "perto_m2": 34496,
-   "medio_m2": 144312,
-   "longe_m2": 428830
-  },
-  {
-   "id": "m_muralha_inferior",
-   "nome": "Muralha Inferior",
-   "setor": "adarve_leste_sul",
-   "x": 98.0,
-   "y": 15.24,
-   "z": 160.52,
-   "area_vista_m2": 981657,
-   "planos": 2,
-   "horizonte": 0.07,
-   "marcos": [
-    "menagem",
-    "campanario",
-    "portao",
-    "grande_muralha",
     "jardim",
-    "salao",
+    "ruina",
     "trono"
    ],
-   "Q": 0.727,
-   "perto_m2": 53142,
-   "medio_m2": 308315,
-   "longe_m2": 620201
+   "Q": 0.697
   },
   {
    "id": "m_desfiladeiro",
    "nome": "Balcão do Desfiladeiro",
    "setor": "mirante_desfiladeiro",
-   "x": -84.0,
-   "y": 7.7,
-   "z": 144.0,
-   "area_vista_m2": 656721,
+   "x": -113.0,
+   "y": 13.7,
+   "z": 137.2,
+   "area_vista_m2": 357980,
    "planos": 2,
-   "horizonte": 0.07,
+   "horizonte": 0.01,
    "marcos": [
-    "menagem",
     "campanario",
-    "portao",
     "grande_muralha",
     "ruina",
-    "salao",
+    "vila",
     "trono"
    ],
-   "Q": 0.717,
-   "perto_m2": 27876,
-   "medio_m2": 191877,
-   "longe_m2": 436968
+   "Q": 0.605
   },
   {
    "id": "m_belvedere",
    "nome": "Belvedere da Escadaria",
    "setor": "patamar_escadaria",
-   "x": -1.0,
-   "y": 23.28,
-   "z": 56.6,
-   "area_vista_m2": 448427,
-   "planos": 1,
-   "horizonte": 0.03,
+   "x": 0.0,
+   "y": 22.7,
+   "z": 31.6,
+   "area_vista_m2": 51683,
+   "planos": 3,
+   "horizonte": 0.13,
    "marcos": [
-    "menagem",
     "campanario",
     "portao",
-    "grande_muralha"
+    "grande_muralha",
+    "jardim",
+    "trono"
    ],
-   "Q": 0.53,
-   "perto_m2": 14486,
-   "medio_m2": 32377,
-   "longe_m2": 401564
+   "Q": 0.646
   },
   {
    "id": "m_capela",
    "nome": "Terraço da Capela",
    "setor": "terraco_capela",
-   "x": -68.8,
-   "y": 33.28,
-   "z": 30.2,
-   "area_vista_m2": 676022,
+   "x": -35.6,
+   "y": 31.7,
+   "z": 39.2,
+   "area_vista_m2": 279675,
    "planos": 2,
-   "horizonte": 0.05,
+   "horizonte": 0.18,
    "marcos": [
     "campanario",
-    "portao"
+    "portao",
+    "grande_muralha",
+    "ruina"
    ],
-   "Q": 0.517,
-   "perto_m2": 17063,
-   "medio_m2": 172551,
-   "longe_m2": 486407
+   "Q": 0.613
   },
   {
-   "id": "m_muralha_intermediaria",
-   "nome": "Torre da Muralha",
-   "setor": "torre_leste",
-   "x": 98.0,
-   "y": 57.7,
-   "z": -196.0,
-   "area_vista_m2": 991445,
+   "id": "m_muralha_inferior",
+   "nome": "Grande Muralha (sul)",
+   "setor": "adarve_leste_sul",
+   "x": 90.0,
+   "y": 23.7,
+   "z": 54.0,
+   "area_vista_m2": 730715,
    "planos": 2,
-   "horizonte": 0.1,
+   "horizonte": 0.18,
    "marcos": [
     "menagem",
     "campanario",
+    "portao",
     "grande_muralha",
     "jardim",
-    "salao"
+    "ruina",
+    "vila",
+    "trono"
    ],
-   "Q": 0.658,
-   "perto_m2": 55368,
-   "medio_m2": 283444,
-   "longe_m2": 652633
+   "Q": 0.792
+  },
+  {
+   "id": "m_torre",
+   "nome": "Torre da Muralha",
+   "setor": "torre_leste",
+   "x": 90.0,
+   "y": 41.7,
+   "z": -50.0,
+   "area_vista_m2": 593992,
+   "planos": 2,
+   "horizonte": 0.21,
+   "marcos": [
+    "menagem",
+    "campanario",
+    "portao",
+    "grande_muralha",
+    "jardim",
+    "ruina"
+   ],
+   "Q": 0.716
   },
   {
    "id": "m_jardim",
    "nome": "Jardim Suspenso",
    "setor": "jardim_alto",
-   "x": -42.0,
-   "y": 101.7,
-   "z": -326.0,
-   "area_vista_m2": 999465,
+   "x": 92.0,
+   "y": 79.7,
+   "z": -222.0,
+   "area_vista_m2": 941293,
    "planos": 2,
-   "horizonte": 0.19,
+   "horizonte": 0.24,
    "marcos": [
     "menagem",
     "campanario",
+    "portao",
     "grande_muralha",
     "ruina",
     "trono"
    ],
-   "Q": 0.684,
-   "perto_m2": 13044,
-   "medio_m2": 342786,
-   "longe_m2": 643635
+   "Q": 0.737
   },
   {
    "id": "m_menagem",
    "nome": "Alto da Menagem",
    "setor": "terraco_menagem",
-   "x": 24.0,
-   "y": 141.7,
-   "z": -338.0,
-   "area_vista_m2": 1770110,
+   "x": 28.0,
+   "y": 119.7,
+   "z": -250.4,
+   "area_vista_m2": 1292422,
    "planos": 2,
    "horizonte": 0.4,
    "marcos": [
-    "menagem",
+    "campanario",
+    "portao",
     "grande_muralha",
     "jardim",
+    "ruina",
+    "vila",
     "trono"
    ],
-   "Q": 0.723,
-   "perto_m2": 36493,
-   "medio_m2": 547530,
-   "longe_m2": 1186088
+   "Q": 0.832
   }
  ],
- "alturas": {
-  "menagem": 89.68641222738333
- },
- "tempo_geracao_s": 13.34748888015747
+ "tempo_geracao_s": 22.096293449401855
 }

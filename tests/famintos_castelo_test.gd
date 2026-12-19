@@ -14,6 +14,7 @@ var _cego
 
 
 func _initialize() -> void:
+	load("res://scripts/castelo.gd").modo_exploracao = false   # este teste precisa do combate
 	_c = load("res://scenes/castelo.tscn").instantiate()
 	root.add_child(_c)
 

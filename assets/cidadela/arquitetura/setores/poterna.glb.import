@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://bwp3lpdj34bhd"
-path="res://.godot/imported/torres_2.glb-ec2d4afa6c6cd6409347f5923e869618.scn"
+uid="uid://dlqgxi0ssywaf"
+path="res://.godot/imported/poterna.glb-f4308f0c6e94a5862b12d29db1117b3d.scn"
 
 [deps]
 
-source_file="res://assets/cidadela/arquitetura/setores/torres_2.glb"
-dest_files=["res://.godot/imported/torres_2.glb-ec2d4afa6c6cd6409347f5923e869618.scn"]
+source_file="res://assets/cidadela/arquitetura/setores/poterna.glb"
+dest_files=["res://.godot/imported/poterna.glb-f4308f0c6e94a5862b12d29db1117b3d.scn"]
 
 [params]
 

@@ -38,6 +38,9 @@ func _initialize() -> void:
 				achou = true
 				if not viz[a.s.nome].has(b.s.nome):
 					viz[a.s.nome].append(b.s.nome)
+		# a ponta sul da ponte na cidadela é a CHEGADA: dá para a esplanada, não para outro setor
+		if not achou and CasteloMapa.CIDADELA and a.s.nome == "ponte" and a.v.lado == "sul":
+			achou = true
 		if not achou:
 			soltas.append("%s/%s em (%.0f, %.0f) y %.1f" % [a.s.nome, a.v.lado, a.p.x, a.p.y, a.y])
 	falhas += _checar("todo vão tem par do outro lado", soltas.is_empty(), str(soltas))

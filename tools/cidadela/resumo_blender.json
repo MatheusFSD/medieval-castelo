@@ -1,35 +1,62 @@
 {
- "arquitetura_tris": 632791,
- "terreno_tris": 230803,
- "colisoes": 2142,
+ "arquitetura_tris": 526422,
+ "terreno_tris": 303135,
+ "colisoes": 1046,
  "helices": [
   {
    "setor": "c_atalho",
-   "voltas": 1.25,
-   "passo": 9.6,
-   "degraus": 71,
-   "espelho": 0.16901408450704225,
-   "piso_linha": 0.3376659005310861,
-   "blondel": 0.6756940695451705
+   "voltas": 1.5,
+   "passo": 14.666666666666666,
+   "degraus": 129,
+   "espelho": 0.17054263565891473,
+   "piso_linha": 0.2230165482577406,
+   "blondel": 0.56410181957557
   },
   {
    "setor": "ossario",
-   "voltas": 3.2500000000000004,
-   "passo": 7.999999999999999,
-   "degraus": 153,
-   "espelho": 0.16993464052287582,
-   "piso_linha": 0.3339995522970914,
-   "blondel": 0.6738688333428431
+   "voltas": 2.25,
+   "passo": 9.777777777777779,
+   "degraus": 129,
+   "espelho": 0.17054263565891473,
+   "piso_linha": 0.33452482238661085,
+   "blondel": 0.6756100937044403
+  },
+  {
+   "setor": "c_pomar_sobe",
+   "voltas": 1.5,
+   "passo": 14.666666666666666,
+   "degraus": 129,
+   "espelho": 0.17054263565891473,
+   "piso_linha": 0.2230165482577406,
+   "blondel": 0.56410181957557
+  },
+  {
+   "setor": "torre_sudeste",
+   "voltas": 1.5,
+   "passo": 12.0,
+   "degraus": 106,
+   "espelho": 0.16981132075471697,
+   "piso_linha": 0.27140693137026917,
+   "blondel": 0.611029572879703
+  },
+  {
+   "setor": "torre_nordeste",
+   "voltas": 2.25,
+   "passo": 10.666666666666666,
+   "degraus": 141,
+   "espelho": 0.1702127659574468,
+   "piso_linha": 0.30605462473668654,
+   "blondel": 0.6464801566515801
   },
   {
    "setor": "escada_menagem",
-   "voltas": 4.0,
-   "passo": 10.0,
+   "voltas": 3.5,
+   "passo": 11.428571428571429,
    "degraus": 235,
    "espelho": 0.1702127659574468,
-   "piso_linha": 0.32645826638579895,
-   "blondel": 0.6668837983006926
+   "piso_linha": 0.2856509830875741,
+   "blondel": 0.6260765150024676
   }
  ],
- "segundos": 33.822843074798584
+ "segundos": 27.984639167785645
 }

@@ -15,6 +15,7 @@ func _initialize() -> void:
 	if not OS.get_cmdline_user_args().is_empty():
 		_saida = OS.get_cmdline_user_args()[0]
 	DisplayServer.window_set_vsync_mode(DisplayServer.VSYNC_DISABLED)
+	load("res://scripts/castelo.gd").modo_exploracao = false   # este teste precisa do combate
 	_c = load("res://scenes/castelo.tscn").instantiate()
 	root.add_child(_c)
 	root.size = Vector2i(1280, 720)

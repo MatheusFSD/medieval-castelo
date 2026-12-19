@@ -90,6 +90,13 @@ static func construir(pai: Node3D, _setores: Array) -> Node3D:
 	pai.add_child(raiz)
 	var mat := ShaderMaterial.new()
 	mat.shader = load(SHADER)
+	# a máscara do recinto (dentro da muralha): ali a face íngreme é degrau de socalco, pintado de cantaria
+	var rec: Dictionary = _m.get("recinto", {})
+	if not rec.is_empty() and ResourceLoader.exists(PASTA + "/" + String(rec.arquivo)):
+		var r: Array = rec.ret
+		mat.set_shader_parameter("recinto", load(PASTA + "/" + String(rec.arquivo)))
+		mat.set_shader_parameter("recinto_ret", Vector4(r[0], r[1], r[2] - r[0], r[3] - r[1]))
+		mat.set_shader_parameter("tem_recinto", true)
 	var achou := false
 	var pasta := PASTA + "/terreno"
 	if DirAccess.dir_exists_absolute(pasta):
@@ -119,7 +126,18 @@ static func _colisao(raiz: Node3D) -> void:
 	var forma := HeightMapShape3D.new()
 	forma.map_width = nx
 	forma.map_depth = nz
-	forma.map_data = _h1
+	# FUROS: dentro de túnel e poço de escada (terreno.furos) a terra não tem colisão; a amostra vira
+	# NAN, que o HeightMapShape3D (Jolt) trata como buraco. altura_em continua lendo _h1 intacto.
+	var dados := _h1.duplicate()
+	for f in _m.get("furos", []):
+		var j0 := int(ceil(float(f[0]) + 0.3 - float(_m.cx0)))
+		var j1 := int(floor(float(f[2]) - 0.3 - float(_m.cx0)))
+		var i0 := int(ceil(float(f[1]) + 0.3 - float(_m.cz0)))
+		var i1 := int(floor(float(f[3]) - 0.3 - float(_m.cz0)))
+		for i in range(maxi(i0, 0), mini(i1, nz - 1) + 1):
+			for j in range(maxi(j0, 0), mini(j1, nx - 1) + 1):
+				dados[i * nx + j] = NAN
+	forma.map_data = dados
 	var corpo := StaticBody3D.new()
 	corpo.name = "SoloCidadela"
 	corpo.collision_layer = 1

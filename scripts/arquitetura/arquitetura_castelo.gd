@@ -245,7 +245,19 @@ static func _carregar_colisoes(raiz: Node3D, por_nome: Dictionary) -> void:
 			corpos[chave] = corpo
 		var cs := CollisionShape3D.new()
 		var pos := Vector3(c.pos[0], c.pos[1], c.pos[2])
-		if c.tipo == "cilindro":
+		if c.tipo == "malha":
+			# superfície exata (o helicoide da escada em caracol): triângulos soltos em `tris`
+			var t: Array = c.tris
+			var faces := PackedVector3Array()
+			faces.resize(t.size() / 3)
+			for k in faces.size():
+				faces[k] = Vector3(t[3 * k], t[3 * k + 1], t[3 * k + 2])
+			var fm := ConcavePolygonShape3D.new()
+			fm.backface_collision = true
+			fm.set_faces(faces)
+			cs.shape = fm
+			cs.position = pos
+		elif c.tipo == "cilindro":
 			var f := CylinderShape3D.new()
 			f.radius = c.raio
 			f.height = c.altura

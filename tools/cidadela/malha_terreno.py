@@ -47,7 +47,13 @@ def tolerancia():
     dz = np.maximum(np.maximum(z0 - Zg, Zg - z1), 0)
     d = np.sqrt(dx * dx + dz * dz)
     t = np.clip((d - D_PERTO) / (D_LONGE - D_PERTO), 0, 1)
-    return (TOL_PERTO + (TOL_LONGE - TOL_PERTO) * t * t).astype(np.float32).ravel()
+    tol = TOL_PERTO + (TOL_LONGE - TOL_PERTO) * t * t
+    # em volta dos FUROS (túnel e poço de escada) a malha vai na resolução máxima: a borda do furo
+    # fica justa no retângulo, em vez de um triângulo grande comer o chão em volta
+    for f in T.get("furos", []):
+        dentro = (Xg > f[0] - 4) & (Xg < f[2] + 4) & (Zg > f[1] - 4) & (Zg < f[3] + 4)
+        tol[dentro] = -1.0
+    return tol.astype(np.float32).ravel()
 
 
 def niveis():
@@ -106,6 +112,15 @@ def main():
         else:
             ativos = np.concatenate([parte, parte])
     tris = np.concatenate(finais)
+    # os furos: fora os triângulos com o centro dentro de um túnel ou poço (a terra não o atravessa)
+    if T.get("furos"):
+        gi, gj = tris // N, tris % N
+        cx = X0 + gj.mean(1) * P
+        cz = Z0 + gi.mean(1) * P
+        tira = np.zeros(len(tris), bool)
+        for f in T["furos"]:
+            tira |= (cx > f[0]) & (cx < f[2]) & (cz > f[1]) & (cz < f[3])
+        tris = tris[~tira]
     usados, inv = np.unique(tris.ravel(), return_inverse=True)
     tris = inv.reshape(-1, 3).astype(np.int32)
     gi, gj = usados // N, usados % N

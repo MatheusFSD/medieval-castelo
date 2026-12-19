@@ -295,6 +295,8 @@ def construir_sala(s):
             # pilastras que recebem o arco
             for a in (A0, A1):
                 sg = 1 if a == A0 else -1
+                if _em_porta(s, *((L, a) if eixo == "x" else (a, L))):
+                    continue        # a pilastra não fica plantada no meio de uma porta
                 if eixo == "x":
                     caixa(mtr, (L, (base + dy + base + dy + pl["nasc"]) / 2, a + sg * 0.1), (0.62, pl["nasc"], 0.2))
                 else:
@@ -414,6 +416,21 @@ def _colisao_teto(s, pl, base):
                 teto=True)
 
 
+def _recuo_empena(s, eixo, linha, sg):
+    """Empena numa ponta encostada em outro setor (duas salas cobertas lado a lado): as duas empenas
+    cairiam no mesmo plano (z-fighting). Cada uma recua 5 cm para dentro da própria sala."""
+    for o in D["setores"]:
+        if o is s or o["nome"] == s["nome"]:
+            continue
+        if eixo == "x":
+            toca = abs((o["x0"] if sg > 0 else o["x1"]) - linha) < 0.1 and o["z0"] < s["z1"] and o["z1"] > s["z0"]
+        else:
+            toca = abs((o["z0"] if sg > 0 else o["z1"]) - linha) < 0.1 and o["x0"] < s["x1"] and o["x1"] > s["x0"]
+        if toca:
+            return sg * 0.05
+    return 0.0
+
+
 def _cobertura(s, pl):
     """O que fica POR CIMA da sala: telhado de ardósia em duas águas (com empenas de pedra), terraço
     ameado, ou terra (masmorra enterrada)."""
@@ -448,8 +465,10 @@ def _cobertura(s, pl):
             mm.face([(X0, H - esp, zb), (X1, H - esp, zb), (X1, alto - esp, zc), (X0, alto - esp, zc)], (0, -1, 0))
         # empenas: o triângulo de parede que fecha as pontas, na espessura da parede
         for xe, sg in ((s["x0"], -1), (s["x1"], 1)):
+            rec = _recuo_empena(s, "x", xe, sg)
             for w in (xe - E, xe + E):
-                mp.face([(w, H, s["z0"] - E), (w, H, s["z1"] + E), (w, alto - 0.2, zc)], (sg if w != xe - sg * E else -sg, 0, 0))
+                mp.face([(w - rec, H, s["z0"] - E), (w - rec, H, s["z1"] + E), (w - rec, alto - 0.2, zc)],
+                        (sg if w != xe - sg * E else -sg, 0, 0))
             mtr = malha(nome, "detalhe", guarnicao(s))
             # rufo de pedra sobre a empena
             for zb in (Z0, Z1):
@@ -464,8 +483,10 @@ def _cobertura(s, pl):
             mm.face([(xb, H - esp, Z0), (xb, H - esp, Z1), (xb, H, Z1), (xb, H, Z0)], (sg, 0, 0))
             mm.face([(xb, H - esp, Z0), (xb, H - esp, Z1), (xc, alto - esp, Z1), (xc, alto - esp, Z0)], (0, -1, 0))
         for ze, sg in ((s["z0"], -1), (s["z1"], 1)):
+            rec = _recuo_empena(s, "z", ze, sg)
             for w in (ze - E, ze + E):
-                mp.face([(s["x0"] - E, H, w), (s["x1"] + E, H, w), (xc, alto - 0.2, w)], (0, 0, sg if w != ze - sg * E else -sg))
+                mp.face([(s["x0"] - E, H, w - rec), (s["x1"] + E, H, w - rec), (xc, alto - 0.2, w - rec)],
+                        (0, 0, sg if w != ze - sg * E else -sg))
             mtr = malha(nome, "detalhe", guarnicao(s))
             for xb in (X0, X1):
                 varrer(mtr, [(xb + (0.3 if xb == X0 else -0.3), H + 0.15, ze), (xc, alto + 0.12, ze)],
@@ -492,9 +513,31 @@ def quadro_face(p, lado, sgn):
     return (0.0, 0.0, 1.0), (float(sgn), 0.0, 0.0)
 
 
+def _parede_repetida(pw, feitas):
+    """Duas salas fechadas lado a lado levantam cada uma a sua parede na MESMA linha (mesmo plano,
+    mesma espessura): vestir as duas põe face sobre face (z-fighting). Vale a primeira que cobre."""
+    ao_x = pw["lado"] in ("norte", "sul")
+    cx, cy, cz = pw["pos"]
+    tx, ty, tz = pw["tam"]
+    plano = cz if ao_x else cx
+    esp = tz if ao_x else tx
+    u0, u1 = ((cx - tx / 2, cx + tx / 2) if ao_x else (cz - tz / 2, cz + tz / 2))
+    y0, y1 = cy - ty / 2, cy + ty / 2
+    for (bx, bp, be, a0, a1, b0, b1) in feitas:
+        if bx == ao_x and abs(bp - plano) < 0.05 and abs(be - esp) < 0.05 \
+                and a0 - 0.05 <= u0 and u1 <= a1 + 0.05 and b0 - 0.05 <= y0 and y1 <= b1 + 0.05:
+            return True
+    feitas.append((ao_x, plano, esp, u0, u1, y0, y1))
+    return False
+
+
 def vestir_paredes():
-    for pw in D["paredes"]:
+    feitas = []
+    # as mais altas primeiro: a parede que fica é a que cobre a outra
+    for pw in sorted(D["paredes"], key=lambda p: -p["tam"][1]):
         if pw["tipo"] == "parede":
+            if _parede_repetida(pw, feitas):
+                continue
             _vestir_parede(pw)
         elif pw["tipo"] == "perna":
             _vestir_perna(pw)
@@ -761,6 +804,14 @@ def _portal(v):
     topo = max(l["topo"] for l in lados)
     if len(lados) == 1:
         # vão para fora do mapa (não há): ignora
+        return
+    # vão num parapeito ou numa mureta (adarve, mirante, patamar ao ar livre): não há parede onde
+    # apoiar um arco; o portal ficaria com a verga a meio metro do chão, trancando a passagem
+    if any(l["aberto"] and l["topo"] - l["piso"] < PE_LIVRE_PORTA + 0.6 for l in lados):
+        return
+    # vão de poço helicoidal: a casca da torre (massas.py) já abre a porta na cota certa; o setor
+    # lógico tem piso na cota de baixo, e o portal sairia da base até a porta de cima
+    if any(SET[l["setor"]].get("logico") for l in lados):
         return
     limite = 1e9
     for l in lados:

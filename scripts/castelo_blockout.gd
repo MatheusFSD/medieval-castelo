@@ -265,6 +265,10 @@ static func _manchas(s: Setor) -> void:
 			# vai de `linha` até `linha + dentro * ESPESSURA`. Errar isso enterra a mancha na pedra.
 			var linha: float = (s.z0() if lado == 0 else s.z1()) if ao_longo_de_x 				else (s.x0() if lado == 2 else s.x1())
 			var meio := rng.randf_range(-0.40, 0.40)
+			# nunca sobre um vão: ali não há parede, e a mancha ficaria boiando no meio da porta
+			var comp: float = s.largura if ao_longo_de_x else s.profundidade
+			if _sobre_vao(s, LADOS[lado], meio * comp, r * float(forma.aspecto)):
+				continue
 			var pe: float = s.faixa_y().x
 			var alto := pe + rng.randf_range(1.2, 3.2)
 			if ao_longo_de_x:
@@ -294,6 +298,8 @@ static func _manchas(s: Setor) -> void:
 		b.idx.append_array([base, base + 1, base + 2, base, base + 2, base + 3])
 	for i in por_variante:
 		var b: Dictionary = por_variante[i]
+		if b.idx.is_empty():
+			continue        # todas as manchas desta variante caíram sobre vãos e foram puladas
 		var arrays := []
 		arrays.resize(Mesh.ARRAY_MAX)
 		arrays[Mesh.ARRAY_VERTEX] = b.v
@@ -539,6 +545,14 @@ static func _vertical(s: Setor, lado: String) -> Vector2:
 
 
 const OPOSTO := {"norte": "sul", "sul": "norte", "oeste": "leste", "leste": "oeste"}
+## A mancha de parede centrada em `pos` (ao longo do lado), com meia largura `meia`, cai num vão?
+static func _sobre_vao(s: Setor, lado: String, pos: float, meia: float) -> bool:
+	for v in s.vaos:
+		if String(v.lado) == lado and absf(float(v.pos) - pos) < float(v.larg) / 2.0 + meia + 0.2:
+			return true
+	return false
+
+
 const LADOS := ["norte", "sul", "oeste", "leste"]   # a ordem que `_manchas` usa ao sortear
 
 

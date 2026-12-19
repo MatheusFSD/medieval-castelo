@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://dvquvt6kswljj"
-path="res://.godot/imported/muralha_3.glb-fbc6b63d235fabe0e9308f2c3625f447.scn"
+uid="uid://dtcj2fy3ccbgr"
+path="res://.godot/imported/rua_becos.glb-3a49e89bdc3f80f8d994824c55d11990.scn"
 
 [deps]
 
-source_file="res://assets/cidadela/arquitetura/setores/muralha_3.glb"
-dest_files=["res://.godot/imported/muralha_3.glb-fbc6b63d235fabe0e9308f2c3625f447.scn"]
+source_file="res://assets/cidadela/arquitetura/setores/rua_becos.glb"
+dest_files=["res://.godot/imported/rua_becos.glb-3a49e89bdc3f80f8d994824c55d11990.scn"]
 
 [params]
 
